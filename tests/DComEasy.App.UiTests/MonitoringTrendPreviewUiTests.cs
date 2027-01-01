@@ -47,9 +47,20 @@ internal static partial class Program
             "missing basic connection settings must show a selectable reason before opening an empty trend window");
         if (premature is not null) { premature.Close(); PumpMonitoringPreview(() => premature.IsDisposed); }
         requirement?.SetValue(page, null);
+        var area = Screen.FromControl(host).WorkingArea;
+        host.Location = new Point(area.Left + (area.Width - host.Width) * 2 / 3,
+            area.Top + (area.Height - host.Height) / 3);
         typeof(MonitoringPage).GetMethod("ShowTrend", PrivateInstance)!.Invoke(page, [draft]);
         var window = Application.OpenForms.Cast<Form>().Single(form => form.GetType().Name == "MonitoringTrendWindow");
         PumpMonitoringPreview(() => Field<DataGridView>(window, "_samples").Rows.Count > 0);
+        var expected = new Point(
+            Math.Clamp(host.Left + (host.Width - window.Width) / 2, area.Left, Math.Max(area.Left, area.Right - window.Width)),
+            Math.Clamp(host.Top + (host.Height - window.Height) / 2, area.Top, Math.Max(area.Top, area.Bottom - window.Height)));
+        Check(window.Owner == host && window.Location == expected,
+            $"trend must open centered over its owner: expected {expected}, got {window.Location}");
+        window.Location = area.Location;
+        typeof(MonitoringPage).GetMethod("ShowTrend", PrivateInstance)!.Invoke(page, [draft]);
+        Check(window.Location == area.Location, "reactivating a trend must preserve its manually chosen position");
         Check(starts == 0 && launcher.Sessions.Count == 1 && realReads == 0,
             "opening idle task trends must acquire samples without starting detection or reading a stale task buffer");
         Check(launcher.Sessions.Single().Definition.TriggerRule is null,

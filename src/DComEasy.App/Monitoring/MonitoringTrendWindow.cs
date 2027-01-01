@@ -282,6 +282,8 @@ internal sealed class MonitoringTrendWindow : Form
         Controls.Add(_retryPreview);
         SetData(definition, initial);
         _timer.Tick += async (_, _) => await RefreshAsync();
+        // Show(owner) does not apply CenterParent to a modeless window.
+        Load += (_, _) => { if (Owner is not null) CenterToParent(); };
         Shown += async (_, _) => { _timer.Start(); await RefreshAsync(); };
         FormClosing += async (_, e) =>
         {
