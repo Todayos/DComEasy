@@ -12,7 +12,7 @@
 
 DComEasy は OPC DA の接続診断と DCOM の設定を行うオープンソースの Windows アプリです。権限や RPC 通信の確認、OPC サーバーの参照、タグのリアルタイム監視ができます。設定の変更内容は適用前に確認できます。
 
-[**リリース**](https://github.com/Todayos/DComEasy/releases) · [操作ガイド（英語）](docs/usage.en.md) · [ビルド手順（英語）](docs/development/building.en.md) · [Issue](https://github.com/Todayos/DComEasy/issues)
+[**リリース**](https://github.com/Todayos/DComEasy/releases) · [操作ガイド（英語）](docs/usage.en.md) · [アーキテクチャ](#アーキテクチャと技術構成) · [ビルド手順（英語）](docs/development/building.en.md) · [Issue](https://github.com/Todayos/DComEasy/issues)
 
 ## 操作デモ
 
@@ -55,6 +55,30 @@ x86 アプリを実行できる Windows 環境が必要です。オフライン�
 インストールと実行にインターネット接続は不要です。リモート診断や接続テストには対象ホストへの通信が必要です。検証済みの認証情報は Windows 資格情報マネージャーに保存されます。接続履歴にはパスワードを記録しません。ログやレポートの共有前にホスト名、アカウント名、IP アドレス、実際の生産データを削除してください。
 
 > **設定テンプレートは平文です。** `.dc` は JSON 形式で、既定ではユーザー名を保存し、パスワードを省略します。出力時に OPC パスワードを含めると、ファイルを読める人は誰でも確認できます。パスワードを含むファイルをコミットしたり、Issue に添付したりしないでください。
+
+## アーキテクチャと技術構成
+
+DComEasy は **C# 14 と .NET 10** で開発した **Windows x86** 向けの自己完結型デスクトップアプリです。画面と業務ロジックはクライアント PC 上で動作するため、Web サービスやデータベースサーバーを別途用意する必要はありません。
+
+| レイヤーとソース | 使用技術と役割 |
+|---|---|
+| **デスクトップ UI**<br>[DComEasy.App](src/DComEasy.App) | Windows Forms（WinForms）で画面を構築し、`MainFormPresenter` でユーザー操作を処理します。トレンドを描画し、PDFsharp でレポートを出力します。 |
+| **コアロジック**<br>[DComEasy.Core](src/DComEasy.Core) | 設定変更の計画を作成し、System.Text.Json でテンプレートを読み書きします。サンプリングの制御としきい値の判定も担当します。 |
+| **Windows 連携**<br>[DComEasy.Windows](src/DComEasy.Windows) | Win32 と COM を使って DCOM 権限、資格情報、ファイアウォール規則を管理します。OPC 子プロセスとは名前付きパイプで通信します。 |
+
+3 つのプロジェクトの連携は [CompositionRoot.cs](src/DComEasy.App/CompositionRoot.cs) で確認できます。サーバーの検索、接続テスト、サンプリングの際には、設定済みの OPC アカウントで[子プロセス](src/DComEasy.App/Program.cs)を起動します。
+
+```mermaid
+flowchart TB
+    Main["WinForms メインプロセス"] -->|Windows API| OS["Windows の設定"]
+    Main <-->|名前付きパイプ| Worker["OPC 子プロセス"]
+    Worker <-->|COM| Local["ローカル OPC DA サーバー"]
+    Worker <-->|DCOM| Remote["リモート OPC DA サーバー"]
+    classDef client fill:#eaf2ff,stroke:#2563eb,color:#173c76
+    classDef server fill:#e9f7ef,stroke:#32845c,color:#185236
+    class Main,Worker client
+    class Local,Remote server
+```
 
 ## ソースからビルド
 

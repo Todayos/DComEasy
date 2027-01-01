@@ -12,7 +12,7 @@
 
 DComEasy 是一款用于 OPC DA 连接诊断与 DCOM 配置的开源 Windows 桌面工具。你可以检查本机权限和 RPC 通信、浏览 OPC 服务器、监测点位数据，并在应用配置前预览变更。
 
-[**版本下载**](https://github.com/Todayos/DComEasy/releases) · [使用指南](docs/usage.md) · [从源码构建](docs/development/building.md) · [问题反馈](https://github.com/Todayos/DComEasy/issues)
+[**版本下载**](https://github.com/Todayos/DComEasy/releases) · [使用指南](docs/usage.md) · [架构](#架构与技术栈) · [从源码构建](docs/development/building.md) · [问题反馈](https://github.com/Todayos/DComEasy/issues)
 
 ## 操作演示
 
@@ -57,6 +57,30 @@ DComEasy 是一款用于 OPC DA 连接诊断与 DCOM 配置的开源 Windows 桌
 安装和运行无需互联网。远程诊断和连接测试仍需要访问目标主机。验证通过的凭据由 Windows 凭据管理器保存，连接历史不记录密码。公开分享日志或报告前，请移除主机名、账号、IP 地址和生产数据。
 
 > **配置模板是明文文件。** `.dc` 使用 JSON，默认保存用户名并省略密码。勾选“本次导出包含 OPC 密码”后，任何能读取文件的人都能看到密码。请勿将含密码的模板提交到仓库或上传至 Issue。
+
+## 架构与技术栈
+
+DComEasy 是用 **C# 14 和 .NET 10** 开发的 **Windows x86** 桌面应用，发布包自带运行时。界面和业务逻辑都在本机运行，无需单独部署 Web 服务或数据库服务器。
+
+| 分层与源码 | 技术栈与职责 |
+|---|---|
+| **桌面界面**<br>[DComEasy.App](src/DComEasy.App) | 使用 Windows Forms（WinForms）构建界面并绘制趋势图。`MainFormPresenter` 处理用户操作，PDFsharp 用于导出报告。 |
+| **核心逻辑**<br>[DComEasy.Core](src/DComEasy.Core) | 生成配置变更计划，用 System.Text.Json 读写配置模板，调度采样并判断是否触发阈值事件。 |
+| **Windows 集成**<br>[DComEasy.Windows](src/DComEasy.Windows) | 通过 Win32 和 COM 管理 DCOM 权限、系统凭据和防火墙规则，通过命名管道与 OPC 子进程通信。 |
+
+发现服务器、测试连接或采样时，DComEasy 使用配置的 OPC 账号启动[子进程](src/DComEasy.App/Program.cs)。可从 [CompositionRoot.cs](src/DComEasy.App/CompositionRoot.cs) 查看三个项目如何协作。
+
+```mermaid
+flowchart TB
+    Main["WinForms 主进程"] -->|Windows API| OS["本机 Windows 设置"]
+    Main <-->|命名管道| Worker["OPC 子进程"]
+    Worker <-->|COM| Local["本机 OPC DA 服务器"]
+    Worker <-->|DCOM| Remote["远程 OPC DA 服务器"]
+    classDef client fill:#eaf2ff,stroke:#2563eb,color:#173c76
+    classDef server fill:#e9f7ef,stroke:#32845c,color:#185236
+    class Main,Worker client
+    class Local,Remote server
+```
 
 ## 从源码构建
 

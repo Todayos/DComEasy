@@ -12,7 +12,7 @@
 
 DComEasy is an open-source Windows application for diagnosing OPC DA connections and configuring DCOM. Check permissions and RPC connectivity, browse OPC servers, and monitor live tag values. You can preview configuration changes before applying them.
 
-[**Releases**](https://github.com/Todayos/DComEasy/releases) · [User guide](docs/usage.en.md) · [Build from source](docs/development/building.en.md) · [Issues](https://github.com/Todayos/DComEasy/issues)
+[**Releases**](https://github.com/Todayos/DComEasy/releases) · [User guide](docs/usage.en.md) · [Architecture](#architecture-and-technology-stack) · [Build from source](docs/development/building.en.md) · [Issues](https://github.com/Todayos/DComEasy/issues)
 
 ## Demo
 
@@ -55,6 +55,30 @@ Choose a version on [Releases](https://github.com/Todayos/DComEasy/releases), do
 Installation and operation require no internet access. Remote checks still need network access to the target host. Windows Credential Manager stores validated credentials. Connection history omits passwords. Redact hostnames, account names, IP addresses and production data before sharing logs or reports.
 
 > **Templates are plaintext.** A `.dc` file contains JSON with the username and no password by default. If you include the OPC password for an export, anyone who can read the file can see it. Keep these files out of commits and issues.
+
+## Architecture and technology stack
+
+DComEasy is a self-contained **Windows x86** desktop application built with **C# 14 and .NET 10**. The UI and business logic run on the client PC. No separate web service or database server is required.
+
+| Layer and source | Technology and responsibilities |
+|---|---|
+| **Desktop UI**<br>[DComEasy.App](src/DComEasy.App) | Windows Forms (WinForms) provides the UI. `MainFormPresenter` handles user actions. The app draws trend charts and uses PDFsharp to export reports. |
+| **Core logic**<br>[DComEasy.Core](src/DComEasy.Core) | Plans configuration changes, reads and writes templates with System.Text.Json, schedules sampling and evaluates thresholds. |
+| **Windows integration**<br>[DComEasy.Windows](src/DComEasy.Windows) | Uses Win32 and COM to manage DCOM permissions, credentials and firewall rules. Communicates with OPC workers over named pipes. |
+
+DComEasy starts [worker processes](src/DComEasy.App/Program.cs) under the configured OPC account to discover servers, test connections and collect samples. [CompositionRoot.cs](src/DComEasy.App/CompositionRoot.cs) shows how the three projects fit together.
+
+```mermaid
+flowchart TB
+    Main["WinForms main process"] -->|Windows API| OS["Local Windows settings"]
+    Main <-->|Named pipes| Worker["OPC workers"]
+    Worker <-->|COM| Local["Local OPC DA server"]
+    Worker <-->|DCOM| Remote["Remote OPC DA server"]
+    classDef client fill:#eaf2ff,stroke:#2563eb,color:#173c76
+    classDef server fill:#e9f7ef,stroke:#32845c,color:#185236
+    class Main,Worker client
+    class Local,Remote server
+```
 
 ## Build from source
 
