@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="App.Guide.View" xml:space="preserve"><value>View steps</value></data>
+  <data name="App.Guide.Click" xml:space="preserve"><value>Click to view steps</value></data>
+  <data name="App.Guide.Shortcut" xml:space="preserve"><value>Select this cell and press Enter to view steps</value></data>
+  <data name="App.Guide.Problem" xml:space="preserve"><value>What happened</value></data>
+  <data name="App.Guide.Steps" xml:space="preserve"><value>Steps</value></data>
+  <data name="App.Guide.Verify" xml:space="preserve"><value>How to verify</value></data>
+  <data name="App.Guide.Copy" xml:space="preserve"><value>Copy command</value></data>
+  <data name="App.Guide.Copied" xml:space="preserve"><value>Copied</value></data>
+  <data name="App.Guide.ManualCopy" xml:space="preserve"><value>Press Ctrl+C</value></data>
+  <data name="App.Guide.Close" xml:space="preserve"><value>Close</value></data>
+  <data name="App.Guide.Start" xml:space="preserve"><value>Start service</value></data>
+  <data name="App.Guide.Disabled" xml:space="preserve"><value>Check startup type</value></data>
+  <data name="App.Guide.Component" xml:space="preserve"><value>Check components</value></data>
+  <data name="App.Guide.Ping" xml:space="preserve"><value>Check the RPC result</value></data>
+  <data name="App.Network.RpcSummary" xml:space="preserve"><value>{0}  ·  {1}</value></data>
+  <data name="App.Guide.Rpc.Title" xml:space="preserve"><value>Check RPC communication</value></data>
+  <data name="App.Guide.Rpc.Problem" xml:space="preserve"><value>Basic RPC did not pass. Check name resolution and TCP 135 first. This step does not use the OPC account.</value></data>
+  <data name="App.Guide.Rpc.Steps" xml:space="preserve"><value>Enter the other PC’s IP in Host and click Check. localhost tests this PC only.&#10;If it still fails, press Win + R on the target PC, paste the command below and press Enter.&#10;In Services, check that Remote Procedure Call (RPC) and RPC Endpoint Mapper are running.&#10;For access denied, ask the administrator to check RPC policies on the target. For a timeout, check firewall rules between the PCs.</value></data>
+  <data name="App.Guide.Rpc.Verify" xml:space="preserve"><value>Repeat the check on this PC. Once RPC passes, use Test on the Connection page to check OPC permissions.</value></data>
+  <data name="App.Guide.Dns" xml:space="preserve"><value>Check the target IP</value></data>
+  <data name="App.Guide.Tcp135" xml:space="preserve"><value>Check TCP 135 on the target</value></data>
+  <data name="App.Guide.Port" xml:space="preserve"><value>Check the listener</value></data>
+  <data name="App.Guide.Firewall" xml:space="preserve"><value>Check local rules</value></data>
+  <data name="App.Guide.CheckNetwork" xml:space="preserve"><value>Open Network, enter the target IP and port and run the check.</value></data>
+  <data name="App.Guide.CheckUser" xml:space="preserve"><value>Check the OPC user in Configuration and press Enter in the password box.</value></data>
+  <data name="App.Guide.SelectServer" xml:space="preserve"><value>Verify the host and click the magnifier beside ProgID to select the server again.</value></data>
+  <data name="App.Guide.CheckComponents" xml:space="preserve"><value>Run Start diagnosis to check the local OPC components.</value></data>
+  <data name="App.Guide.Service.Title" xml:space="preserve"><value>Start the OPCEnum service</value></data>
+  <data name="App.Guide.Service.Problem" xml:space="preserve"><value>OPCEnum is installed on this PC but is stopped.&#10;Skip this if you only connect to servers on other PCs.</value></data>
+  <data name="App.Guide.Service.Steps" xml:space="preserve"><value>In Configuration, verify the OPC user and select Server discovery service under Environment repairs. Click Preview changes, review the plan and confirm Apply. If the service starts, skip to verification.&#10;To start it manually, copy the command below.&#10;Press [Win] + [R], paste with [Ctrl] + [V], then press [Enter].&#10;Double-click OPCEnum and click Start. When it shows Running, click OK.</value></data>
+  <data name="App.Guide.Service.Verify" xml:space="preserve"><value>Run diagnostics again. In the overview, check that Server discovery service now passes.</value></data>
+  <data name="App.Guide.Disabled.Title" xml:space="preserve"><value>Check OPCEnum startup</value></data>
+  <data name="App.Guide.Disabled.Problem" xml:space="preserve"><value>OPCEnum is disabled on this PC. It is needed to list servers hosted here.</value></data>
+  <data name="App.Guide.Disabled.Steps" xml:space="preserve"><value>Copy the command. Press Win + R, Ctrl + V, then Enter.&#10;Double-click OPCEnum and check Startup type.&#10;If needed and permitted, ask your administrator to select Manual, click Apply, then Start.</value></data>
+  <data name="App.Guide.Disabled.Verify" xml:space="preserve"><value>Run diagnostics again and check that OPCEnum is running.</value></data>
+  <data name="App.Guide.Components.Title" xml:space="preserve"><value>Check local OPC components</value></data>
+  <data name="App.Guide.Components.Problem" xml:space="preserve"><value>A local OPC component, service or registration needs attention.</value></data>
+  <data name="App.Guide.Components.Steps" xml:space="preserve"><value>If installation files are missing or invalid, obtain the complete installer first.&#10;Open Configuration, enter the OPC credentials and press Enter in the password box.&#10;Under Environment repairs, select the relevant items and click Preview changes.&#10;Review the components and other changes, click Apply and confirm.</value></data>
+  <data name="App.Guide.Components.Verify" xml:space="preserve"><value>After repair, run diagnostics again and check the same item.</value></data>
+  <data name="App.Guide.Ping.Title" xml:space="preserve"><value>Check host reachability</value></data>
+  <data name="App.Guide.Ping.Problem" xml:space="preserve"><value>Ping did not reply. A host can block Ping and still accept connections.</value></data>
+  <data name="App.Guide.Ping.Steps" xml:space="preserve"><value>Find RPC check in the results.&#10;If it passed, test the same host on the Connection page.&#10;Otherwise, click the blue link under Details on the failed TCP 135 or RPC row.</value></data>
+  <data name="App.Guide.Ping.Verify" xml:space="preserve"><value>Use the TCP and connection results. You can leave Ping blocked.</value></data>
+  <data name="App.Guide.Dns.Title" xml:space="preserve"><value>Verify the host address</value></data>
+  <data name="App.Guide.Dns.Problem" xml:space="preserve"><value>This PC could not resolve the host name.</value></data>
+  <data name="App.Guide.Dns.Steps" xml:space="preserve"><value>If you know the IP, use it as the target in Network.&#10;Otherwise, on the target press Win + R, type cmd and press Enter. Run ipconfig and find the IPv4 address of the adapter facing this PC.&#10;On this PC, enter that IP and port 135 and start the check.</value></data>
+  <data name="App.Guide.Dns.Verify" xml:space="preserve"><value>If the IP works but the name fails, ask your administrator to check the DNS record.</value></data>
+  <data name="App.Guide.Tcp135.Title" xml:space="preserve"><value>Troubleshoot TCP 135</value></data>
+  <data name="App.Guide.Tcp135.Problem" xml:space="preserve"><value>This PC could not reach the target RPC port. The cause is still unknown.&#10;Local firewall controls affect this PC only.</value></data>
+  <data name="App.Guide.Tcp135.Steps" xml:space="preserve"><value>On this PC, enter the target IP and port 135 in Network and run the check.&#10;If it fails again, press Win + R on the target, enter the command below and press Enter.&#10;Open Network → Listening Ports. Look for TCP 135.&#10;If absent, press Win + R, enter the next command and press Enter. Locate RPC Endpoint Mapper and check that it is running.&#10;If already listening, ask the administrator to check inbound rules and the route between the PCs.</value></data>
+  <data name="App.Guide.Tcp135.Verify" xml:space="preserve"><value>Repeat the check on this PC. Once both TCP 135 and RPC pass, test the OPC connection.</value></data>
+  <data name="App.Guide.Port.Title" xml:space="preserve"><value>Check the target port</value></data>
+  <data name="App.Guide.Port.Problem" xml:space="preserve"><value>The target port was unreachable. It must match the TCP listener used by the target software.</value></data>
+  <data name="App.Guide.Port.Steps" xml:space="preserve"><value>Check the target IP and port in Network and run the test.&#10;If it still fails, press Win + R on the target, enter this command and press Enter.&#10;Open Network → Listening Ports. Find that TCP port and check the process name.&#10;Check the service if absent. If listening, ask an administrator to check inbound rules.</value></data>
+  <data name="App.Guide.Port.Verify" xml:space="preserve"><value>Repeat the test on this PC and check the TCP row for that port.</value></data>
+  <data name="App.Guide.Firewall.Title" xml:space="preserve"><value>Check local firewall rules</value></data>
+  <data name="App.Guide.Firewall.Problem" xml:space="preserve"><value>Check the local rules. Opening a port does not start a listener.</value></data>
+  <data name="App.Guide.Firewall.Steps" xml:space="preserve"><value>Copy this command. On this PC press Win + R, Ctrl + V, then Enter.&#10;Select Inbound Rules. Double-click the rule and check Protocols and Ports, Scope and the profiles under Advanced.&#10;For managed rules, give your administrator the port, protocol and source IP.</value></data>
+  <data name="App.Guide.Firewall.Verify" xml:space="preserve"><value>From the client, run a network check against this PC’s IP and actual TCP port.</value></data>
+  <data name="App.Guide.Network.Title" xml:space="preserve"><value>Check network settings</value></data>
+  <data name="App.Guide.Network.Problem" xml:space="preserve"><value>The check or local firewall operation did not finish.</value></data>
+  <data name="App.Guide.Network.Steps" xml:space="preserve"><value>For a remote check, enter the target IP and a port from 1 to 65535.&#10;Run the check and find the TCP row. RPC uses port 135 for endpoint mapping.&#10;For a local rule error, check the selected port, protocol and local administrator rights.</value></data>
+  <data name="App.Guide.Network.Verify" xml:space="preserve"><value>Repeat the original operation and check the results below.</value></data>
+  <data name="App.Guide.Diagnostic.Title" xml:space="preserve"><value>Review local settings</value></data>
+  <data name="App.Guide.Diagnostic.Problem" xml:space="preserve"><value>This check failed or could not be read.</value></data>
+  <data name="App.Guide.Diagnostic.Steps" xml:space="preserve"><value>Compare current and required values in the diagnostics overview.&#10;For read errors, give the item and error to the local administrator to check access.&#10;For DCOM permissions, review the corresponding role in the table below.</value></data>
+  <data name="App.Guide.Diagnostic.Verify" xml:space="preserve"><value>After resolving the issue, run Start diagnosis and recheck the item.</value></data>
+  <data name="App.Guide.Dcom.Title" xml:space="preserve"><value>Review DCOM settings</value></data>
+  <data name="App.Guide.Dcom.Problem" xml:space="preserve"><value>Check local settings or role permissions.</value></data>
+  <data name="App.Guide.Dcom.Steps" xml:space="preserve"><value>Compare current and required values in Diagnostics. Check the DCOM roles below.&#10;Open Configuration. Verify the OPC user and review authentication, protocols and permissions.&#10;Preview the changes. Ask an administrator about conflicting deny entries.</value></data>
+  <data name="App.Guide.Dcom.Verify" xml:space="preserve"><value>After resolving the issue, run Start diagnosis and recheck the item.</value></data>
+  <data name="App.Guide.WindowsService.Title" xml:space="preserve"><value>Check a Windows service</value></data>
+  <data name="App.Guide.WindowsService.Problem" xml:space="preserve"><value>A local service needs attention.</value></data>
+  <data name="App.Guide.WindowsService.Steps" xml:space="preserve"><value>Note the service name. Copy the command and press Win + R, Ctrl + V and Enter.&#10;Double-click the service. Check its status and startup type.&#10;If missing, disabled or unable to start, report the name and error to the local administrator.</value></data>
+  <data name="App.Guide.WindowsService.Verify" xml:space="preserve"><value>After resolving the issue, run Start diagnosis and recheck the item.</value></data>
+  <data name="App.Guide.Configuration.Title" xml:space="preserve"><value>Review configuration</value></data>
+  <data name="App.Guide.Configuration.Problem" xml:space="preserve"><value>Some changes may have taken effect.</value></data>
+  <data name="App.Guide.Configuration.Steps" xml:space="preserve"><value>Review the failed step and code in Configuration.&#10;Run diagnostics. If rollback failed, keep the log and contact the administrator first.&#10;After resolving the issue, preview remaining changes again.</value></data>
+  <data name="App.Guide.Configuration.Verify" xml:space="preserve"><value>After resolving the issue, run Start diagnosis and recheck the item.</value></data>
+  <data name="App.Guide.User.Title" xml:space="preserve"><value>Verify the OPC user</value></data>
+  <data name="App.Guide.User.Problem" xml:space="preserve"><value>A verified Windows account is required on this PC.</value></data>
+  <data name="App.Guide.User.Steps" xml:space="preserve"><value>Check the local user under OPC credentials in Configuration.&#10;Type the current password and press Enter in the password box.&#10;On failure, check the reason below the fields.</value></data>
+  <data name="App.Guide.User.Verify" xml:space="preserve"><value>Press Enter in the password box in Configuration. Check that verification passes.</value></data>
+  <data name="App.Guide.MissingUser.Title" xml:space="preserve"><value>Check the local account</value></data>
+  <data name="App.Guide.MissingUser.Problem" xml:space="preserve"><value>The specified user was not found on this PC.</value></data>
+  <data name="App.Guide.MissingUser.Steps" xml:space="preserve"><value>Check the name in Configuration.&#10;If an account exists, use its name and password.&#10;If a new user is needed and authorized, open user management, choose Create user and check the name before confirming.</value></data>
+  <data name="App.Guide.MissingUser.Verify" xml:space="preserve"><value>Press Enter in the password box in Configuration. Check that verification passes.</value></data>
+  <data name="App.Guide.Account.Title" xml:space="preserve"><value>Check Windows account status</value></data>
+  <data name="App.Guide.Account.Problem" xml:space="preserve"><value>The account may be locked, disabled or expired.</value></data>
+  <data name="App.Guide.Account.Steps" xml:space="preserve"><value>Pause further attempts. Note the status and user name.&#10;Ask an administrator to press Win + R on this PC, enter this command and press Enter.&#10;Under Local Users and Groups → Users, open the account. Ask the administrator to check policy for expiry dates or missing options.</value></data>
+  <data name="App.Guide.Account.Verify" xml:space="preserve"><value>Press Enter in the password box in Configuration. Check that verification passes.</value></data>
+  <data name="App.Guide.Password.Title" xml:space="preserve"><value>Update an expired password</value></data>
+  <data name="App.Guide.Password.Problem" xml:space="preserve"><value>The local OPC password expired or must change at sign-in.</value></data>
+  <data name="App.Guide.Password.Steps" xml:space="preserve"><value>Have the account owner sign in to Windows and set a new password when prompted.&#10;If sign-in fails, ask the local administrator. The FAQ in Diagnostics → Quick help also explains password recovery.&#10;Enter the updated password in Configuration.</value></data>
+  <data name="App.Guide.Password.Verify" xml:space="preserve"><value>Press Enter in the password box in Configuration. Check that verification passes.</value></data>
+  <data name="App.Guide.Connection.Title" xml:space="preserve"><value>Check connection settings</value></data>
+  <data name="App.Guide.Connection.Problem" xml:space="preserve"><value>Testing requires a host and OPC DA server identifier.</value></data>
+  <data name="App.Guide.Connection.Steps" xml:space="preserve"><value>Enter the actual IP address and check the port, normally 135.&#10;Click the magnifier beside ProgID and select the server.&#10;For manual entry, verify the ProgID and clear any uncertain CLSID. A known CLSID can be entered directly.</value></data>
+  <data name="App.Guide.Connection.Verify" xml:space="preserve"><value>Select the server and click Test. Check the latest result.</value></data>
+  <data name="App.Guide.Discovery.Title" xml:space="preserve"><value>Check server discovery</value></data>
+  <data name="App.Guide.Discovery.Problem" xml:space="preserve"><value>This client could not list the target OPC DA servers.</value></data>
+  <data name="App.Guide.Discovery.Steps" xml:space="preserve"><value>Check the target IP and port 135 in Network. If the check fails, click the blue link under Details in that row.&#10;If it passes, verify the user in Configuration and click the magnifier beside ProgID.&#10;If still empty, ask the target administrator to press Win + R, run services.msc and check OPCEnum. You can test a known CLSID directly.</value></data>
+  <data name="App.Guide.Discovery.Verify" xml:space="preserve"><value>Select the server and click Test. Check the latest result.</value></data>
+  <data name="App.Guide.Access.Title" xml:space="preserve"><value>Investigate access denied</value></data>
+  <data name="App.Guide.Access.Problem" xml:space="preserve"><value>Access was denied. Check which account was used.</value></data>
+  <data name="App.Guide.Access.Steps" xml:space="preserve"><value>Verify the OPC name and password in Configuration.&#10;Check the target IP, server and test user in the current connection result.&#10;If still denied, give the target administrator the host, user name, time and error code to check DCOM launch, activation and access rights.</value></data>
+  <data name="App.Guide.Access.Verify" xml:space="preserve"><value>Select the server and click Test. Check the latest result.</value></data>
+  <data name="App.Guide.Probe.Title" xml:space="preserve"><value>Investigate a failed connection</value></data>
+  <data name="App.Guide.Probe.Problem" xml:space="preserve"><value>Use the stage and error code from this attempt.</value></data>
+  <data name="App.Guide.Probe.Steps" xml:space="preserve"><value>In Network, enter the host, OPC server and port from this result and start the check.&#10;If a check fails, follow the blue link in its details column.&#10;If connectivity is normal, ask the target administrator to check the OPC service and event logs using the time and error code above.</value></data>
+  <data name="App.Guide.Probe.Verify" xml:space="preserve"><value>Select the server and click Test. Check the latest result.</value></data>
+  <data name="App.Guide.Template.Title" xml:space="preserve"><value>Check the configuration template</value></data>
+  <data name="App.Guide.Template.Problem" xml:space="preserve"><value>Import or export did not complete.</value></data>
+  <data name="App.Guide.Template.Steps" xml:space="preserve"><value>Open templates in Configuration. Import an intact .dc file no larger than 1 MiB.&#10;For an incompatible format, export again from a compatible version on the source PC.&#10;For export, choose a writable folder restricted to authorized users.</value></data>
+  <data name="App.Guide.Template.Verify" xml:space="preserve"><value>Review the imported values before previewing changes. For export, check that the .dc file exists.</value></data>
+  <data name="App.Guide.Read.Title" xml:space="preserve"><value>Check an OPC item</value></data>
+  <data name="App.Guide.Read.Problem" xml:space="preserve"><value>Browsing or reading an item failed.</value></data>
+  <data name="App.Guide.Read.Steps" xml:space="preserve"><value>First verify the OPC connection.&#10;Click Refresh nodes and expand each branch, or enter a complete ItemID in search and press Enter.&#10;Right-click the item in the monitor list and read once. If it fails, check the ItemID and read access.</value></data>
+  <data name="App.Guide.Read.Verify" xml:space="preserve"><value>Check the value, quality and error. Use a readable item for testing.</value></data>
+  <data name="App.Guide.Monitor.Title" xml:space="preserve"><value>Check the monitoring task</value></data>
+  <data name="App.Guide.Monitor.Problem" xml:space="preserve"><value>A task needs a working connection, credentials and readable items.</value></data>
+  <data name="App.Guide.Monitor.Steps" xml:space="preserve"><value>Test the connection to the server used by this task.&#10;In Monitoring, click the task gear and check the items. Use Add items, select items and click Add if needed.&#10;Check the interval and report folder. Save changes only when the task is stopped.</value></data>
+  <data name="App.Guide.Monitor.Verify" xml:space="preserve"><value>Start the task and check the latest time and values in the trend window.</value></data>
+  <data name="App.Guide.Trend.Title" xml:space="preserve"><value>Check trend sampling</value></data>
+  <data name="App.Guide.Trend.Problem" xml:space="preserve"><value>Sampling needs attention.</value></data>
+  <data name="App.Guide.Trend.Steps" xml:space="preserve"><value>Clear the search in sample details. Select a failed value and read its quality and error below.&#10;In the connection test, read the same ItemID from the same server.&#10;If available, retry live acquisition. Resume the view if paused.</value></data>
+  <data name="App.Guide.Trend.Verify" xml:space="preserve"><value>Check the latest time row, value and quality in sample details.</value></data>
+  <data name="App.Guide.Reports.Title" xml:space="preserve"><value>Check monitoring reports</value></data>
+  <data name="App.Guide.Reports.Problem" xml:space="preserve"><value>A report could not be created or opened.</value></data>
+  <data name="App.Guide.Reports.Steps" xml:space="preserve"><value>Right-click the task in Monitoring and view error details.&#10;Check the output directory in task settings. Press Win + E, paste the path into the address bar and press Enter. Check folder access.&#10;Once resolved, use Retry failed reports in the task menu if available.</value></data>
+  <data name="App.Guide.Reports.Verify" xml:space="preserve"><value>Click the report count and check that the generated report opens.</value></data>
+  <data name="App.Guide.Export.Title" xml:space="preserve"><value>Check the save location</value></data>
+  <data name="App.Guide.Export.Problem" xml:space="preserve"><value>The file could not be saved.</value></data>
+  <data name="App.Guide.Export.Steps" xml:space="preserve"><value>Press Win + E and check free disk space.&#10;Close the program using the file or choose a different file name.&#10;Export again to a folder where you have write access.</value></data>
+  <data name="App.Guide.Export.Verify" xml:space="preserve"><value>Open the new file in that folder and check its contents.</value></data>
+  <data name="App.Guide.TaskInput.Title" xml:space="preserve"><value>Check task settings</value></data>
+  <data name="App.Guide.TaskInput.Problem" xml:space="preserve"><value>Review the sampling interval, trigger condition or task details.</value></data>
+  <data name="App.Guide.TaskInput.Steps" xml:space="preserve"><value>Use a unique task name. Enter a whole number of seconds from 1 to 3600 for the interval.&#10;Enter 0–60 seconds before and after the trigger. If enabled, select a point, set it as the trigger, choose a comparison and enter a numeric threshold.&#10;Browse to a writable report output folder.</value></data>
+  <data name="App.Guide.TaskInput.Verify" xml:space="preserve"><value>Check that the validation warning is gone and click Save.</value></data>
+  <data name="App.Guide.Clipboard.Title" xml:space="preserve"><value>Copy the selection</value></data>
+  <data name="App.Guide.Clipboard.Problem" xml:space="preserve"><value>The clipboard was busy.</value></data>
+  <data name="App.Guide.Clipboard.Steps" xml:space="preserve"><value>Close other dialogs that may be using the clipboard and wait a few seconds.&#10;Return to the original window, select the text or cells and press Ctrl + C.</value></data>
+  <data name="App.Guide.Clipboard.Verify" xml:space="preserve"><value>Open Notepad and press Ctrl + V to check the result.</value></data>
+  <data name="App.Guide.Timeout" xml:space="preserve"><value>Connection timed out</value></data>
+  <data name="App.Guide.Refused" xml:space="preserve"><value>Connection refused</value></data>
+  <data name="App.Guide.Preview.Title" xml:space="preserve"><value>Refresh the preview</value></data>
+  <data name="App.Guide.Preview.Problem" xml:space="preserve"><value>Diagnostics may be missing or the preview may be out of date.</value></data>
+  <data name="App.Guide.Preview.Steps" xml:space="preserve"><value>In Diagnostics, run Start diagnosis and wait for completion.&#10;In Configuration, review credentials, authentication and protocols. Keep at least one protocol when replacing the list.&#10;Preview changes and review the proposed items.</value></data>
+  <data name="App.Guide.Preview.Verify" xml:space="preserve"><value>Verify the preview matches the selection. Preview again after editing settings.</value></data>
+  <data name="App.Guide.AccountManagement.Title" xml:space="preserve"><value>Check a local account operation</value></data>
+  <data name="App.Guide.AccountManagement.Problem" xml:space="preserve"><value>The local account or credential operation did not finish.</value></data>
+  <data name="App.Guide.AccountManagement.Steps" xml:space="preserve"><value>Check the OPC user in Configuration. Record the error code without sharing the password.&#10;If the account identity changed or the account is unmanaged, stop deletion. Ask an administrator to check its identity and permissions.&#10;For credential storage errors, press Win + R, enter this command and press Enter. Review Windows Credentials.</value></data>
+  <data name="App.Guide.AccountManagement.Verify" xml:space="preserve"><value>Enter the current password for the intended user in Configuration and press Enter.</value></data>
+  <data name="App.Network.CompletedWithInfo" xml:space="preserve"><value>{0} checks, {1} passed, {2} informational, {3} need attention.</value></data>
+  <data name="App.Guide.DiscoveryAccess.Title" xml:space="preserve"><value>Investigate OPCEnum access denied</value></data>
+  <data name="App.Guide.DiscoveryAccess.Problem" xml:space="preserve"><value>The target server denied enumeration. Check the account and server on this client first.</value></data>
+  <data name="App.Guide.DiscoveryAccess.Steps" xml:space="preserve"><value>In Configuration, check the OPC user. Enter the password and press Enter.&#10;If you know the OPC server CLSID, use it in the connection test. Leave the OPCEnum CLSID out.&#10;If discovery is required, ask the target administrator to press Win + R, enter dcomcnfg and press Enter.&#10;In Component Services → Computers → My Computer → DCOM Config, right-click OPCEnum. Open Properties → Security and review this user’s remote launch, activation and access rights.</value></data>
+  <data name="App.Guide.DiscoveryAccess.Verify" xml:space="preserve"><value>On the connection page, click the magnifier beside ProgID and check the list of servers.</value></data>
+  <data name="App.Guide.OpcPort.Title" xml:space="preserve"><value>Check OPC dynamic ports</value></data>
+  <data name="App.Guide.OpcPort.Problem" xml:space="preserve"><value>TCP 135 locates the service. OPCEnum and the OPC server can change ports after a restart.</value></data>
+  <data name="App.Guide.OpcPort.Steps" xml:space="preserve"><value>Verify the OPC user on Apply Configuration. Enter the host and the ProgID or CLSID on Network Check and start the check.&#10;For a timeout, press Win + R on the target, paste the command below and press Enter.&#10;Under Inbound Rules, ask the administrator to allow dynamic TCP RPC for the affected program only from the client. Keep the firewall on.&#10;If refused, check the service. If access is denied, check the OPC account and application DCOM permissions.</value></data>
+  <data name="App.Guide.OpcPort.Verify" xml:space="preserve"><value>Run the check again. Confirm both ports connected, then read an item on Connection Test.</value></data>
+  <data name="App.Guide.Package" xml:space="preserve"><value>Get full installer</value></data>
+  <data name="App.Guide.Registration" xml:space="preserve"><value>Preview registration repair</value></data>
+  <data name="App.Guide.Replacement" xml:space="preserve"><value>Review replacement</value></data>
+  <data name="App.Guide.Install" xml:space="preserve"><value>Preview installation</value></data>
+</root>

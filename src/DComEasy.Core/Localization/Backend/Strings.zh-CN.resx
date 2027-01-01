@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="Backend.Join" xml:space="preserve"><value>{0}{1}{2}</value></data>
+  <data name="Backend.Probe.LocalMissing" xml:space="preserve"><value>本机未注册 OPC.Automation COM 组件。</value></data>
+  <data name="Backend.Probe.LocalInstall" xml:space="preserve"><value>在本机安装并注册匹配程序位数的 OPC Core Components/OPC.Automation，然后重试。</value></data>
+  <data name="Backend.Probe.LocalActivation" xml:space="preserve"><value>本机 OPC.Automation 组件无法激活。</value></data>
+  <data name="Backend.Probe.LocalCheck" xml:space="preserve"><value>检查本机 OPC Core Components/OPC.Automation 的安装、注册和程序位数。</value></data>
+  <data name="Backend.Probe.AccessDenied" xml:space="preserve"><value>DCOM 访问被拒绝；该 HRESULT 不能单独确定是哪一项权限或策略导致。</value></data>
+  <data name="Backend.Probe.AccessCheck" xml:space="preserve"><value>检查远端 DCOM 启动/激活权限、访问权限及账户映射。</value></data>
+  <data name="Backend.Probe.RpcUnavailable" xml:space="preserve"><value>RPC 服务器不可用。</value></data>
+  <data name="Backend.Probe.RpcCheck" xml:space="preserve"><value>检查远端 RPC 服务、防火墙 TCP 135 和动态 RPC 端口。</value></data>
+  <data name="Backend.Probe.RemoteClassMissing" xml:space="preserve"><value>远端未找到请求的 COM 类注册。</value></data>
+  <data name="Backend.Probe.RemoteClassCheck" xml:space="preserve"><value>检查 ProgID/CLSID、远端 OPC Server 的 32 位注册；按 ProgID 连接时还要检查 OPCEnum 及 OPC Core Components。</value></data>
+  <data name="Backend.Probe.InterfaceMissing" xml:space="preserve"><value>远端对象不支持所需的 OPC DA 接口。</value></data>
+  <data name="Backend.Probe.InterfaceCheck" xml:space="preserve"><value>确认目标确实是 OPC DA Server，并核对 OPCEnum、OPC Core Components 和接口版本；也可填写准确 CLSID 后重试。</value></data>
+  <data name="Backend.Probe.ServerStartFailed" xml:space="preserve"><value>远端 COM 服务器启动失败。</value></data>
+  <data name="Backend.Probe.ServerStartCheck" xml:space="preserve"><value>检查 OPC Server 服务/进程、DCOM 标识和启动权限。</value></data>
+  <data name="Backend.Probe.Unknown" xml:space="preserve"><value>连接测试在 COM 阶段返回未分类错误。</value></data>
+  <data name="Backend.Probe.UnknownCheck" xml:space="preserve"><value>结合错误码检查远端 OPC Server、Windows 事件日志和 DCOM 配置。</value></data>
+  <data name="Backend.Probe.Success" xml:space="preserve"><value>已使用指定 OPC 用户完成远程 OPC DA 激活和状态读取。</value></data>
+  <data name="Backend.Category.System" xml:space="preserve"><value>系统</value></data>
+  <data name="Backend.Category.Identity" xml:space="preserve"><value>当前身份</value></data>
+  <data name="Backend.Category.CurrentUser" xml:space="preserve"><value>当前用户</value></data>
+  <data name="Backend.Category.Network" xml:space="preserve"><value>网络</value></data>
+  <data name="Backend.Category.Service" xml:space="preserve"><value>服务</value></data>
+  <data name="Backend.Category.Port" xml:space="preserve"><value>端口</value></data>
+  <data name="Backend.Category.Firewall" xml:space="preserve"><value>防火墙</value></data>
+  <data name="Backend.Category.Permissions" xml:space="preserve"><value>DCOM 权限</value></data>
+  <data name="Backend.Category.OpcUser" xml:space="preserve"><value>OPC 用户</value></data>
+  <data name="Backend.Category.Basic" xml:space="preserve"><value>DCOM 基础配置</value></data>
+  <data name="Backend.Inspection.Computer" xml:space="preserve"><value>计算机名</value></data>
+  <data name="Backend.Inspection.WindowsVersion" xml:space="preserve"><value>Windows 版本</value></data>
+  <data name="Backend.Inspection.OsArchitecture" xml:space="preserve"><value>操作系统架构</value></data>
+  <data name="Backend.Inspection.ProcessArchitecture" xml:space="preserve"><value>程序架构</value></data>
+  <data name="Backend.Inspection.LoginUser" xml:space="preserve"><value>登录用户</value></data>
+  <data name="Backend.Inspection.UserSid" xml:space="preserve"><value>用户 SID</value></data>
+  <data name="Backend.Inspection.AuthenticationType" xml:space="preserve"><value>身份验证类型</value></data>
+  <data name="Backend.Inspection.Elevation" xml:space="preserve"><value>管理员提升</value></data>
+  <data name="Backend.Inspection.RunUser" xml:space="preserve"><value>助手运行用户</value></data>
+  <data name="Backend.Inspection.RunUserRequirement" xml:space="preserve"><value>当前进程身份；使用其他管理员提权时不一定是桌面登录用户</value></data>
+  <data name="Backend.State.Unreadable" xml:space="preserve"><value>无法读取</value></data>
+  <data name="Backend.State.Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Backend.State.Elevated" xml:space="preserve"><value>已提升</value></data>
+  <data name="Backend.State.NotElevated" xml:space="preserve"><value>未提升</value></data>
+  <data name="Backend.State.NoAddress" xml:space="preserve"><value>未解析到地址</value></data>
+  <data name="Backend.State.Unavailable" xml:space="preserve"><value>不存在或无法读取</value></data>
+  <data name="Backend.State.NotListening" xml:space="preserve"><value>未监听</value></data>
+  <data name="Backend.State.Enabled" xml:space="preserve"><value>已启用</value></data>
+  <data name="Backend.State.Off" xml:space="preserve"><value>已关闭</value></data>
+  <data name="Backend.State.CheckFailed" xml:space="preserve"><value>检查失败</value></data>
+  <data name="Backend.State.ReadFailed" xml:space="preserve"><value>读取失败</value></data>
+  <data name="Backend.State.NotConfigured" xml:space="preserve"><value>未配置</value></data>
+  <data name="Backend.State.Unset" xml:space="preserve"><value>未设置</value></data>
+  <data name="Backend.Inspection.AdminReady" xml:space="preserve"><value>当前进程具备执行配置所需的管理员权限。</value></data>
+  <data name="Backend.Inspection.AdminRequired" xml:space="preserve"><value>配置操作需要接受 UAC 提升。</value></data>
+  <data name="Backend.Inspection.LocalIp" xml:space="preserve"><value>本机 IP 地址</value></data>
+  <data name="Backend.Inspection.ServiceRunning" xml:space="preserve"><value>DCOM/RPC 必需服务正在运行。</value></data>
+  <data name="Backend.Inspection.ServiceStopped" xml:space="preserve"><value>该服务未运行，DCOM 通信将不可用。</value></data>
+  <data name="Backend.Inspection.TcpMissing" xml:space="preserve"><value>TCP 135 未监听，远程 DCOM 无法通过 Endpoint Mapper 获取动态端点。</value></data>
+  <data name="Backend.Inspection.TcpReady" xml:space="preserve"><value>检测到本机 TCP 135 监听。</value></data>
+  <data name="Backend.Firewall.Domain" xml:space="preserve"><value>域</value></data>
+  <data name="Backend.Firewall.Private" xml:space="preserve"><value>专用</value></data>
+  <data name="Backend.Firewall.Public" xml:space="preserve"><value>公用</value></data>
+  <data name="Backend.Firewall.InboundRequired" xml:space="preserve"><value>需要入站规则允许 TCP 135 和 RPC 动态端口。</value></data>
+  <data name="Backend.Firewall.DisabledNote" xml:space="preserve"><value>防火墙关闭不代表网络边界设备已放行。</value></data>
+  <data name="Backend.Firewall.Unnamed" xml:space="preserve"><value>未命名规则</value></data>
+  <data name="Backend.Firewall.Inbound" xml:space="preserve"><value>RPC/DCOM 入站允许规则</value></data>
+  <data name="Backend.Firewall.NoMatch" xml:space="preserve"><value>未找到明确匹配规则</value></data>
+  <data name="Backend.Firewall.NoMatchDetail" xml:space="preserve"><value>未找到已启用且适用于当前配置文件的 TCP 135/RPC 入站允许规则；仍需结合组策略和网络防火墙确认。</value></data>
+  <data name="Backend.Firewall.Any" xml:space="preserve"><value>任意</value></data>
+  <data name="Backend.Firewall.Unspecified" xml:space="preserve"><value>未指定</value></data>
+  <data name="Backend.Inspection.Section" xml:space="preserve"><value>分段检查</value></data>
+  <data name="Backend.Inspection.RoleMatrix" xml:space="preserve"><value>角色权限矩阵</value></data>
+  <data name="Backend.Inspection.RoleRequirement" xml:space="preserve"><value>可读取访问权限、启动和激活权限的限制值与默认值</value></data>
+  <data name="Backend.Inspection.AvailableProtocols" xml:space="preserve"><value>可用默认协议</value></data>
+  <data name="Backend.Inspection.ProtocolReadRequirement" xml:space="preserve"><value>读取 Windows 已注册的 RPC 协议</value></data>
+  <data name="Backend.User.InputName" xml:space="preserve"><value>界面用户名</value></data>
+  <data name="Backend.User.NotEntered" xml:space="preserve"><value>未输入</value></data>
+  <data name="Backend.User.EnterName" xml:space="preserve"><value>请输入准备供 OPC DA 使用的本地用户名；检查不需要密码。</value></data>
+  <data name="Backend.User.Requirement" xml:space="preserve"><value>本地用户存在且已启用</value></data>
+  <data name="Backend.User.QueryFailed" xml:space="preserve"><value>查询失败</value></data>
+  <data name="Backend.User.MissingDetail" xml:space="preserve"><value>本机用户不存在。</value></data>
+  <data name="Backend.User.Enabled" xml:space="preserve"><value>存在且已启用</value></data>
+  <data name="Backend.User.Missing" xml:space="preserve"><value>不存在</value></data>
+  <data name="Backend.User.Disabled" xml:space="preserve"><value>已禁用</value></data>
+  <data name="Backend.User.Locked" xml:space="preserve"><value>已锁定</value></data>
+  <data name="Backend.User.Expired" xml:space="preserve"><value>已过期</value></data>
+  <data name="Backend.User.MustChange" xml:space="preserve"><value>登录时必须修改密码</value></data>
+  <data name="Backend.Dll.Check" xml:space="preserve"><value>OPC DA 自动化访问检查</value></data>
+  <data name="Backend.Dll.RequirementPair" xml:space="preserve"><value>两个内置 OPC Automation DLL 均已正确部署，并完成 32 位 COM 注册</value></data>
+  <data name="Backend.Dll.Ready" xml:space="preserve"><value>组件已正确安装，可以使用</value></data>
+  <data name="Backend.Dll.Missing" xml:space="preserve"><value>系统目录中不存在</value></data>
+  <data name="Backend.Dll.Different" xml:space="preserve"><value>系统文件与内置文件不一致</value></data>
+  <data name="Backend.Dll.Invalid" xml:space="preserve"><value>内置文件校验失败</value></data>
+  <data name="Backend.Dll.ActivationFailed" xml:space="preserve"><value>已注册，但本机激活失败</value></data>
+  <data name="Backend.Dll.RegistrationInvalid" xml:space="preserve"><value>32 位 COM 注册无效</value></data>
+  <data name="Backend.Dll.Requirement" xml:space="preserve"><value>组件版本匹配，能够正常使用</value></data>
+  <data name="Backend.Opc.Check" xml:space="preserve"><value>OPC Core Components 检查</value></data>
+  <data name="Backend.Opc.Requirement" xml:space="preserve"><value>能够读取 OPC Core Components、OPCEnum 和 Proxy/Stub 状态</value></data>
+  <data name="Backend.Opc.RepairHint" xml:space="preserve"><value>修复运行组件</value></data>
+  <data name="Backend.Opc.Version" xml:space="preserve"><value>OPC Core Components 已安装版本</value></data>
+  <data name="Backend.Opc.NotDetected" xml:space="preserve"><value>未检测到</value></data>
+  <data name="Backend.Opc.VersionReady" xml:space="preserve"><value>无需处理</value></data>
+  <data name="Backend.Opc.VersionRequirement" xml:space="preserve"><value>3.1.4.132 或更高版本</value></data>
+  <data name="Backend.Opc.Registration" xml:space="preserve"><value>OPCEnum COM 注册（32 位）</value></data>
+  <data name="Backend.Opc.RegistrationReady" xml:space="preserve"><value>无需处理</value></data>
+  <data name="Backend.Opc.RegistrationRequirement" xml:space="preserve"><value>OPCEnum CLSID 与 IOPCServerList2 代理均完成 32 位 COM 注册</value></data>
+  <data name="Backend.Opc.Service" xml:space="preserve"><value>OPCEnum Windows 服务</value></data>
+  <data name="Backend.Opc.ServiceRunning" xml:space="preserve"><value>无需处理</value></data>
+  <data name="Backend.Opc.StartRecommended" xml:space="preserve"><value>服务器发现服务尚未启动。如需让其他客户端查找本机 OPC 服务器，请启动 OPCEnum 服务。</value></data>
+  <data name="Backend.Opc.ServiceRequirement" xml:space="preserve"><value>服务已安装、允许启动，并保持运行</value></data>
+  <data name="Backend.Opc.ClassMissing" xml:space="preserve"><value>OPCEnum CLSID 未注册</value></data>
+  <data name="Backend.Opc.ProxyMissing" xml:space="preserve"><value>IOPCServerList2 32 位代理未注册</value></data>
+  <data name="Backend.State.Registered" xml:space="preserve"><value>已注册</value></data>
+  <data name="Backend.State.ServiceMissing" xml:space="preserve"><value>服务未安装</value></data>
+  <data name="Backend.State.ServiceDisabled" xml:space="preserve"><value>服务已禁用</value></data>
+  <data name="Backend.State.Running" xml:space="preserve"><value>正在运行</value></data>
+  <data name="Backend.State.InstalledStopped" xml:space="preserve"><value>已安装，尚未启动</value></data>
+  <data name="Backend.Rpc.Range" xml:space="preserve"><value>RPC 动态端口范围</value></data>
+  <data name="Backend.Rpc.DefaultRange" xml:space="preserve"><value>未检测到 RPC Internet 自定义范围，显示 Windows Vista/Server 2008 及更高版本的默认范围。</value></data>
+  <data name="Backend.Rpc.InvalidRange" xml:space="preserve"><value>RPC Internet 端口配置包含无效端口或范围。</value></data>
+  <data name="Backend.Dcom.Authentication" xml:space="preserve"><value>默认身份验证级别</value></data>
+  <data name="Backend.Dcom.AuthenticationDetail" xml:space="preserve"><value>当前值仅用于展示；是否修改由用户在执行配置页指定。</value></data>
+  <data name="Backend.Dcom.AuthenticationRequirement" xml:space="preserve"><value>由用户在执行配置页指定；默认保持当前值</value></data>
+  <data name="Backend.Dcom.Protocols" xml:space="preserve"><value>默认协议</value></data>
+  <data name="Backend.Dcom.ProtocolsReady" xml:space="preserve"><value>已配置默认协议；可在执行配置页调整协议及优先顺序。</value></data>
+  <data name="Backend.Dcom.ProtocolsRequired" xml:space="preserve"><value>执行配置时至少选择一个当前系统支持的协议。</value></data>
+  <data name="Backend.Dcom.ProtocolRequirement" xml:space="preserve"><value>至少配置一个由用户选择的默认协议</value></data>
+  <data name="Backend.Dcom.RegistryMissing" xml:space="preserve"><value>注册表值不存在</value></data>
+  <data name="Backend.Dcom.NoDacl" xml:space="preserve"><value>安全描述符没有 DACL</value></data>
+  <data name="Backend.Dcom.AccessRights" xml:space="preserve"><value>本地访问、远程访问</value></data>
+  <data name="Backend.Dcom.LaunchRights" xml:space="preserve"><value>本地启动、远程启动、本地激活、远程激活</value></data>
+  <data name="Backend.Dcom.MeetsRequirements" xml:space="preserve"><value>所有目标用户/组均已获得所需权限。</value></data>
+  <data name="Backend.Firewall.Profile" xml:space="preserve"><value>{0}配置文件</value></data>
+  <data name="Backend.Firewall.MatchCount" xml:space="preserve"><value>找到 {0} 条</value></data>
+  <data name="Backend.Firewall.RuleDetail" xml:space="preserve"><value>{0} [端口={1}, 服务={2}]</value></data>
+  <data name="Backend.Error.WithCode" xml:space="preserve"><value>{0} [{1}]</value></data>
+  <data name="Backend.Error.WithHresult" xml:space="preserve"><value>{0} (0x{1})</value></data>
+  <data name="Backend.Dll.TargetPath" xml:space="preserve"><value>目标路径：{0}</value></data>
+  <data name="Backend.Rpc.CustomRange" xml:space="preserve"><value>自定义范围；Internet 可用={0}，默认使用={1}。</value></data>
+  <data name="Backend.Dcom.InvalidDescriptor" xml:space="preserve"><value>安全描述符无效：{0}</value></data>
+  <data name="Backend.Dcom.MissingRights" xml:space="preserve"><value>缺少或权限不足：{0}</value></data>
+  <data name="Backend.Dcom.ConfiguredCount" xml:space="preserve"><value>{0}/{1} 个用户/组已配置</value></data>
+  <data name="Backend.Dcom.AclRequirement" xml:space="preserve"><value>{0} 个目标用户/组：{1}</value></data>
+  <data name="Backend.Authentication.KeepCurrent" xml:space="preserve"><value>保持当前值</value></data>
+  <data name="Backend.Authentication.None" xml:space="preserve"><value>无</value></data>
+  <data name="Backend.Authentication.Connect" xml:space="preserve"><value>连接</value></data>
+  <data name="Backend.Authentication.Call" xml:space="preserve"><value>调用</value></data>
+  <data name="Backend.Authentication.Packet" xml:space="preserve"><value>数据包</value></data>
+  <data name="Backend.Authentication.PacketIntegrity" xml:space="preserve"><value>数据包完整性</value></data>
+  <data name="Backend.Authentication.PacketPrivacy" xml:space="preserve"><value>数据包隐私</value></data>
+  <data name="Backend.Authentication.Default" xml:space="preserve"><value>Windows 系统默认（连接）</value></data>
+  <data name="Backend.Authentication.Invalid" xml:space="preserve"><value>无效值 ({0})</value></data>
+  <data name="Backend.Protocol.Tcp" xml:space="preserve"><value>面向连接的 TCP/IP</value></data>
+  <data name="Backend.Protocol.Http" xml:space="preserve"><value>RPC over HTTP</value></data>
+  <data name="Backend.Protocol.Pipe" xml:space="preserve"><value>命名管道</value></data>
+  <data name="Backend.Protocol.Udp" xml:space="preserve"><value>UDP/IP 数据报</value></data>
+  <data name="Backend.Protocol.Spx" xml:space="preserve"><value>面向连接的 SPX</value></data>
+  <data name="Backend.Protocol.Ipx" xml:space="preserve"><value>IPX 数据报</value></data>
+  <data name="Backend.User.RestoreState" xml:space="preserve"><value>请先在 Windows 用户管理中恢复账户状态后重试。</value></data>
+  <data name="Backend.User.PasswordRejected" xml:space="preserve"><value>现有用户的密码验证失败，未修改该用户密码。</value></data>
+  <data name="Backend.User.CheckPassword" xml:space="preserve"><value>请确认密码后重试。</value></data>
+  <data name="Backend.User.CreatedValidationFailed" xml:space="preserve"><value>用户已创建，但凭据验证失败。</value></data>
+  <data name="Backend.User.CheckPolicy" xml:space="preserve"><value>请检查本机账户策略和事件日志。</value></data>
+  <data name="Backend.User.StateDisabled" xml:space="preserve"><value>现有用户已被禁用。</value></data>
+  <data name="Backend.User.StateLocked" xml:space="preserve"><value>现有用户已被锁定。</value></data>
+  <data name="Backend.User.StateExpired" xml:space="preserve"><value>现有用户已过期。</value></data>
+  <data name="Backend.User.StateMustChange" xml:space="preserve"><value>现有用户的密码已过期，或被要求在下次登录时修改密码。</value></data>
+  <data name="Backend.User.StateUnavailable" xml:space="preserve"><value>现有用户状态不可用。</value></data>
+  <data name="Backend.User.Platform" xml:space="preserve"><value>本地用户操作只能在 Windows 上执行。</value></data>
+  <data name="Backend.User.CreatedSidFailed" xml:space="preserve"><value>用户已创建，但无法解析其 SID。</value></data>
+  <data name="Backend.User.PasswordPlatform" xml:space="preserve"><value>密码验证只能在 Windows 上执行。</value></data>
+  <data name="Backend.User.PasswordPolicy" xml:space="preserve"><value>密码不符合本机密码策略，可能过短、重复或不满足其他策略要求。</value></data>
+  <data name="Backend.User.PasswordLong" xml:space="preserve"><value>密码超过本机策略允许的长度。</value></data>
+  <data name="Backend.User.PasswordComplexity" xml:space="preserve"><value>密码不符合本机复杂性策略。</value></data>
+  <data name="Backend.User.PasswordFilter" xml:space="preserve"><value>密码未通过本机密码筛选器。</value></data>
+  <data name="Backend.User.AlreadyExists" xml:space="preserve"><value>本地用户已存在，未修改其密码。</value></data>
+  <data name="Backend.User.Comment" xml:space="preserve"><value>DComEasy 创建的 OPC DCOM 本地用户</value></data>
+  <data name="Backend.Credential.Read" xml:space="preserve"><value>读取已保存的 OPC 用户凭据失败。</value></data>
+  <data name="Backend.Credential.NameMissing" xml:space="preserve"><value>已保存的 OPC 用户凭据缺少用户名。</value></data>
+  <data name="Backend.Credential.Reenter" xml:space="preserve"><value>请清除已保存凭据后重新输入。</value></data>
+  <data name="Backend.Credential.Parse" xml:space="preserve"><value>解析已保存的 OPC 用户凭据失败。</value></data>
+  <data name="Backend.Credential.Save" xml:space="preserve"><value>保存 OPC 用户凭据失败。</value></data>
+  <data name="Backend.Credential.Delete" xml:space="preserve"><value>清除已保存的 OPC 用户凭据失败。</value></data>
+  <data name="Backend.Platform.Windows" xml:space="preserve"><value>仅支持 Windows。</value></data>
+  <data name="Backend.Platform.Firewall" xml:space="preserve"><value>防火墙检查仅支持 Windows。</value></data>
+  <data name="Backend.Firewall.CreateFailed" xml:space="preserve"><value>无法创建 Windows 防火墙策略对象。</value></data>
+  <data name="Backend.Restart.SaveFailed" xml:space="preserve"><value>无法保存安装组件的重启要求。</value></data>
+  <data name="Backend.Platform.Application" xml:space="preserve"><value>该工具只能在 Windows 上运行。</value></data>
+  <data name="Backend.Platform.CurrentUser" xml:space="preserve"><value>当前用户检查仅支持 Windows。</value></data>
+  <data name="Backend.Platform.OpcEnum" xml:space="preserve"><value>OPCEnum 检查仅支持 Windows。</value></data>
+  <data name="Backend.Backup.MetadataHash" xml:space="preserve"><value>备份元数据中的 SHA-256 与内容不一致。</value></data>
+  <data name="Backend.Backup.ContentHash" xml:space="preserve"><value>DLL 备份内容的 SHA-256 校验失败。</value></data>
+  <data name="Backend.Backup.InvalidMetadata" xml:space="preserve"><value>DLL 备份元数据无效或与内容不一致。</value></data>
+  <data name="Backend.Backup.UnsafeCategory" xml:space="preserve"><value>备份类别包含不安全字符。</value></data>
+  <data name="Backend.Probe.DnsCheck" xml:space="preserve"><value>检查主机名、DNS 和本机网络配置。 </value></data>
+  <data name="Backend.Probe.EndpointCheck" xml:space="preserve"><value>检查远端服务、防火墙 TCP {0} 规则和网络路由。</value></data>
+  <data name="Backend.Probe.CreateAutomation" xml:space="preserve"><value>无法创建 OPC.Automation 对象。</value></data>
+  <data name="Backend.Probe.CreateRemote" xml:space="preserve"><value>无法创建远端 OPC COM 对象。</value></data>
+  <data name="Backend.Probe.Cancelled" xml:space="preserve"><value>连接测试已取消。</value></data>
+  <data name="Backend.Probe.Platform" xml:space="preserve"><value>连接测试只能在 Windows 上运行。</value></data>
+  <data name="Backend.Probe.Path" xml:space="preserve"><value>无法确定当前程序路径。</value></data>
+  <data name="Backend.Probe.IdentityMismatch" xml:space="preserve"><value>探测子进程身份或随机校验值不匹配。</value></data>
+  <data name="Backend.Probe.Timeout" xml:space="preserve"><value>连接测试超时，已停止探测。</value></data>
+  <data name="Backend.Probe.TimeoutCheck" xml:space="preserve"><value>检查远端 OPC Server 是否无响应以及 RPC 动态端口。</value></data>
+  <data name="Backend.Probe.AdminSid" xml:space="preserve"><value>无法读取当前管理员 SID。</value></data>
+  <data name="Backend.Probe.MessageLarge" xml:space="preserve"><value>探测消息超过 64 KiB 限制。</value></data>
+  <data name="Backend.Probe.MessageLength" xml:space="preserve"><value>探测消息长度无效。</value></data>
+  <data name="Backend.Probe.MessageJson" xml:space="preserve"><value>探测消息 JSON 无效。</value></data>
+  <data name="Backend.Dcom.RegistryPathMissing" xml:space="preserve"><value>未找到 Windows DCOM 注册表路径。</value></data>
+  <data name="Backend.Dcom.AclUnsupported" xml:space="preserve"><value>不是受支持的 DCOM ACL 注册表值。</value></data>
+  <data name="Backend.Platform.DcomInspection" xml:space="preserve"><value>DCOM 配置检查仅支持 Windows。</value></data>
+  <data name="Backend.Dcom.RegistryOpen" xml:space="preserve"><value>无法打开 Windows DCOM 注册表路径。</value></data>
+  <data name="Backend.Dcom.ProtocolRequired" xml:space="preserve"><value>DCOM 默认协议至少保留一个。</value></data>
+  <data name="Backend.Dcom.ProtocolRegistryOpen" xml:space="preserve"><value>无法打开 Windows DCOM 协议注册表路径。</value></data>
+  <data name="Backend.Platform.DcomBasic" xml:space="preserve"><value>DCOM 基础配置仅支持 Windows。</value></data>
+  <data name="Backend.Dcom.BasicRead" xml:space="preserve"><value>无法读取 DCOM 基础配置。</value></data>
+  <data name="Backend.Dcom.AuthenticationVerify" xml:space="preserve"><value>默认身份验证级别写入后复核不一致。</value></data>
+  <data name="Backend.Dcom.ProtocolVerify" xml:space="preserve"><value>DCOM 默认协议写入后复核不一致。</value></data>
+  <data name="Backend.Dcom.BasicWrite" xml:space="preserve"><value>DCOM 基础配置写入失败。</value></data>
+  <data name="Backend.Dcom.NotExplicit" xml:space="preserve"><value>未显式配置</value></data>
+  <data name="Backend.Dcom.NoneInvalid" xml:space="preserve"><value>无（不允许）</value></data>
+  <data name="Backend.Dcom.AdminHint" xml:space="preserve"><value>请确认程序以管理员身份运行，并检查注册表访问权限。</value></data>
+  <data name="Backend.Dcom.SelectProtocol" xml:space="preserve"><value>请至少勾选一个默认协议后重试。</value></data>
+  <data name="Backend.Dcom.NoSelection" xml:space="preserve"><value>没有勾选任何 DCOM 权限，未执行修改。</value></data>
+  <data name="Backend.Dcom.KindMismatch" xml:space="preserve"><value>DCOM 权限选择与目标 ACL 类型不一致。</value></data>
+  <data name="Backend.Dcom.VerifyRestored" xml:space="preserve"><value>DCOM 权限写入后校验失败，已恢复原值。</value></data>
+  <data name="Backend.Dcom.PreviewInvalid" xml:space="preserve"><value>DCOM 权限预览选择为空或类型不一致。</value></data>
+  <data name="Backend.Dcom.RestoreMismatch" xml:space="preserve"><value>DCOM 权限恢复后的数据与备份不一致。</value></data>
+  <data name="Backend.Platform.DcomRegistry" xml:space="preserve"><value>DCOM 注册表只存在于 Windows。 </value></data>
+  <data name="Backend.Dcom.OneKind" xml:space="preserve"><value>一次 ACL 合并只能处理同一种 DCOM 权限类型。</value></data>
+  <data name="Backend.Dcom.NoRights" xml:space="preserve"><value>未选择任何 DCOM 权限。</value></data>
+  <data name="Backend.Dcom.NoActivationInAccess" xml:space="preserve"><value>访问权限不能包含激活权限。</value></data>
+  <data name="Backend.Platform.DcomSecurity" xml:space="preserve"><value>DCOM 系统安全描述符仅支持 Windows。</value></data>
+  <data name="Backend.Msi.Start" xml:space="preserve"><value>无法启动 Windows Installer。</value></data>
+  <data name="Backend.Platform.OpcCheck" xml:space="preserve"><value>OPC Core Components 检查仅支持 Windows。</value></data>
+  <data name="Backend.Platform.PayloadCheck" xml:space="preserve"><value>官方安装包校验仅支持 Windows。</value></data>
+  <data name="Backend.Opc.Repackage" xml:space="preserve"><value>请重新使用项目内已确认版本的 OPC Foundation 安装包打包。</value></data>
+  <data name="Backend.Opc.ProductCodeMissing" xml:space="preserve"><value>检测到 OPC Core Components 注册损坏，但无法读取 Windows Installer 产品代码。</value></data>
+  <data name="Backend.Opc.Reinstall" xml:space="preserve"><value>请使用官方安装包重新安装。</value></data>
+  <data name="Backend.Opc.InstallFailed" xml:space="preserve"><value>OPC Core Components 安装失败。</value></data>
+  <data name="Backend.Opc.PostCheckFailed" xml:space="preserve"><value>官方组件安装完成，但 OPCEnum、Proxy/Stub 或服务复检仍未通过。</value></data>
+  <data name="Backend.Dll.Repackage" xml:space="preserve"><value>请重新获取完整的 DComEasy 发布文件夹。</value></data>
+  <data name="Backend.Dll.BackupMissing" xml:space="preserve"><value>未找到本次运行创建的 DLL 备份。</value></data>
+  <data name="Backend.Dll.BackupTargetInvalid" xml:space="preserve"><value>DLL 备份没有有效的受管目标路径，拒绝恢复。</value></data>
+  <data name="Backend.Dll.BackupHashInvalid" xml:space="preserve"><value>DLL 备份 SHA-256 校验失败，拒绝恢复。</value></data>
+  <data name="Backend.Dll.RestoreRegisterFailed" xml:space="preserve"><value>DLL 文件已恢复，但重新注册失败。</value></data>
+  <data name="Backend.Dll.CopyHash" xml:space="preserve"><value>复制后的 DLL 哈希不一致。</value></data>
+  <data name="Backend.Dll.RegistryCheck" xml:space="preserve"><value>注册表校验失败。</value></data>
+  <data name="Backend.Dll.LocalActivation" xml:space="preserve"><value>本地 COM 激活失败。</value></data>
+  <data name="Backend.Dll.ManualVerify" xml:space="preserve"><value>请人工核验目标文件与 COM 注册状态。</value></data>
+  <data name="Backend.Dll.UnsafeName" xml:space="preserve"><value>DLL 清单包含不安全的文件名。</value></data>
+  <data name="Backend.Dll.StartRegistrar" xml:space="preserve"><value>无法启动 DLL 注册程序。</value></data>
+  <data name="Backend.Dll.ActivationPlatform" xml:space="preserve"><value>COM 激活只能在 Windows 上执行。</value></data>
+  <data name="Backend.Dll.NoActivationResult" xml:space="preserve"><value>本地 COM 激活未返回结果。</value></data>
+  <data name="Backend.User.ReadFailed" xml:space="preserve"><value>读取本地用户失败：{0}</value></data>
+  <data name="Backend.User.ValidateFailed" xml:space="preserve"><value>验证本地用户凭据失败：{0}</value></data>
+  <data name="Backend.User.CreateFailed" xml:space="preserve"><value>创建本地用户失败：{0}</value></data>
+  <data name="Backend.User.DeleteMissing" xml:space="preserve"><value>本地用户不存在，无需删除。</value></data>
+  <data name="Backend.User.DeleteUnmanaged" xml:space="preserve"><value>该账户不是 DComEasy 创建的本地 OPC 用户，不能在此删除。</value></data>
+  <data name="Backend.User.DeleteChanged" xml:space="preserve"><value>账户 SID 已变化，删除已取消；请重新确认用户。</value></data>
+  <data name="Backend.User.DeleteVerifyFailed" xml:space="preserve"><value>删除后仍能找到该本地用户，请检查 Windows 用户管理。</value></data>
+  <data name="Backend.User.DeleteFailed" xml:space="preserve"><value>删除本地用户失败：{0}</value></data>
+  <data name="Backend.Environment.ReadFailed" xml:space="preserve"><value>读取 Windows 环境状态失败：{0}</value></data>
+  <data name="Backend.Probe.DnsFailed" xml:space="preserve"><value>主机名解析失败：{0}</value></data>
+  <data name="Backend.Probe.EndpointFailed" xml:space="preserve"><value>无法连接远端 TCP 端口：{0}</value></data>
+  <data name="Backend.Probe.TransportFailed" xml:space="preserve"><value>无法启动或通信探测子进程：{0}</value></data>
+  <data name="Backend.Dll.PayloadInvalid" xml:space="preserve"><value>内置 DLL 校验失败：{0}</value></data>
+  <data name="Backend.Dll.RegisterExit" xml:space="preserve"><value>regsvr32 返回错误代码 {0}。</value></data>
+  <data name="Backend.Dll.RestoreRegisterExit" xml:space="preserve"><value>恢复后的 regsvr32 返回错误代码 {0}。</value></data>
+  <data name="Backend.Dll.RestoreFailure" xml:space="preserve"><value>OPC DLL 处理的原始失败：{0}；恢复失败：{1}</value></data>
+  <data name="Backend.Dll.Failed" xml:space="preserve"><value>OPC DA 自动化访问异常。{0}</value></data>
+  <data name="Backend.Dll.Timeout" xml:space="preserve"><value>DLL 注册程序超过 {0} 秒未结束，已终止本次 regsvr32 进程。</value></data>
+  <data name="Backend.Dll.ActivateFailed" xml:space="preserve"><value>本地 COM 激活失败：{0}</value></data>
+  <data name="Backend.Dcom.ValueMissing" xml:space="preserve"><value>{0} 写入后不存在。</value></data>
+  <data name="Backend.Dcom.BinaryInvalid" xml:space="preserve"><value>{0} 不是有效的二进制安全描述符。</value></data>
+  <data name="Backend.Dcom.RegistryFailed" xml:space="preserve"><value>DCOM 注册表操作失败：{0}</value></data>
+  <data name="Backend.Dcom.SystemDescriptorMissing" xml:space="preserve"><value>Windows 未返回 {0} 安全描述符。</value></data>
+  <data name="Backend.Dcom.SystemDescriptorLength" xml:space="preserve"><value>Windows 返回的 {0} 安全描述符长度无效。</value></data>
+  <data name="Backend.Opc.Architecture" xml:space="preserve"><value>OPC Core Components 不支持当前操作系统架构：{0}。</value></data>
+  <data name="Backend.Opc.PayloadMissing" xml:space="preserve"><value>官方安装包不存在：{0}</value></data>
+  <data name="Backend.Opc.HashMismatch" xml:space="preserve"><value>官方安装包哈希不匹配：{0}</value></data>
+  <data name="Backend.Opc.SignatureInvalid" xml:space="preserve"><value>官方安装包数字签名无效：{0}</value></data>
+  <data name="Backend.Opc.CheckFailed" xml:space="preserve"><value>OPC Core Components 检查失败：{0}</value></data>
+  <data name="Backend.Opc.LaunchFailed" xml:space="preserve"><value>无法运行 OPC Core Components 安装程序：{0}</value></data>
+  <data name="Backend.Opc.InstallerLog" xml:space="preserve"><value>查看 Windows Installer 日志：{0}</value></data>
+  <data name="Backend.Opc.RestartCheckFailed" xml:space="preserve"><value>安装程序已完成并要求重启，但安装后复检失败：{0}</value></data>
+  <data name="Backend.Msi.Fatal" xml:space="preserve"><value>Windows Installer 安装失败（1603）。详细日志：{0}</value></data>
+  <data name="Backend.Msi.Busy" xml:space="preserve"><value>另一个 Windows Installer 安装正在进行（1618），请稍后重试。详细日志：{0}</value></data>
+  <data name="Backend.Msi.Other" xml:space="preserve"><value>Windows Installer 返回错误 {0}。详细日志：{1}</value></data>
+  <data name="Backend.Error.WithDetail" xml:space="preserve"><value>{0} {1}</value></data>
+  <data name="Backend.Configuration.ConfirmCreate" xml:space="preserve"><value>本机用户 {0} 不存在，需要确认后创建。</value></data>
+  <data name="Backend.Configuration.UserMissing" xml:space="preserve"><value>本机用户 {0} 不存在。</value></data>
+  <data name="Backend.Configuration.CreateHint" xml:space="preserve"><value>确认创建用户后重新检查。</value></data>
+  <data name="Backend.Configuration.NotReady" xml:space="preserve"><value>当前 Windows 环境未满足配置条件。</value></data>
+  <data name="Backend.Configuration.EnvironmentHint" xml:space="preserve"><value>请使用管理员权限，并确认 RPC、DCOM Launcher、RPC Endpoint Mapper 服务正在运行。</value></data>
+  <data name="Backend.Configuration.SyncRemoved" xml:space="preserve"><value>按表格同步权限（包含取消的允许权限）</value></data>
+  <data name="Backend.Configuration.SyncDeny" xml:space="preserve"><value>新增所选权限（检测到重叠拒绝项，新增允许项可能仍不生效）</value></data>
+  <data name="Backend.Configuration.Sync" xml:space="preserve"><value>按表格同步所选权限</value></data>
+  <data name="Backend.Configuration.CoreTarget" xml:space="preserve"><value>OPCEnum、Proxy/Stub 和公共运行组件</value></data>
+  <data name="Backend.Configuration.Stale" xml:space="preserve"><value>配置预览已失效，请重新检查并确认。</value></data>
+  <data name="Backend.Configuration.EnvironmentChanged" xml:space="preserve"><value>执行前环境状态已变化，请重新检查。</value></data>
+  <data name="Backend.Configuration.AuditPreflight" xml:space="preserve"><value>审计日志目录不可写，尚未执行任何系统更改：{0}</value></data>
+  <data name="Backend.Configuration.AuditFailure" xml:space="preserve"><value>系统更改结果已保留，但审计日志写入失败：{0}</value></data>
+  <data name="Backend.Configuration.Skipped" xml:space="preserve"><value>前一阶段失败，未执行。</value></data>
+  <data name="Backend.Configuration.CoreApplied" xml:space="preserve"><value>官方组件已安装或修复；此步骤不自动回滚。</value></data>
+  <data name="Backend.Configuration.NoChanges" xml:space="preserve"><value>无需更改。</value></data>
+  <data name="Backend.Configuration.Restored" xml:space="preserve"><value>写入失败（{0}），已恢复执行前快照。</value></data>
+  <data name="Backend.Configuration.RestoreFailed" xml:space="preserve"><value>写入失败（{0}），恢复也失败。</value></data>
+  <data name="Backend.Configuration.NoSnapshot" xml:space="preserve"><value>写入失败（{0}），没有可用的执行前快照。</value></data>
+  <data name="Backend.Configuration.UnconfirmedDll" xml:space="preserve"><value>存在未经确认而保留的 DLL，未将其视为写入失败。</value></data>
+  <data name="Backend.Configuration.CopyDll" xml:space="preserve"><value>复制并注册内置 32 位 DLL</value></data>
+  <data name="Backend.Configuration.ReplaceDll" xml:space="preserve"><value>系统文件与内置文件不一致。确认后仅备份并替换此目标文件，再注册。替换可能影响其他应用。</value></data>
+  <data name="Backend.Configuration.InvalidDll" xml:space="preserve"><value>内置 DLL 校验失败，不能配置</value></data>
+  <data name="Backend.Configuration.RegisterDll" xml:space="preserve"><value>重新注册并验证本地 COM 激活</value></data>
+  <data name="Backend.Configuration.Unchanged" xml:space="preserve"><value>无需修改</value></data>
+  <data name="Backend.Configuration.InstallCore" xml:space="preserve"><value>静默安装内置官方运行组件；若不要求重启，随后启动并验证 OPCEnum</value></data>
+  <data name="Backend.Configuration.UpgradeCore" xml:space="preserve"><value>从 {0} 静默升级到 3.1.4.132；若不要求重启，随后启动并验证 OPCEnum</value></data>
+  <data name="Backend.Configuration.RepairCore" xml:space="preserve"><value>使用 Windows Installer 修复当前已安装版本；若不要求重启，随后启动并验证 OPCEnum</value></data>
+  <data name="Backend.Configuration.ValueChange" xml:space="preserve"><value>{0} → {1}</value></data>
+  <data name="Backend.Configuration.DcomStep" xml:space="preserve"><value>DCOM {0}</value></data>
+  <data name="Backend.Acl.MachineAccessRestriction" xml:space="preserve"><value>访问权限限制</value></data>
+  <data name="Backend.Acl.DefaultAccessPermission" xml:space="preserve"><value>默认访问权限</value></data>
+  <data name="Backend.Acl.MachineLaunchRestriction" xml:space="preserve"><value>启动和激活权限限制</value></data>
+  <data name="Backend.Acl.DefaultLaunchPermission" xml:space="preserve"><value>默认启动和激活权限</value></data>
+  <data name="Backend.Audit.WriteFailed" xml:space="preserve"><value>审计日志写入失败：{0}</value></data>
+  <data name="Backend.Audit.SensitiveField" xml:space="preserve"><value>审计字段名称包含敏感信息标识：{0}</value></data>
+  <data name="Backend.Validation.Sid" xml:space="preserve"><value>SID 格式无效。</value></data>
+  <data name="Backend.Validation.Input" xml:space="preserve"><value>输入内容长度无效或包含控制字符。</value></data>
+  <data name="Backend.Rights.Execute" xml:space="preserve"><value>执行</value></data>
+  <data name="Backend.Rights.LocalAccessLaunch" xml:space="preserve"><value>本地访问/启动</value></data>
+  <data name="Backend.Rights.RemoteAccessLaunch" xml:space="preserve"><value>远程访问/启动</value></data>
+  <data name="Backend.Rights.LocalActivation" xml:space="preserve"><value>本地激活</value></data>
+  <data name="Backend.Rights.RemoteActivation" xml:space="preserve"><value>远程激活</value></data>
+  <data name="Backend.Rights.Unknown" xml:space="preserve"><value>未知位 0x{0}</value></data>
+  <data name="Backend.Identity.Sid" xml:space="preserve"><value>SID={0}</value></data>
+  <data name="Backend.Service.Stopped" xml:space="preserve"><value>已停止</value></data>
+  <data name="Backend.Service.StartPending" xml:space="preserve"><value>正在启动</value></data>
+  <data name="Backend.Service.StopPending" xml:space="preserve"><value>正在停止</value></data>
+  <data name="Backend.Service.Running" xml:space="preserve"><value>正在运行</value></data>
+  <data name="Backend.Service.ContinuePending" xml:space="preserve"><value>正在继续</value></data>
+  <data name="Backend.Service.PausePending" xml:space="preserve"><value>正在暂停</value></data>
+  <data name="Backend.Service.Paused" xml:space="preserve"><value>已暂停</value></data>
+  <data name="Backend.Opc.StartPlan" xml:space="preserve"><value>启动已安装的 OPCEnum 服务并等待确认运行，不重复安装组件。</value></data>
+  <data name="Backend.Opc.Started" xml:space="preserve"><value>组件已验证，OPCEnum 已运行；停止服务不会撤销已经写入的配置。</value></data>
+  <data name="Backend.Opc.StartTimeout" xml:space="preserve"><value>等待 OPCEnum 启动超时，未达到正在运行状态。最后服务状态：{0}。</value></data>
+  <data name="Backend.Opc.StartFailed" xml:space="preserve"><value>启动 OPCEnum 失败。Windows 错误 {0}：{1}</value></data>
+  <data name="Backend.Opc.StartNotRunning" xml:space="preserve"><value>启动后复检未确认 OPCEnum 正在运行且组件注册完整。</value></data>
+  <data name="Backend.Opc.StartHint" xml:space="preserve"><value>请在 Windows 服务中检查 OPCEnum，并查看事件查看器中的 Service Control Manager 事件。组件可能已经安装或修复；启动失败不会撤销此前的修改。</value></data>
+  <data name="Backend.Opc.StartAfterRestart" xml:space="preserve"><value>Windows 安装器要求重启。尚未验证 OPCEnum 启动，请重启计算机后再次执行配置。</value></data>
+  <data name="Backend.Probe.DnsResolved" xml:space="preserve"><value>解析成功：{0}</value></data>
+  <data name="Backend.Probe.PingReply" xml:space="preserve"><value>收到 {0} 的回复，{1} ms</value></data>
+  <data name="Backend.Probe.PingNoReply" xml:space="preserve"><value>未收到回复（{0}）；可能禁止了 ICMP，将继续检查 TCP。</value></data>
+  <data name="Backend.Probe.PortOpen" xml:space="preserve"><value>连接成功</value></data>
+  <data name="Backend.Probe.PortTimeout" xml:space="preserve"><value>连接超时，请检查网络和防火墙。</value></data>
+  <data name="Backend.Probe.PortRefused" xml:space="preserve"><value>连接被拒绝，请检查远端服务和防火墙。</value></data>
+  <data name="Backend.Probe.InvalidPort" xml:space="preserve"><value>请输入 1–65535 之间的端口号。</value></data>
+  <data name="Backend.State.Disabled" xml:space="preserve"><value>已禁用</value></data>
+  <data name="Backend.Network.NoProfile" xml:space="preserve"><value>未找到当前网络配置文件，请明确选择适用网络。</value></data>
+  <data name="Backend.Network.PolicyRestricted" xml:space="preserve"><value>当前防火墙策略不允许本地规则修改生效。</value></data>
+  <data name="Backend.Network.RuleConflict" xml:space="preserve"><value>同名规则的设置不同，未修改该规则：{0}</value></data>
+  <data name="Backend.Network.RuleReadback" xml:space="preserve"><value>未能验证已保存的规则，请检查本机防火墙：{0}</value></data>
+  <data name="Backend.Network.Target" xml:space="preserve"><value>目标：{0}</value></data>
+  <data name="Backend.Network.Local" xml:space="preserve"><value>本机</value></data>
+  <data name="Backend.Network.Rpc" xml:space="preserve"><value>RPC 通信</value></data>
+  <data name="Backend.Network.RpcLocal" xml:space="preserve"><value>本机 RPC 自检通过</value></data>
+  <data name="Backend.Network.RpcRemote" xml:space="preserve"><value>基础 RPC 已响应</value></data>
+  <data name="Backend.Network.RpcLocalHint" xml:space="preserve"><value>跨机检测请填对方 IP。</value></data>
+  <data name="Backend.Network.RpcRemoteHint" xml:space="preserve"><value>仅验证 TCP 135 上的 RPC</value></data>
+  <data name="Backend.Network.RpcNoDns" xml:space="preserve"><value>未检测 RPC，主机名解析失败</value></data>
+  <data name="Backend.Network.RpcNoTcp" xml:space="preserve"><value>未检测 RPC，TCP 135 未连通</value></data>
+  <data name="Backend.Network.RpcDenied" xml:space="preserve"><value>RPC 请求被拒绝（{0}）</value></data>
+  <data name="Backend.Network.RpcFault" xml:space="preserve"><value>RPC 调用失败（{0}）</value></data>
+  <data name="Backend.Network.RpcInvalid" xml:space="preserve"><value>未收到有效的 DCOM 回复</value></data>
+  <data name="Backend.Network.RpcDisconnected" xml:space="preserve"><value>RPC 连接失败或中断</value></data>
+  <data name="Backend.Network.RpcTimeout" xml:space="preserve"><value>RPC 响应超时</value></data>
+  <data name="Backend.Network.RpcHelp" xml:space="preserve"><value>排查 RPC 通信</value></data>
+  <data name="Backend.Network.PingNoReply" xml:space="preserve"><value>未收到回复（{0}）</value></data>
+  <data name="Backend.Network.PingOptional" xml:space="preserve"><value>不影响本次 RPC 通信。</value></data>
+  <data name="Backend.Network.TcpScope" xml:space="preserve"><value>仅验证 TCP 连通性，不代表 OPC 可用，也不代表已读取远端防火墙配置。</value></data>
+  <data name="Backend.Network.Addresses" xml:space="preserve"><value>IP 地址</value></data>
+  <data name="Backend.Network.Listeners" xml:space="preserve"><value>端口监听</value></data>
+  <data name="Backend.Network.ListenScope" xml:space="preserve"><value>如需使用此本机端口，请启动对应服务。</value></data>
+  <data name="Backend.Network.Listening" xml:space="preserve"><value>正在监听</value></data>
+  <data name="Backend.Network.NoActiveProfile" xml:space="preserve"><value>无活动网络</value></data>
+  <data name="Backend.Network.TcpRules" xml:space="preserve"><value>TCP {0} 规则</value></data>
+  <data name="Backend.Network.RuleCounts" xml:space="preserve"><value>允许 {0} / 阻止 {1}</value></data>
+  <data name="Backend.Network.BlockRuleHint" xml:space="preserve"><value>存在可能阻止访问的规则，请核对其程序和地址范围。</value></data>
+  <data name="Backend.Network.RuleSummaryHint" xml:space="preserve"><value>仅统计当前网络已启用的规则，数量不代表端口可访问。</value></data>
+  <data name="Backend.Network.Services" xml:space="preserve"><value>系统服务</value></data>
+  <data name="Backend.Network.Policy" xml:space="preserve"><value>本地规则策略</value></data>
+  <data name="Backend.Network.Active" xml:space="preserve"><value>当前使用</value></data>
+  <data name="Backend.Network.Inactive" xml:space="preserve"><value>当前未使用</value></data>
+  <data name="Backend.Network.Block" xml:space="preserve"><value>阻止</value></data>
+  <data name="Backend.Network.Allow" xml:space="preserve"><value>允许</value></data>
+  <data name="Backend.Network.BlockAll" xml:space="preserve"><value>阻止所有入站流量</value></data>
+  <data name="Backend.Network.RulesAllowed" xml:space="preserve"><value>允许应用入站规则</value></data>
+  <data name="Backend.Network.Editable" xml:space="preserve"><value>允许本地修改</value></data>
+  <data name="Backend.Network.Managed" xml:space="preserve"><value>受策略限制</value></data>
+  <data name="Backend.Network.ProfileDetail" xml:space="preserve"><value>{0}；默认入站：{1}；{2}</value></data>
+  <data name="Backend.Network.FirewallScope" xml:space="preserve"><value>域策略可能覆盖本机防火墙设置。</value></data>
+  <data name="Backend.Network.MatchingRules" xml:space="preserve"><value>匹配的入站规则</value></data>
+  <data name="Backend.Network.RulesScope" xml:space="preserve"><value>仅表示端口匹配；适用网络、地址、程序、服务及阻止规则仍会影响访问。</value></data>
+  <data name="Backend.Network.RuleDetail" xml:space="preserve"><value>{0} {1}；{2}；{3}
+程序：{4}；服务：{5}；远端地址：{6}</value></data>
+  <data name="Backend.Nodes.Failed" xml:space="preserve">
+    <value>节点操作失败（{0}）：{1}</value>
+  </data>
+  <data name="Backend.Probe.EmptyServerClass" xml:space="preserve"><value>OPCEnum 返回了空 CLSID。</value></data>
+  <data name="Backend.Probe.ServerDiscoveryFailed" xml:space="preserve"><value>OPCEnum 服务器发现失败，尚未激活 OPC 服务器。</value></data>
+  <data name="Backend.Probe.ServerDiscoveryCheck" xml:space="preserve"><value>检查远端 OPCEnum 的运行状态和权限，或填写 OPC 服务器 CLSID 直接连接。</value></data>
+  <data name="Backend.Dll.ReadAdvice" xml:space="preserve"><value>检查文件占用和访问权限后重新诊断。</value></data>
+  <data name="Backend.Dll.RestoreBusy" xml:space="preserve"><value>无法恢复自动化接口，文件正在使用中。</value></data>
+  <data name="Backend.Dll.CloseAndRetry" xml:space="preserve"><value>请关闭占用文件的程序后重试恢复。</value></data>
+  <data name="Backend.Dll.ReadyAdvice" xml:space="preserve"><value>无需处理</value></data>
+  <data name="Backend.Dll.InstallAdvice" xml:space="preserve"><value>预览此接口的安装和注册。</value></data>
+  <data name="Backend.Dll.ReplacementAdvice" xml:space="preserve"><value>替换可能影响其他应用，请核对目标并确认是否替换。</value></data>
+  <data name="Backend.Dll.PayloadAdvice" xml:space="preserve"><value>请重新获取完整安装包。</value></data>
+  <data name="Backend.Dll.RepairAdvice" xml:space="preserve"><value>核对技术详情后再预览此接口的修复。</value></data>
+  <data name="Backend.Dll.RegisterAdvice" xml:space="preserve"><value>选择此接口，预览注册修复。</value></data>
+  <data name="Backend.Opc.InstallAdvice" xml:space="preserve"><value>安装运行组件</value></data>
+  <data name="Backend.Opc.UpdateAdvice" xml:space="preserve"><value>更新运行组件</value></data>
+  <data name="Backend.Opc.RegisterAdvice" xml:space="preserve"><value>修复组件注册</value></data>
+  <data name="Backend.Opc.ServiceInstallAdvice" xml:space="preserve"><value>未找到服务器发现服务。请检查本机 OPC DA 运行环境并预览安装或修复操作。</value></data>
+  <data name="Backend.Opc.ServiceEnableAdvice" xml:space="preserve"><value>服务器发现服务已禁用。如需使用，请联系管理员按现场策略启用 OPCEnum。</value></data>
+  <data name="Backend.Discovery.Timeout" xml:space="preserve"><value>发现 OPC DA Server 超时。</value></data>
+  <data name="Backend.Discovery.TimeoutCheck" xml:space="preserve"><value>请检查目标主机、RPC/DCOM 配置和防火墙后重试。</value></data>
+  <data name="Backend.Template.PackageTooLarge" xml:space="preserve"><value>配置文件超过 1 MiB 限制。</value></data>
+  <data name="Backend.Template.SerializeFailed" xml:space="preserve"><value>无法将配置写为 JSON。</value></data>
+  <data name="Backend.Template.InvalidContainer" xml:space="preserve"><value>文件不是有效的 UTF-8 JSON 配置模板。</value></data>
+  <data name="Backend.Template.LegacyFormat" xml:space="preserve"><value>这是旧版加密模板。请在来源电脑用新版 DComEasy 重新导出 JSON 模板。</value></data>
+  <data name="Backend.Template.SchemaMismatch" xml:space="preserve"><value>配置项与当前客户端不一致。</value></data>
+  <data name="Backend.Template.FileMissing" xml:space="preserve"><value>配置文件不存在。</value></data>
+  <data name="Backend.Template.DirectoryMissing" xml:space="preserve"><value>目标文件夹不存在。</value></data>
+  <data name="Backend.Template.ReadFailed" xml:space="preserve"><value>读取配置文件失败：{0}</value></data>
+  <data name="Backend.Template.WriteFailed" xml:space="preserve"><value>保存配置文件失败：{0}</value></data>
+  <data name="Backend.Template.PathInvalid" xml:space="preserve"><value>配置文件路径无效。</value></data>
+  <data name="Backend.Dcom.BasicRestore" xml:space="preserve"><value>恢复 DCOM 基础配置失败。</value></data>
+  <data name="Backend.Dcom.BasicRestoreSnapshot" xml:space="preserve"><value>DCOM 基础配置快照无法恢复。</value></data>
+  <data name="Backend.Dcom.BasicRestoreVerify" xml:space="preserve"><value>恢复后的 DCOM 基础配置与原始值不一致。</value></data>
+  <data name="Backend.Configuration.RestoredConfiguration" xml:space="preserve"><value>已恢复原始配置。</value></data>
+  <data name="Backend.Probe.EndpointMapperPortFailed" xml:space="preserve"><value>RPC 端点映射器 TCP {0} 检测失败：{1}</value></data>
+  <data name="Backend.Probe.CustomPortFailed" xml:space="preserve"><value>自定义检测端口 TCP {0} 检测失败：{1}</value></data>
+  <data name="Backend.Probe.EndpointMapperCheck" xml:space="preserve"><value>请确认 RPC Endpoint Mapper 服务正在运行，并允许 TCP 135 通信。</value></data>
+  <data name="Backend.Probe.DiscoveryAccessDenied" xml:space="preserve"><value>目标服务器拒绝了 OPCEnum 访问，尚未连接到实际 OPC 服务。</value></data>
+  <data name="Backend.Probe.DiscoveryAccessCheck" xml:space="preserve"><value>1. 在目标服务器打开“组件服务 &gt; 计算机 &gt; 我的电脑 &gt; DCOM 配置 &gt; OPCEnum &gt; 属性 &gt; 安全”，核对实际连接账号的远程启动、远程激活和远程访问权限。&#13;&#10;2. 如果已经授权，请在“事件查看器 &gt; Windows 日志 &gt; 系统”查看本次连接对应的 DistributedCOM 事件，确认被拒账号或身份验证要求，不要继续盲目扩大权限。&#13;&#10;3. 也可取得实际 OPC 服务的 CLSID，填入本页后重试以跳过 OPCEnum；不要填写 OPCEnum 自身的 CLSID，实际 OPC 服务的权限仍须满足。</value></data>
+  <data name="Backend.Probe.DiscoveryUnavailable" xml:space="preserve"><value>无法访问目标服务器上的 OPCEnum 服务，尚未连接到实际 OPC 服务。</value></data>
+  <data name="Backend.Probe.DiscoveryUnavailableCheck" xml:space="preserve"><value>1. 在目标服务器打开“服务”，确认 OPCEnum 正在运行。&#13;&#10;2. 请管理员核对 RPC 服务及 TCP 135、动态 RPC 通信的防火墙规则；仅 135 端口可达并不足够。&#13;&#10;3. 如果已取得实际 OPC 服务的 CLSID，可填入本页后重试以跳过 OPCEnum。</value></data>
+  <data name="Backend.Probe.DiscoveryMissing" xml:space="preserve"><value>目标服务器上的 OPCEnum 或所选 OPC 服务注册信息未找到。</value></data>
+  <data name="Backend.Probe.DiscoveryMissingCheck" xml:space="preserve"><value>1. 在目标服务器修复或安装厂商支持的 OPC Core Components 和 OPCEnum 注册组件。&#13;&#10;2. 确认 OPC 服务的 ProgID 已在该服务器注册，或取得实际 OPC 服务的 CLSID，填入本页后重试以跳过 OPCEnum。</value></data>
+  <data name="Backend.OpcSecurity.Category" xml:space="preserve"><value>OPCEnum 安全</value></data>
+  <data name="Backend.OpcSecurity.Mapping" xml:space="preserve"><value>OPCEnum AppID</value></data>
+  <data name="Backend.OpcSecurity.Access" xml:space="preserve"><value>OPCEnum 访问权限</value></data>
+  <data name="Backend.OpcSecurity.Launch" xml:space="preserve"><value>OPCEnum 启动/激活</value></data>
+  <data name="Backend.OpcSecurity.Authentication" xml:space="preserve"><value>OPCEnum 认证配置</value></data>
+  <data name="Backend.OpcSecurity.MappingDetail" xml:space="preserve"><value>已读取 32 位 OPCEnum 类 {0} 对应的 AppID，仅用于确定检查对象，不代表连接通过。</value></data>
+  <data name="Backend.OpcSecurity.MappingMissing" xml:space="preserve"><value>未找到有效的 OPCEnum AppID 映射。请在此 OPC 服务器修复 OPC 核心组件，并在组件服务中核对注册信息；不能据此推断应用使用了机器默认权限。</value></data>
+  <data name="Backend.OpcSecurity.SystemDefault" xml:space="preserve"><value>系统默认（实际级别未验证）</value></data>
+  <data name="Backend.OpcSecurity.AuthUnknown" xml:space="preserve"><value>未读取到应用或机器的显式认证级别。请在“连接测试”执行远程验证并查看失败提示；程序运行时安全设置可能覆盖注册表配置。</value></data>
+  <data name="Backend.OpcSecurity.AuthDetail" xml:space="preserve"><value>配置级别：{0}。这里只反映注册表配置；程序运行时安全设置及 Windows DCOM 加固可能影响实际行为。请在“连接测试”查看本次连接结果。</value></data>
+  <data name="Backend.OpcSecurity.InvalidAuthentication" xml:space="preserve"><value>认证注册表值无效。</value></data>
+  <data name="Backend.OpcSecurity.InvalidAcl" xml:space="preserve"><value>权限注册表值不是有效安全描述符。</value></data>
+  <data name="Backend.OpcSecurity.DefaultUnreadable" xml:space="preserve"><value>没有取得应用专用权限或可读的默认描述符。请在此服务器的“组件服务 &gt; 我的电脑 &gt; COM 安全”核查；缺少数据不代表已授权。</value></data>
+  <data name="Backend.OpcSecurity.AclScope" xml:space="preserve"><value>以下为配置规则，不是对远端账号的有效权限判定；还须核对实际账号、组成员及机器限制。请在“组件服务 &gt; DCOM 配置 &gt; OPCEnum &gt; 属性 &gt; 安全”核对远程访问、远程启动和远程激活。运行时安全设置可能覆盖访问权限。</value></data>
+  <data name="Backend.OpcSecurity.NullAcl" xml:space="preserve"><value>无约束 DACL：此描述符本身不限制访问。请核对授权范围；机器限制及运行时安全仍然适用。</value></data>
+  <data name="Backend.OpcSecurity.EmptyAcl" xml:space="preserve"><value>空 DACL：此描述符不授予任何访问权限。请在 OPCEnum 安全设置中核对需要授权的账号。</value></data>
+  <data name="Backend.OpcSecurity.Ace" xml:space="preserve"><value>{0} | {1} | 0x{2} | {3} | 标记：{4}</value></data>
+  <data name="Backend.OpcSecurity.Allow" xml:space="preserve"><value>允许</value></data>
+  <data name="Backend.OpcSecurity.Deny" xml:space="preserve"><value>拒绝</value></data>
+  <data name="Backend.OpcSecurity.Requirement" xml:space="preserve"><value>读取来源及规则；实际账号权限另行验证</value></data>
+  <data name="Backend.OpcSecurity.ReadAdvice" xml:space="preserve"><value>无法读取此项配置（0x{0}）。请在 OPC 服务器以管理员身份运行 DComEasy，并在组件服务核对 OPCEnum 属性。这是读取失败，不是已确认缺少权限。</value></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <data name="Backend.OpcSecurity.WindowsDefault" xml:space="preserve"><value>Windows 系统默认：{0}（CoGetSystemSecurityPermissions；注册表值不存在）</value></data>
+  <data name="Backend.OpcSecurity.Source" xml:space="preserve"><value>来源：{0}</value></data>
+  <data name="Backend.OpcSecurity.AclSummary" xml:space="preserve"><value>允许 {0} 条；拒绝 {1} 条</value></data>
+  <data name="Backend.OpcSecurity.NullAclSummary" xml:space="preserve"><value>DACL 未限制访问</value></data>
+  <data name="Backend.OpcSecurity.EmptyAclSummary" xml:space="preserve"><value>空 DACL（未授予权限）</value></data>
+  <data name="Backend.OpcSecurity.MappingUnavailable" xml:space="preserve"><value>缺少有效 AppID 映射</value></data>
+  <data name="Backend.Configuration.Cancelled" xml:space="preserve"><value>配置已取消，未继续执行后续步骤。</value></data>
+  <data name="Backend.Network.EnumPort" xml:space="preserve"><value>OPCEnum 动态端口</value></data>
+  <data name="Backend.Network.ServerPort" xml:space="preserve"><value>OPC 服务器动态端口</value></data>
+  <data name="Backend.Network.NotChecked" xml:space="preserve"><value>未检测</value></data>
+  <data name="Backend.Network.NeedResolution" xml:space="preserve"><value>先恢复 OPCEnum 或填写 CLSID</value></data>
+  <data name="Backend.Network.SelectOpc" xml:space="preserve"><value>填写 ProgID 或 CLSID</value></data>
+  <data name="Backend.Network.VerifyOpc" xml:space="preserve"><value>先验证 OPC 用户</value></data>
+  <data name="Backend.Network.NeedRpc" xml:space="preserve"><value>先检查基础 RPC</value></data>
+  <data name="Backend.Network.PortUnknown" xml:space="preserve"><value>端口未确认</value></data>
+  <data name="Backend.Network.PortConnected" xml:space="preserve"><value>TCP {0} 已连通</value></data>
+  <data name="Backend.Network.PortPending" xml:space="preserve"><value>TCP {0} 未连通</value></data>
+  <data name="Backend.Network.EnumAnswered" xml:space="preserve"><value>OPCEnum 已响应</value></data>
+  <data name="Backend.Network.ServerAnswered" xml:space="preserve"><value>已读取服务器状态</value></data>
+  <data name="Backend.Network.PortTimeout" xml:space="preserve"><value>连接超时</value></data>
+  <data name="Backend.Network.CallTimeout" xml:space="preserve"><value>调用超时</value></data>
+  <data name="Backend.Network.DeniedCode" xml:space="preserve"><value>拒绝访问（{0}）</value></data>
+  <data name="Backend.Network.RefusedCode" xml:space="preserve"><value>拒绝连接（{0}）</value></data>
+  <data name="Backend.Network.CallError" xml:space="preserve"><value>调用失败（{0}）</value></data>
+  <data name="Backend.Network.OpcDenied" xml:space="preserve"><value>核对应用权限</value></data>
+  <data name="Backend.Network.CheckProgram" xml:space="preserve"><value>检查目标机防火墙</value></data>
+  <data name="Backend.Network.CheckService" xml:space="preserve"><value>排查服务和网络</value></data>
+  <data name="Backend.Firewall.Source" xml:space="preserve"><value>请输入有效的客户端 IPv4、起止 IP 或 CIDR 网段，起始地址不能大于结束地址。</value></data>
+  <data name="Backend.Firewall.Self" xml:space="preserve"><value>请填写客户端 IP，当前填写的是本机地址。</value></data>
+  <data name="Backend.Firewall.Ports" xml:space="preserve"><value>请输入 1 到 65535 之间的端口或从小到大的端口段。</value></data>
+  <data name="Backend.Firewall.Overlap" xml:space="preserve"><value>{0} 与其他规则的放行范围重叠，请核对。</value></data>
+  <data name="Backend.Firewall.Rollback" xml:space="preserve"><value>保存失败（{0}），还原时出错（{1}）。请在 Windows 防火墙中核对规则。</value></data>
+  <data name="Backend.Firewall.AddFailed" xml:space="preserve"><value>添加防火墙规则失败（{0}）。{1}</value></data>
+  <data name="Backend.Firewall.RemoveFailed" xml:space="preserve"><value>移除防火墙规则失败（{0}）。{1}</value></data>
+  <data name="Backend.Firewall.ReadFailed" xml:space="preserve"><value>读取防火墙规则失败（{0}）。{1}</value></data>
+  <data name="Backend.Firewall.InvalidParameter" xml:space="preserve"><value>Windows 拒绝了无效的规则参数。</value></data>
+  <data name="Backend.Firewall.AccessDenied" xml:space="preserve"><value>访问被拒绝，请检查管理员权限和防火墙策略。</value></data>
+  <data name="Backend.Display.Runtime" xml:space="preserve"><value>OPC DA 运行环境</value></data>
+  <data name="Backend.Display.Automation" xml:space="preserve"><value>OPC DA 自动化访问</value></data>
+  <data name="Backend.Display.Interface" xml:space="preserve"><value>{0} 自动化接口</value></data>
+  <data name="Backend.Display.File" xml:space="preserve"><value>{0}（{1}）</value></data>
+  <data name="Backend.Display.Version" xml:space="preserve"><value>核心组件版本</value></data>
+  <data name="Backend.Display.VersionFull" xml:space="preserve"><value>OPC DA 核心组件版本</value></data>
+  <data name="Backend.Display.Registration" xml:space="preserve"><value>发现接口注册（32 位）</value></data>
+  <data name="Backend.Display.RegistrationFull" xml:space="preserve"><value>OPC 服务器发现接口注册（32 位）</value></data>
+  <data name="Backend.Display.Service" xml:space="preserve"><value>服务器发现服务</value></data>
+  <data name="Backend.Display.ServiceFull" xml:space="preserve"><value>OPC 服务器发现服务（OPCEnum）</value></data>
+  <data name="Backend.Display.Components" xml:space="preserve"><value>OPC DA 核心组件和服务器发现服务（OPCEnum）</value></data>
+  <data name="Backend.Display.Technical" xml:space="preserve"><value>{0} · ProgID {1} {2}</value></data>
+  <data name="Backend.Display.Cause" xml:space="preserve"><value>[{0}/{1}] {2}</value></data>
+  <data name="Backend.Display.Payload" xml:space="preserve"><value>{0}的内置文件校验失败。&#10;{1} → {2} · ProgID {3}</value></data>
+  <data name="Backend.Display.RestoreFailure" xml:space="preserve"><value>{0}修复失败，恢复也未完成。&#10;{1} · ProgID {2}&#10;原始失败 [dll.install/{5}] {3}&#10;恢复失败 {4}</value></data>
+  <data name="Backend.Display.RegisterFailed" xml:space="preserve"><value>{0}注册失败。请查看错误详情。&#10;{1} · ProgID {2}&#10;{3} {4}</value></data>
+  <data name="Backend.Display.RepairFailed" xml:space="preserve"><value>{0}修复失败。&#10;{1} · ProgID {2}&#10;{3} {4}</value></data>
+  <data name="Backend.Display.Restored" xml:space="preserve"><value>已恢复并重新注册原文件。</value></data>
+  <data name="Backend.Display.Removed" xml:space="preserve"><value>已删除本次新增的文件。</value></data>
+  <data name="Backend.Display.RestoreRegister" xml:space="preserve"><value>{0}文件已恢复，但重新注册失败。{1}</value></data>
+  <data name="Backend.Display.ReadFailed" xml:space="preserve"><value>无法检查{0}。{1} · ProgID {2}&#10;{3}</value></data>
+  <data name="Backend.Display.Core" xml:space="preserve"><value>核心组件</value></data>
+  <data name="Backend.Display.Tip" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="Backend.Display.OpenDetail" xml:space="preserve"><value>双击查看检查详情。</value></data>
+  <data name="Backend.Display.RuntimeCheck" xml:space="preserve"><value>OPC DA 运行环境检查</value></data>
+  <data name="Backend.Display.GroupFailure" xml:space="preserve"><value>{0}&#10;[{1}/{2}] {3}</value></data>
+  <data name="Backend.Display.RuntimeFailure" xml:space="preserve"><value>无法完成 OPC DA 运行环境检查。请查看错误详情。</value></data>
+  <data name="Backend.Display.AutomationFailure" xml:space="preserve"><value>无法完成 OPC DA 自动化访问检查。请查看错误详情。</value></data>
+  <data name="Backend.Display.ReadUnverified" xml:space="preserve"><value>无法核验 {0} 的文件版本和注册状态。</value></data>
+  <data name="Backend.Display.Different" xml:space="preserve"><value>{0}的系统文件与内置文件不一致。</value></data>
+  <data name="Backend.Display.Activation" xml:space="preserve"><value>{0}已注册，但本机激活失败。</value></data>
+  <data name="Backend.Display.RegistrationInvalid" xml:space="preserve"><value>{0}的 32 位 COM 注册无效。</value></data>
+  <data name="Backend.Display.Invalid" xml:space="preserve"><value>{0}的内置文件校验失败。</value></data>
+</root>

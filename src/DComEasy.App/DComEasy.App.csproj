@@ -1,0 +1,55 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="PDFsharp" Version="6.2.4" />
+    <EmbeddedResource Include="Assets\Reports\ReportSans.ttf" LogicalName="DComEasy.App.ReportSans.ttf" />
+    <EmbeddedResource Include="Assets\Reports\ReportSans-Bold.ttf" LogicalName="DComEasy.App.ReportSans-Bold.ttf" />
+    <Content Include="Assets\Reports\OFL.txt" Link="notices\report-font.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\Reports\PDFsharp.LICENSE.txt" Link="notices\pdfsharp.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\LICENSE" Link="LICENSE.txt" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\docs\licensing\LICENSE.en.txt" Link="LICENSE.en.txt" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\scripts\Repair-DComEasyOpcUser.ps1" Link="tools\Repair-DComEasyOpcUser.ps1" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <EmbeddedResource Include="Assets\element-plus\question-filled.png" LogicalName="DComEasy.App.QuestionFilled.png" />
+    <EmbeddedResource Include="Assets\AppIcon.ico" LogicalName="DComEasy.App.AppIcon.ico" />
+    <Content Include="Assets\element-plus\LICENSE.txt" Link="notices\element-plus-icons.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <ProjectReference Include="..\DComEasy.Core\DComEasy.Core.csproj" />
+    <ProjectReference Include="..\DComEasy.Windows\DComEasy.Windows.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="..\..\dlls\gbda_aut.dll" Link="gbda_aut.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+    </Content>
+    <Content Include="..\..\dlls\graybox-readme.txt" Link="notices\graybox-readme.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\dlls\OPCDAAuto.NOTICE.txt" Link="notices\OPCDAAuto.NOTICE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="Always" />
+    <Content Include="..\..\dlls\OPCDAAuto.dll" Link="OPCDAAuto.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+    </Content>
+    <Content Include="..\..\redistributables\DComEasy.OpcRuntime.x64.msi" Link="DComEasy.OpcRuntime.x64.msi">
+      <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+    </Content>
+    <Content Include="..\..\redistributables\DComEasy.OpcRuntime.x86.msi" Link="DComEasy.OpcRuntime.x86.msi">
+      <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+    </Content>
+    <Content Include="..\..\redistributables\LICENSE.md" Link="notices\opc-core-components.md">
+      <CopyToPublishDirectory>Always</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <PlatformTarget>x86</PlatformTarget>
+    <AssemblyName>DComEasy</AssemblyName>
+    <RootNamespace>DComEasy.App</RootNamespace>
+    <RuntimeIdentifier>win-x86</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>false</PublishSingleFile>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\AppIcon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+</Project>

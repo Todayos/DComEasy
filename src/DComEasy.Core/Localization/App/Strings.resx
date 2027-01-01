@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="App.CloseChoiceDialog.CloseDComEasy" xml:space="preserve"><value>Close DComEasy</value></data>
+  <data name="App.CloseChoiceDialog.WhatShouldHappenWhenYouCloseThe" xml:space="preserve"><value>Close DComEasy</value></data>
+  <data name="App.CloseChoiceDialog.AnOperationIsStillRunningMinimizeTo" xml:space="preserve"><value>An operation is running. Minimize to keep it running.&#13;&#10;Exit is available when it finishes.</value></data>
+  <data name="App.CloseChoiceDialog.ThereAreUnappliedConfigurationChangesMinimizeTo" xml:space="preserve"><value>Minimize to keep your pending changes.&#13;&#10;Exit discards them. Applied Windows settings stay in place.</value></data>
+  <data name="App.CloseChoiceDialog.MinimizeToKeepTheAppInThe" xml:space="preserve"><value>Minimize to the tray. Double-click the icon to reopen.</value></data>
+  <data name="App.CloseChoiceDialog.RememberMyChoice" xml:space="preserve"><value>Remember my choice</value></data>
+  <data name="App.CloseChoiceDialog.ResetRememberedChoiceHint" xml:space="preserve"><value>Reset your close preference from the tray icon's right-click menu.</value></data>
+  <data name="App.CloseChoiceDialog.MinimizeToTray" xml:space="preserve"><value>Minimize</value></data>
+  <data name="App.CloseChoiceDialog.DiscardAndExit" xml:space="preserve"><value>Discard and Exit</value></data>
+  <data name="App.CloseChoiceDialog.Exit" xml:space="preserve"><value>Exit</value></data>
+  <data name="App.DialogHeader.CloseDialog" xml:space="preserve"><value>Close dialog</value></data>
+  <data name="App.HelpHintIcon.ElementPlusHelpIconResourceIsMissing" xml:space="preserve"><value>Element Plus help icon resource is missing.</value></data>
+  <data name="App.MainForm_ConnectionLog.DragTheDividerAboveTheExpandedLog" xml:space="preserve"><value>Drag the divider above the expanded log to adjust its height</value></data>
+  <data name="App.MainForm_ConnectionLog.CouldNotSaveLogHeightPreference" xml:space="preserve"><value>Could not save log height preference: </value></data>
+  <data name="App.MainForm_ConnectionLog.CollapseOperationLog" xml:space="preserve"><value>Collapse operation log</value></data>
+  <data name="App.MainForm_ConnectionLog.ExpandOperationLog" xml:space="preserve"><value>Expand operation log</value></data>
+  <data name="App.MainForm_ConnectionLog.ExpandOperationLog15" xml:space="preserve"><value>Expand operation log</value></data>
+  <data name="App.MainForm.InvalidCLSIDFormat" xml:space="preserve"><value>Invalid CLSID format.</value></data>
+  <data name="App.MainForm.EnvironmentArchitectureAdministrator" xml:space="preserve"><value>Environment: {0}; Architecture: {1}; Administrator: {2}; {3}</value></data>
+  <data name="App.MainForm.NoChangesNeededTheCurrentConfigurationMeets" xml:space="preserve"><value>No changes are needed for the current selection.</value></data>
+  <data name="App.MainForm.PreviewReadyPlanActualChanges" xml:space="preserve"><value>Preview ready: plan {0}, {1} actual changes.</value></data>
+  <data name="App.MainForm.PreviewMeaning" xml:space="preserve"><value>Only selected changes are shown. No environment repairs selected.</value></data>
+  <data name="App.MainForm.StageCode" xml:space="preserve"><value>{0}&#13;&#10;Stage: {1}&#13;&#10;Code: {2}</value></data>
+  <data name="App.MainForm.Suggestion" xml:space="preserve"><value>&#13;&#10;Suggestion: {0}</value></data>
+  <data name="App.MainForm.Failed" xml:space="preserve"><value>Failed [{0}/{1}] {2} {3}</value></data>
+  <data name="App.MainForm.ConnectionTestIncomplete" xml:space="preserve"><value>Connection test incomplete&#13;&#10;</value></data>
+  <data name="App.MainForm.OperationFailed" xml:space="preserve"><value>Operation Failed</value></data>
+  <data name="App.MainForm.ConnectionTestPassed" xml:space="preserve"><value>Connection Test Passed</value></data>
+  <data name="App.MainForm.ConnectionTestFailed" xml:space="preserve"><value>Connection Test Failed</value></data>
+  <data name="App.MainForm.StageElapsedSeconds" xml:space="preserve"><value>{0}&#13;&#10;Stage: {1}&#13;&#10;Elapsed: {2} seconds</value></data>
+  <data name="App.MainForm.Code" xml:space="preserve"><value>&#13;&#10;Code: {0}</value></data>
+  <data name="App.MainForm.ElapsedSeconds" xml:space="preserve"><value>{0} [{1}/{2}] {3} Elapsed: {4} seconds. {5}</value></data>
+  <data name="App.MainForm.DefaultAuthenticationLevel" xml:space="preserve"><value>Default Authentication</value></data>
+  <data name="App.MainForm.NotRead" xml:space="preserve"><value>Not read</value></data>
+  <data name="App.MainForm.CheckedTotalConfiguredNotConfiguredAttention" xml:space="preserve"><value>Checked: {0} | Total: {1} | Pass: {2} | Fail: {3} | Review: {4}</value></data>
+  <data name="App.MainForm.ConfigurationCheckCompleteTotalConfiguredNotConfigured" xml:space="preserve"><value>Configuration check complete: {0} total, {1} configured, {2} not configured, {3} need attention.</value></data>
+  <data name="App.MainForm.CheckResultsUpdatedUnappliedSelectionsArePreserved" xml:space="preserve"><value>Check results updated; unapplied selections are preserved. A fresh change plan will be generated before execution.</value></data>
+  <data name="App.MainForm.ShowPassword" xml:space="preserve"><value>Show password</value></data>
+  <data name="App.MainForm.ShowPassword37" xml:space="preserve"><value>Show password</value></data>
+  <data name="App.MainForm.ValidatingCredentialsAndCheckingConnectionPrerequisitesPlease" xml:space="preserve"><value>Validating credentials and testing the connection…</value></data>
+  <data name="App.MainForm.ReadingConfigurationAndPreparingAChangePlan" xml:space="preserve"><value>Preparing changes</value></data>
+  <data name="App.MainForm.UserValidationAndConnectionPreflight" xml:space="preserve"><value>User validation and connection test</value></data>
+  <data name="App.MainForm.CheckingCurrentConfiguration" xml:space="preserve"><value>Checking current configuration</value></data>
+  <data name="App.MainForm.ValidatingOPCUser" xml:space="preserve"><value>Validating OPC user</value></data>
+  <data name="App.MainForm.CreatingOPCUser" xml:space="preserve"><value>Creating OPC user</value></data>
+  <data name="App.MainForm.Processing" xml:space="preserve"><value>Processing</value></data>
+  <data name="App.MainForm.OperationCancelled" xml:space="preserve"><value>Operation cancelled.</value></data>
+  <data name="App.MainForm.UserDetailsChangedPleaseValidateAgain" xml:space="preserve"><value>User details changed. Please validate again.</value></data>
+  <data name="App.MainForm.NotYet" xml:space="preserve"><value>Not yet</value></data>
+  <data name="App.MainForm.Loaded" xml:space="preserve"><value>Loaded</value></data>
+  <data name="App.MainForm.Cleared" xml:space="preserve"><value>Cleared</value></data>
+  <data name="App.MainForm.UserDetailsChanged" xml:space="preserve"><value>User details changed</value></data>
+  <data name="App.MainForm.TestUserValidatedPrerequisitesWillBeChecked" xml:space="preserve"><value>Test user: {0}</value></data>
+  <data name="App.MainForm.TestIdentityEnterAnOPCUserFirst" xml:space="preserve"><value>Test user: not entered</value></data>
+  <data name="App.MainForm.TestUserCredentialsAndLocalPrerequisitesWill" xml:space="preserve"><value>Test user: {0}</value></data>
+  <data name="App.MainForm.NotChecked" xml:space="preserve"><value>Not checked</value></data>
+  <data name="App.MainForm.ReadFailed" xml:space="preserve"><value>Read failed</value></data>
+  <data name="App.MainForm.PermissionExistsUncheckToRemoveAfterConfirmation" xml:space="preserve"><value>Granted. Uncheck to revoke on Apply.</value></data>
+  <data name="App.MainForm.PermissionIsAbsentCheckToAddAfter" xml:space="preserve"><value>Not granted. Check to grant on Apply.</value></data>
+  <data name="App.MainForm.ThisPermissionWillBeAdded" xml:space="preserve"><value>Pending grant</value></data>
+  <data name="App.MainForm.ThisPermissionWillBeRemoved" xml:space="preserve"><value>Pending revocation</value></data>
+  <data name="App.MainForm.HidePassword" xml:space="preserve"><value>Hide password</value></data>
+  <data name="App.MainForm.ShowPassword61" xml:space="preserve"><value>Show password</value></data>
+  <data name="App.MainForm.Configured" xml:space="preserve"><value>Configured</value></data>
+  <data name="App.MainForm.Available" xml:space="preserve"><value>Available</value></data>
+  <data name="App.MainForm.NoDefaultProtocolConfiguredSystemDefaultTCP" xml:space="preserve"><value>No default protocol. TCP/IP selected as fallback.</value></data>
+  <data name="App.MainForm.ReadAvailableProtocolsSelectedProtocolsWillBe" xml:space="preserve"><value>{0} protocols available. Selected order sets priority.</value></data>
+  <data name="App.MainForm.SelectedProtocolsWillBeAppliedInThis" xml:space="preserve"><value>Selected order sets priority. Unchecked protocols will be removed.</value></data>
+  <data name="App.MainForm.KeepAtLeastOneDCOMDefaultProtocol" xml:space="preserve"><value>Keep at least one DCOM default protocol.</value></data>
+  <data name="App.MainForm.WindowsDefault" xml:space="preserve"><value>OS default</value></data>
+  <data name="App.MainForm.NotConfigured" xml:space="preserve"><value>Not set</value></data>
+  <data name="App.MainForm.NotAdded" xml:space="preserve"><value>Not added</value></data>
+  <data name="App.MainForm.Saved" xml:space="preserve"><value>Saved</value></data>
+  <data name="App.MainForm.InsufficientPermissions" xml:space="preserve"><value>Insufficient</value></data>
+  <data name="App.MainForm.AccessPermissions" xml:space="preserve"><value>Access</value></data>
+  <data name="App.MainForm.LaunchAndActivation" xml:space="preserve"><value>Launch &amp; Activation</value></data>
+  <data name="App.MainForm.EditLimits" xml:space="preserve"><value>Limits</value></data>
+  <data name="App.MainForm.EditDefaults" xml:space="preserve"><value>Defaults</value></data>
+  <data name="App.MainForm.Configured80" xml:space="preserve"><value>Pass</value></data>
+  <data name="App.MainForm.Information" xml:space="preserve"><value>Info</value></data>
+  <data name="App.MainForm.NeedsAttention" xml:space="preserve"><value>Review</value></data>
+  <data name="App.MainForm.NotConfigured83" xml:space="preserve"><value>Fail</value></data>
+  <data name="App.MainForm_Designer.RunCheck" xml:space="preserve"><value>Start diagnosis</value></data>
+  <data name="App.MainForm_Designer.ApplyConfiguration" xml:space="preserve"><value>Apply</value></data>
+  <data name="App.MainForm_Designer.PreviewChanges" xml:space="preserve"><value>Preview changes</value></data>
+  <data name="App.MainForm_Designer.TestConnection" xml:space="preserve"><value>Test</value></data>
+  <data name="App.MainForm_Designer.ValidateUser" xml:space="preserve"><value>Validate</value></data>
+  <data name="App.MainForm_Designer.CreateUser" xml:space="preserve"><value>Create user</value></data>
+  <data name="App.MainForm_Designer.ClearUserDetailsAndSavedOPCCredentials" xml:space="preserve"><value>Clear user details and saved OPC credentials from Windows Credential Manager</value></data>
+  <data name="App.MainForm_Designer.ClearSavedOPCCredentials" xml:space="preserve"><value>Clear saved OPC credentials</value></data>
+  <data name="App.MainForm_Designer.ClearSavedOPCCredentials92" xml:space="preserve"><value>Clear saved OPC credentials</value></data>
+  <data name="App.MainForm_Designer.ConfigurationCheck" xml:space="preserve"><value>Configuration check</value></data>
+  <data name="App.MainForm_Designer.ApplyConfiguration94" xml:space="preserve"><value>Configuration</value></data>
+  <data name="App.MainForm_Designer.OPCDAConnectionTest" xml:space="preserve"><value>Connection</value></data>
+  <data name="App.MainForm_Designer.ConfigurationCheck96" xml:space="preserve"><value>Diagnostics</value></data>
+  <data name="App.MainForm_Designer.ApplyConfiguration97" xml:space="preserve"><value>Configuration</value></data>
+  <data name="App.MainForm_Designer.ConnectionTest" xml:space="preserve"><value>Connection</value></data>
+  <data name="App.MainForm_Designer.OperationLog" xml:space="preserve"><value>Operation Log</value></data>
+  <data name="App.MainForm_Designer.OperationLogHelp" xml:space="preserve"><value>Operation log help</value></data>
+  <data name="App.MainForm_Designer.LiveOutputFromChecksConfigurationAndSystem" xml:space="preserve"><value>Live output from checks, configuration and system operations. Select text to copy.</value></data>
+  <data name="App.MainForm_Designer.LiveOutputFromChecksConfigurationAndSystem102" xml:space="preserve"><value>Live output from checks, configuration and system operations. Select text to copy.&#10;&#10;Click the bottom-right log icon to expand or collapse; drag the divider to resize.</value></data>
+  <data name="App.MainForm_Designer.DComEasyOPCDADCOMConfigurationAssistant" xml:space="preserve"><value>DComEasy - OPC DA / DCOM Tools</value></data>
+  <data name="App.MainForm_Designer.OPCDADCOMTools" xml:space="preserve"><value>Industrial Connectivity</value></data>
+  <data name="App.MainForm_Designer.CheckTheCurrentWindowsUserAndThe" xml:space="preserve"><value>Check Windows, DCOM settings and OPC components.</value></data>
+  <data name="App.MainForm_Designer.Category" xml:space="preserve"><value>Type</value></data>
+  <data name="App.MainForm_Designer.Setting" xml:space="preserve"><value>Check</value></data>
+  <data name="App.MainForm_Designer.RequiredValue" xml:space="preserve"><value>Target</value></data>
+  <data name="App.MainForm_Designer.CurrentValue" xml:space="preserve"><value>Current</value></data>
+  <data name="App.MainForm_Designer.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="App.MainForm_Designer.ReasonSuggestedAction" xml:space="preserve"><value>Details</value></data>
+  <data name="App.MainForm_Designer.BasicConfiguration" xml:space="preserve"><value>System Checks</value></data>
+  <data name="App.Inspection.Results" xml:space="preserve"><value>Inspection results</value></data>
+  <data name="App.Inspection.Details" xml:space="preserve"><value>Inspection details</value></data>
+  <data name="App.Inspection.SummaryPending" xml:space="preserve"><value>Run diagnostics to view the current status.</value></data>
+  <data name="App.Inspection.Summary" xml:space="preserve"><value>Healthy  {0}     ·     Review  {1}     ·     Failed  {2}     ·     {3} total</value></data>
+  <data name="App.Inspection.Healthy" xml:space="preserve"><value>Healthy</value></data>
+  <data name="App.Inspection.Review" xml:space="preserve"><value>Review</value></data>
+  <data name="App.Inspection.Failed" xml:space="preserve"><value>Failed</value></data>
+  <data name="App.Inspection.Total" xml:space="preserve"><value>{0} total</value></data>
+  <data name="App.Inspection.RolePermissionsExpand" xml:space="preserve"><value>⌄   DCOM role permissions</value></data>
+  <data name="App.Inspection.RolePermissionsCollapse" xml:space="preserve"><value>⌃   Collapse DCOM role permissions</value></data>
+  <data name="App.Inspection.Category" xml:space="preserve"><value>Component</value></data>
+  <data name="App.Inspection.Description" xml:space="preserve"><value>Description</value></data>
+  <data name="App.Inspection.Advice" xml:space="preserve"><value>Suggested action</value></data>
+  <data name="App.Inspection.RelatedActions" xml:space="preserve"><value>Related actions</value></data>
+  <data name="App.Inspection.OpenWindowsServices" xml:space="preserve"><value>Open Windows Services</value></data>
+  <data name="App.Inspection.LogCount" xml:space="preserve"><value>Activity log ({0})</value></data>
+  <data name="App.Inspection.HeaderContext" xml:space="preserve"><value>Current computer: {0}     ·     Last checked: {1}</value></data>
+  <data name="App.Inspection.NoSelection" xml:space="preserve"><value>No item selected</value></data>
+  <data name="App.Inspection.SelectHint" xml:space="preserve"><value>Select an inspection item to view its current value and guidance.</value></data>
+  <data name="App.MainForm_Designer.PermissionType" xml:space="preserve"><value>Permission</value></data>
+  <data name="App.MainForm_Designer.Settings" xml:space="preserve"><value>Scope</value></data>
+  <data name="App.MainForm_Designer.UserGroup" xml:space="preserve"><value>User / Group</value></data>
+  <data name="App.MainForm_Designer.LocalAccess" xml:space="preserve"><value>Local Access</value></data>
+  <data name="App.MainForm_Designer.RemoteAccess" xml:space="preserve"><value>Remote Access</value></data>
+  <data name="App.MainForm_Designer.LocalLaunch" xml:space="preserve"><value>Local Launch</value></data>
+  <data name="App.MainForm_Designer.RemoteLaunch" xml:space="preserve"><value>Remote Launch</value></data>
+  <data name="App.MainForm_Designer.LocalActivation" xml:space="preserve"><value>Local Activation</value></data>
+  <data name="App.MainForm_Designer.RemoteActivation" xml:space="preserve"><value>Remote Activation</value></data>
+  <data name="App.MainForm_Designer.Status123" xml:space="preserve"><value>Status</value></data>
+  <data name="App.MainForm_Designer.DCOMRolePermissions" xml:space="preserve"><value>DCOM Permissions</value></data>
+  <data name="App.MainForm_Designer.GreenGrantedRedInsufficientGrayNotAdded" xml:space="preserve"><value>Green: granted · Red: insufficient · Gray: not added</value></data>
+  <data name="App.MainForm_Designer.ShowOrHideThePassword" xml:space="preserve"><value>Show or hide the password</value></data>
+  <data name="App.MainForm_Designer.ShowPassword" xml:space="preserve"><value>Show password</value></data>
+  <data name="App.MainForm_Designer.OPCUser" xml:space="preserve"><value>OPC User</value></data>
+  <data name="App.MainForm_Designer.Password" xml:space="preserve"><value>Password</value></data>
+  <data name="App.MainForm_Designer.OPCUserCredentialsHaveNotBeenValidated" xml:space="preserve"><value>Credentials not validated.</value></data>
+  <data name="App.MainForm_Designer.OPCUserCredentials" xml:space="preserve"><value>OPC Credentials</value></data>
+  <data name="App.MainForm_Designer.ValidateCredentialsBeforeApplyingConfigurationOrTesting" xml:space="preserve"><value>Validate before applying changes or testing.</value></data>
+  <data name="App.MainForm_Designer.CheckTheCurrentConfigurationFirst" xml:space="preserve"><value>Start diagnosis first</value></data>
+  <data name="App.MainForm_Designer.KeepCurrent" xml:space="preserve"><value>Keep Current</value></data>
+  <data name="App.MainForm_Designer.None" xml:space="preserve"><value>None</value></data>
+  <data name="App.MainForm_Designer.Connect" xml:space="preserve"><value>Connect</value></data>
+  <data name="App.MainForm_Designer.Call" xml:space="preserve"><value>Call</value></data>
+  <data name="App.MainForm_Designer.Packet" xml:space="preserve"><value>Packet</value></data>
+  <data name="App.MainForm_Designer.PacketIntegrity" xml:space="preserve"><value>Packet Integrity</value></data>
+  <data name="App.MainForm_Designer.PacketPrivacy" xml:space="preserve"><value>Packet Privacy</value></data>
+  <data name="App.MainForm_Designer.CurrentValue142" xml:space="preserve"><value>Current</value></data>
+  <data name="App.MainForm_Designer.ApplyValue" xml:space="preserve"><value>Set to</value></data>
+  <data name="App.MainForm_Designer.DefaultAuthenticationLevel" xml:space="preserve"><value>Default Authentication</value></data>
+  <data name="App.MainForm_Designer.KeepTheCurrentValueUnlessAnotherLevel" xml:space="preserve"><value>Keep Current leaves this setting unchanged.</value></data>
+  <data name="App.MainForm_Designer.Enabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="App.MainForm_Designer.Protocol" xml:space="preserve"><value>Protocol</value></data>
+  <data name="App.MainForm_Designer.ProtocolID" xml:space="preserve"><value>Protocol ID</value></data>
+  <data name="App.MainForm_Designer.CurrentStatus" xml:space="preserve"><value>Status</value></data>
+  <data name="App.MainForm_Designer.CheckTheCurrentConfigurationFirst150" xml:space="preserve"><value>Start diagnosis first</value></data>
+  <data name="App.MainForm_Designer.DefaultProtocols" xml:space="preserve"><value>Default Protocols</value></data>
+  <data name="App.MainForm_Designer.CheckToEnableDragProtocolNamesTo" xml:space="preserve"><value>Drag protocol names to set priority.</value></data>
+  <data name="App.MainForm_Designer.PermissionType153" xml:space="preserve"><value>Permission</value></data>
+  <data name="App.MainForm_Designer.Settings154" xml:space="preserve"><value>Scope</value></data>
+  <data name="App.MainForm_Designer.UserGroup155" xml:space="preserve"><value>User / Group</value></data>
+  <data name="App.MainForm_Designer.LocalAccess156" xml:space="preserve"><value>Local Access</value></data>
+  <data name="App.MainForm_Designer.RemoteAccess157" xml:space="preserve"><value>Remote Access</value></data>
+  <data name="App.MainForm_Designer.LocalLaunch158" xml:space="preserve"><value>Local Launch</value></data>
+  <data name="App.MainForm_Designer.RemoteLaunch159" xml:space="preserve"><value>Remote Launch</value></data>
+  <data name="App.MainForm_Designer.LocalActivation160" xml:space="preserve"><value>Local Activation</value></data>
+  <data name="App.MainForm_Designer.RemoteActivation161" xml:space="preserve"><value>Remote Activation</value></data>
+  <data name="App.MainForm_Designer.CurrentStatus162" xml:space="preserve"><value>Status</value></data>
+  <data name="App.MainForm_Designer.DCOMUserPermissions" xml:space="preserve"><value>User Permissions</value></data>
+  <data name="App.MainForm_Designer.ClickAPermissionHeaderToSelectClear" xml:space="preserve"><value>Click a header to toggle eligible rows.</value></data>
+  <data name="App.MainForm_Designer.AfterCheckingAndSelectingSettingsYourChange" xml:space="preserve"><value>Open Diagnostics and click Start diagnosis.</value></data>
+  <data name="App.Configuration.RepairTitle" xml:space="preserve"><value>Environment repairs</value></data>
+  <data name="App.Configuration.Select" xml:space="preserve"><value>Select</value></data>
+  <data name="App.Configuration.Item" xml:space="preserve"><value>Check</value></data>
+  <data name="App.Configuration.State" xml:space="preserve"><value>Current state</value></data>
+  <data name="App.Configuration.Action" xml:space="preserve"><value>Repair action</value></data>
+  <data name="App.Configuration.CheckFirst" xml:space="preserve"><value>Run diagnostics first</value></data>
+  <data name="App.Configuration.CanRepair" xml:space="preserve"><value>Available repairs · {0}</value></data>
+  <data name="App.Configuration.NothingToRepair" xml:space="preserve"><value>No automatic repairs available</value></data>
+  <data name="App.Configuration.Service" xml:space="preserve"><value>Server discovery service (OPCEnum)</value></data>
+  <data name="App.Configuration.RepairComponents" xml:space="preserve"><value>Repair core components and server discovery</value></data>
+  <data name="App.Configuration.RestoreProtocol" xml:space="preserve"><value>Restore default protocol</value></data>
+  <data name="App.Configuration.RepairCount" xml:space="preserve"><value>Repairs selected · {0}</value></data>
+  <data name="App.Configuration.Unchanged" xml:space="preserve"><value>Unchanged</value></data>
+  <data name="App.Configuration.Pending" xml:space="preserve"><value>Select changes</value></data>
+  <data name="App.Configuration.PlanAction" xml:space="preserve"><value>Planned action</value></data>
+  <data name="App.Configuration.DraftCount" xml:space="preserve"><value>Changes to preview · {0}</value></data>
+  <data name="App.Configuration.PreviewCount" xml:space="preserve"><value>Planned changes ({0})</value></data>
+  <data name="App.Configuration.PreviewRepairs" xml:space="preserve"><value>Review the selected repairs before applying.</value></data>
+  <data name="App.Configuration.OutsidePlan" xml:space="preserve"><value>Not in this plan · {0}</value></data>
+  <data name="App.Configuration.Edited" xml:space="preserve"><value>Edited settings · {0}</value></data>
+  <data name="App.Configuration.RepairOff" xml:space="preserve"><value>Unselected repairs · {0}</value></data>
+  <data name="App.Configuration.NeedsSelection" xml:space="preserve"><value>Review on the left · {0}</value></data>
+  <data name="App.Configuration.MissingRights" xml:space="preserve"><value>Missing {0}</value></data>
+  <data name="App.Configuration.Manual" xml:space="preserve"><value>Manual steps · {0}</value></data>
+  <data name="App.Configuration.Healthy" xml:space="preserve"><value>No outstanding issues in this check.</value></data>
+  <data name="App.MainForm_Designer.Changes" xml:space="preserve"><value>Changes</value></data>
+  <data name="App.MainForm_Designer.ConfirmTheChangesBeforeApplying" xml:space="preserve"><value>Review before applying</value></data>
+  <data name="App.MainForm_Designer.TestIdentityConfigurationNotCompleted" xml:space="preserve"><value>OPC user: setup incomplete</value></data>
+  <data name="App.MainForm_Designer.EGOrOPCSERVER" xml:space="preserve"><value>e.g. 192.168.1.10 or OPC-SERVER</value></data>
+  <data name="App.Connection.TabDefault" xml:space="preserve"><value>{0} (Tab to fill)</value></data>
+  <data name="App.MainForm_Designer.EG" xml:space="preserve"><value>e.g. {XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX}</value></data>
+  <data name="App.MainForm_Designer.Host" xml:space="preserve"><value>Host</value></data>
+  <data name="App.MainForm_Designer.CLSIDOptional" xml:space="preserve"><value>CLSID (optional)</value></data>
+  <data name="App.MainForm_Designer.RemoteOPCDAServer" xml:space="preserve"><value>OPC DA Server</value></data>
+  <data name="App.MainForm_Designer.UsesTheOPCUserFromApplyConfiguration" xml:space="preserve"><value>Uses the user from Configuration. Enter a ProgID or CLSID; CLSID takes priority.</value></data>
+  <data name="App.MainForm_Designer.NoConnectionTestHasBeenRun" xml:space="preserve"><value>Not tested yet.</value></data>
+  <data name="App.MainForm_Designer.ConnectionResult" xml:space="preserve"><value>Test Result</value></data>
+  <data name="App.MainForm_Designer.LatestConclusionCauseAndSuggestedActionSee" xml:space="preserve"><value>Latest result and next steps. See the log for details.</value></data>
+  <data name="App.MainForm_Designer.ClickToSelectOrClearAllApplicable" xml:space="preserve"><value>Click to select or clear all applicable entries in this column</value></data>
+  <data name="App.MainForm_WindowLifetime.OpenDComEasy" xml:space="preserve"><value>Open DComEasy</value></data>
+  <data name="App.MainForm_WindowLifetime.ResetClosePreference" xml:space="preserve"><value>Reset Close Action</value></data>
+  <data name="App.MainForm_WindowLifetime.Exit" xml:space="preserve"><value>Exit</value></data>
+  <data name="App.MainForm_WindowLifetime.CouldNotSaveTheClosePreferenceYou" xml:space="preserve"><value>Could not save the close preference; you will be asked next time.&#13;&#10;</value></data>
+  <data name="App.MainForm_WindowLifetime.ClosePreferenceNotSaved" xml:space="preserve"><value>Close Preference Not Saved</value></data>
+  <data name="App.MainForm_Workflow.PreparingOperation" xml:space="preserve"><value>Preparing operation</value></data>
+  <data name="App.MainForm_Workflow.SelectedChangesApplied" xml:space="preserve"><value>Selected Changes Applied</value></data>
+  <data name="App.MainForm_Workflow.ConfigurationPartiallyFailed" xml:space="preserve"><value>Configuration Partially Failed</value></data>
+  <data name="App.MainForm_Workflow.Plan" xml:space="preserve"><value>Plan: {0}</value></data>
+  <data name="App.MainForm_Workflow.Completed" xml:space="preserve"><value>Completed</value></data>
+  <data name="App.MainForm_Workflow.NoChangeVerified" xml:space="preserve"><value>Unchanged / Verified</value></data>
+  <data name="App.MainForm_Workflow.Failed" xml:space="preserve"><value>Failed</value></data>
+  <data name="App.MainForm_Workflow.Skipped" xml:space="preserve"><value>Skipped</value></data>
+  <data name="App.MainForm_Workflow.FailedRestored" xml:space="preserve"><value>Failed; restored</value></data>
+  <data name="App.MainForm_Workflow.FailedRestorationAlsoFailed" xml:space="preserve"><value>Failed; restore failed</value></data>
+  <data name="App.MainForm_Workflow.LogReportNotice" xml:space="preserve"><value>Log / report notice: </value></data>
+  <data name="App.MainForm_Workflow.TheOfficialComponentsRequireARestartThe" xml:space="preserve"><value>The official components require a restart. The app will not restart Windows automatically. </value></data>
+  <data name="App.MainForm_Workflow.EarlierSuccessfulStepsMayRemainAppliedFix" xml:space="preserve"><value>Earlier successful steps may remain applied. Fix the reported issues and retry; a failure does not mean Windows was left unchanged.</value></data>
+  <data name="App.MainForm_Workflow.ProtocolPriorityChangedSelectedEntriesWillBe" xml:space="preserve"><value>Priority changed; list order will be applied.</value></data>
+  <data name="App.MainForm_Workflow.ExampleOnlyNeverSubmittedAutomatically" xml:space="preserve"><value>; example only, never submitted automatically</value></data>
+  <data name="App.MainForm_Workflow.Elapsed" xml:space="preserve"><value>{0} · Elapsed {1} · </value></data>
+  <data name="App.MainForm_Workflow.WindowsInstallerIsStillRunningCheckMSI" xml:space="preserve"><value>Windows Installer is still running. Check MSI logs under logs; do not force-terminate the installer.</value></data>
+  <data name="App.MainForm_Workflow.ThisIsTakingLongerThanExpectedCheck" xml:space="preserve"><value>This is taking longer than expected. Check the current stage in the operation log.</value></data>
+  <data name="App.MainFormPresenter.Warning" xml:space="preserve"><value>Warning: {0} {1}</value></data>
+  <data name="App.MainFormPresenter.SavedUserDetailsLoadedPleaseValidate" xml:space="preserve"><value>Saved credentials loaded. Validate to continue.</value></data>
+  <data name="App.MainFormPresenter.LastOPCUsernameLoadedPleaseEnterThe" xml:space="preserve"><value>Saved user loaded. Enter the password.</value></data>
+  <data name="App.MainFormPresenter.PreviouslyValidatedOPCCredentialsLoaded" xml:space="preserve"><value>Validated credentials loaded.</value></data>
+  <data name="App.MainFormPresenter.ClearUserDetails" xml:space="preserve"><value>Clear User Details</value></data>
+  <data name="App.MainFormPresenter.ClearTheCurrentOPCUsernameAndPassword" xml:space="preserve"><value>Clear the current OPC username and password, and the credentials saved in Windows Credential Manager?</value></data>
+  <data name="App.MainFormPresenter.OPCUserDetailsAndSavedCredentialsCleared" xml:space="preserve"><value>OPC user details and saved credentials cleared.</value></data>
+  <data name="App.MainFormPresenter.SavedOPCCredentialsCleared" xml:space="preserve"><value>Saved OPC credentials cleared.</value></data>
+  <data name="App.MainFormPresenter.OPCCredentialsValidated" xml:space="preserve"><value>OPC credentials validated.</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsAccountStatusAndPassword" xml:space="preserve"><value>OPC user {0} exists; account status and password are valid.</value></data>
+  <data name="App.MainFormPresenter.CreateUser" xml:space="preserve"><value>Create User</value></data>
+  <data name="App.MainFormPresenter.CreateLocalUserExistingUsersPasswordsWill" xml:space="preserve"><value>Create local user {0}? Existing users' passwords will not be overwritten.</value></data>
+  <data name="App.MainFormPresenter.OPCUserCreatedAndValidated" xml:space="preserve"><value>OPC user created and validated.</value></data>
+  <data name="App.MainFormPresenter.OPCUserCreatedOrValidatedCredentialsSaved" xml:space="preserve"><value>OPC user {0} created or validated; credentials saved.</value></data>
+  <data name="App.MainFormPresenter.CheckingSettingsAndPreparingChangesNothingHas" xml:space="preserve"><value>Preparing changes; nothing applied yet</value></data>
+  <data name="App.MainFormPresenter.OPCCredentialsValidated224" xml:space="preserve"><value>OPC credentials validated.</value></data>
+  <data name="App.MainFormPresenter.RequirementsAreAlreadyMetRunFinalVerification" xml:space="preserve"><value>The current settings already match the selected configuration. Run final verification?</value></data>
+  <data name="App.MainFormPresenter.IncludesDLLReplacementFilesWillBeBacked" xml:space="preserve"><value>&#13;&#10;&#13;&#10;Includes DLL replacement: files will be backed up before replacement and registration.</value></data>
+  <data name="App.MainFormPresenter.OverlappingDenyEntriesExistTheyWillNot" xml:space="preserve"><value>&#13;&#10;&#13;&#10;Overlapping deny entries exist. They will not be removed and may still restrict new allow permissions.</value></data>
+  <data name="App.MainFormPresenter.ConfirmConfigurationPlan" xml:space="preserve"><value>Confirm Changes</value></data>
+  <data name="App.MainFormPresenter.ChangePlanConfirmedApplyingConfiguration" xml:space="preserve"><value>Change plan confirmed; applying configuration</value></data>
+  <data name="App.MainFormPresenter.InstallingUpgradingOrRepairingOPCCoreComponents" xml:space="preserve"><value>Installing, upgrading or repairing OPC DA core components silently. Please wait…</value></data>
+  <data name="App.MainFormPresenter.CouldNotSaveTheRestartReminderRestart" xml:space="preserve"><value>Could not save the restart reminder; restart Windows before testing: </value></data>
+  <data name="App.MainFormPresenter.OfficialComponentsInstalledWindowsInstallerRequiresA" xml:space="preserve"><value>Official components installed. Windows Installer requires a restart; check configuration again afterwards.</value></data>
+  <data name="App.MainFormPresenter.SelectedChangesAppliedAndVerifiedDifferencesFrom" xml:space="preserve"><value>Selected changes were applied and verified. Connection testing can run directly and validates the specified user each time.</value></data>
+  <data name="App.MainFormPresenter.SomeConfigurationStepsFailedCompletedStepsMay" xml:space="preserve"><value>Some configuration steps failed. Completed steps may remain applied; review the results and current settings. </value></data>
+  <data name="App.MainFormPresenter.CouldNotDetermineRestartRequirementsCheckApplication" xml:space="preserve"><value>Could not determine restart requirements; check application permissions: </value></data>
+  <data name="App.MainFormPresenter.DCOMPermissions" xml:space="preserve"><value>DCOM Permissions</value></data>
+  <data name="App.MainFormPresenter.ReadOnlyConnectionPreflight" xml:space="preserve"><value>Read-only connection preflight</value></data>
+  <data name="App.MainFormPresenter.DCOMPermissions239" xml:space="preserve"><value>DCOM Permissions</value></data>
+  <data name="App.MainFormPresenter.TheOfficialComponentInstallationRequiresARestart" xml:space="preserve"><value>The official component installation requires a restart. Restart Windows and check again.</value></data>
+  <data name="App.MainFormPresenter.LocalPreflightFailed" xml:space="preserve"><value>Local preflight failed:&#13;&#10;</value></data>
+  <data name="App.MainFormPresenter.ThisCheckIsReadOnlyResolveThe" xml:space="preserve"><value>This check is read-only. Resolve the missing prerequisites and retry.</value></data>
+  <data name="App.MainFormPresenter.TestingAsTheSpecifiedOPCUserUp" xml:space="preserve"><value>Connecting to the OPC server</value></data>
+  <data name="App.MainFormPresenter.OPCCredentialsValidated244" xml:space="preserve"><value>OPC credentials validated.</value></data>
+  <data name="App.MainFormPresenter.OPCUser" xml:space="preserve"><value>{0} OPC user: {1}</value></data>
+  <data name="App.MainFormPresenter.ThisOPCUserDoesNotExistLocally" xml:space="preserve"><value>Local OPC user not found. Choose Create user from the Manage user menu.</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsButThePasswordIs" xml:space="preserve"><value>OPC user exists, but the password is incorrect. Confirm the password and retry.</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsButTheAccountIs" xml:space="preserve"><value>OPC user exists, but the account is disabled.</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsButTheAccountIs249" xml:space="preserve"><value>OPC user exists, but the account is locked.</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsButTheAccountHas" xml:space="preserve"><value>OPC user exists, but the account has expired.</value></data>
+  <data name="App.MainFormPresenter.TheOPCUserMustChangeTheirPassword" xml:space="preserve"><value>Password expired or change required at next sign-in.</value></data>
+  <data name="App.MainFormPresenter.Warning252" xml:space="preserve"><value>Warning: {0} {1}</value></data>
+  <data name="App.MainFormPresenter.PasswordValidationFailedOnlyTheUsernameWas" xml:space="preserve"><value>Password validation failed. Only the username was saved, not the supplied password.</value></data>
+  <data name="App.MainFormPresenter.EnterTheOPCUsernameAndPassword" xml:space="preserve"><value>Enter the OPC username and password.</value></data>
+  <data name="App.Program.OpenAsAdministrator" xml:space="preserve"><value>Please open this application with administrator privileges.</value></data>
+  <data name="App.SelectableMessageDialog.MessageContent" xml:space="preserve"><value>Message content</value></data>
+  <data name="App.SelectableMessageDialog.SelectMessageTextAndPressCtrlC" xml:space="preserve"><value>Select message text and press Ctrl+C to copy</value></data>
+  <data name="App.SelectableMessageDialog.Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="App.SelectableMessageDialog.Confirm" xml:space="preserve"><value>Confirm</value></data>
+  <data name="App.SelectableMessageDialog.OK" xml:space="preserve"><value>OK</value></data>
+  <data name="App.Startup.Title" xml:space="preserve"><value>Starting DComEasy</value></data>
+  <data name="App.Startup.Initializing" xml:space="preserve"><value>Initializing</value></data>
+  <data name="App.Startup.PreparingWindow" xml:space="preserve"><value>Preparing workspace</value></data>
+  <data name="App.Startup.Ready" xml:space="preserve"><value>Ready</value></data>
+  <data name="App.Startup.Failed" xml:space="preserve"><value>Unable to start DComEasy</value></data>
+  <data name="App.Report.Title" xml:space="preserve"><value>Diagnostic report</value></data>
+  <data name="App.Report.Principal" xml:space="preserve"><value>User / group</value></data>
+  <data name="App.Report.LocalAccess" xml:space="preserve"><value>Local access</value></data>
+  <data name="App.Report.RemoteAccess" xml:space="preserve"><value>Remote access</value></data>
+  <data name="App.Report.LocalLaunch" xml:space="preserve"><value>Local launch</value></data>
+  <data name="App.Report.RemoteLaunch" xml:space="preserve"><value>Remote launch</value></data>
+  <data name="App.Report.LocalActivation" xml:space="preserve"><value>Local activation</value></data>
+  <data name="App.Report.RemoteActivation" xml:space="preserve"><value>Remote activation</value></data>
+  <data name="App.Report.Granted" xml:space="preserve"><value>Granted</value></data>
+  <data name="App.Report.NotGranted" xml:space="preserve"><value>Not granted</value></data>
+  <data name="App.Report.Protocols" xml:space="preserve"><value>Default protocols</value></data>
+  <data name="App.Report.Order" xml:space="preserve"><value>Order</value></data>
+  <data name="App.Report.Protocol" xml:space="preserve"><value>Protocol</value></data>
+  <data name="App.Report.Code" xml:space="preserve"><value>Protocol ID</value></data>
+  <data name="App.Report.Machine" xml:space="preserve"><value>Computer</value></data>
+  <data name="App.Report.Version" xml:space="preserve"><value>App version</value></data>
+  <data name="App.Report.InspectedAt" xml:space="preserve"><value>Checked at</value></data>
+  <data name="App.Report.Page" xml:space="preserve"><value>Page</value></data>
+  <data name="App.Report.Note" xml:space="preserve"><value>Local configuration snapshot, not proof of remote connectivity. Read means configuration was obtained, not that the caller is authorized; Unverified and Read failed are not passes. Unapplied settings and passwords are excluded. A dash means the principal was not added.</value></data>
+  <data name="App.Report.Export" xml:space="preserve"><value>Export report</value></data>
+  <data name="App.Report.Format" xml:space="preserve"><value>File format</value></data>
+  <data name="App.Report.Save" xml:space="preserve"><value>Export</value></data>
+  <data name="App.Report.Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="App.Report.Filter" xml:space="preserve"><value>PDF report (*.pdf)|*.pdf|HTML report (*.html)|*.html</value></data>
+  <data name="App.Report.SaveTitle" xml:space="preserve"><value>Save diagnostic report</value></data>
+  <data name="App.Report.Saved" xml:space="preserve"><value>Diagnostic report saved: {0}</value></data>
+  <data name="App.Report.ExportSucceeded" xml:space="preserve"><value>Diagnostic report exported</value></data>
+  <data name="App.Report.Exporting" xml:space="preserve"><value>Exporting diagnostic report</value></data>
+  <data name="App.Report.Failed" xml:space="preserve"><value>Could not export the report</value></data>
+  <data name="App.Report.FormatHint" xml:space="preserve"><value>Export the latest results.</value></data>
+  <data name="App.Report.ManualCheck" xml:space="preserve"><value>Manual check</value></data>
+  <data name="App.Report.CheckDetails" xml:space="preserve"><value>See the full details for this check below.</value></data>
+  <data name="App.Report.Method" xml:space="preserve"><value>Where to act</value></data>
+  <data name="App.Connection.Port" xml:space="preserve"><value>Port</value></data>
+  <data name="App.Connection.PortHint" xml:space="preserve"><value>TCP precheck only. DCOM negotiates its own ports.</value></data>
+  <data name="App.Network.Title" xml:space="preserve"><value>Network</value></data>
+  <data name="App.Network.Menu" xml:space="preserve"><value>Network</value></data>
+  <data name="App.Connection.Workspace" xml:space="preserve"><value>Connection workspace</value></data>
+  <data name="App.Connection.EmptyTitle" xml:space="preserve"><value>No connection test yet</value></data>
+  <data name="App.Connection.EmptyHint" xml:space="preserve"><value>Enter a host and ProgID, then select Test connection.</value></data>
+  <data name="App.Network.Idle" xml:space="preserve"><value>Check connectivity and the local firewall.</value></data>
+  <data name="App.Network.Check" xml:space="preserve"><value>Check</value></data>
+  <data name="App.Network.Host" xml:space="preserve"><value>Host</value></data>
+  <data name="App.Network.Target" xml:space="preserve"><value>Target network</value></data>
+  <data name="App.Network.Port" xml:space="preserve"><value>Port</value></data>
+  <data name="App.Network.Protocol" xml:space="preserve"><value>Protocol</value></data>
+  <data name="App.Network.Profiles" xml:space="preserve"><value>Network</value></data>
+  <data name="App.Network.Current" xml:space="preserve"><value>Current</value></data>
+  <data name="App.Network.Domain" xml:space="preserve"><value>Domain</value></data>
+  <data name="App.Network.Private" xml:space="preserve"><value>Private</value></data>
+  <data name="App.Network.Public" xml:space="preserve"><value>Public</value></data>
+  <data name="App.Network.LocalRule" xml:space="preserve"><value>Local firewall</value></data>
+  <data name="App.Network.Results" xml:space="preserve"><value>Results</value></data>
+  <data name="App.Network.Scope" xml:space="preserve"><value>Scope</value></data>
+  <data name="App.Network.Item" xml:space="preserve"><value>Item</value></data>
+  <data name="App.Network.Value" xml:space="preserve"><value>Result</value></data>
+  <data name="App.Network.Status" xml:space="preserve"><value>Status</value></data>
+  <data name="App.Network.Detail" xml:space="preserve"><value>Details</value></data>
+  <data name="App.Network.Checking" xml:space="preserve"><value>Checking the network and RPC communication…</value></data>
+  <data name="App.Network.Checked" xml:space="preserve"><value>Checked {0}, TCP {1}.</value></data>
+  <data name="App.Network.Passed" xml:space="preserve"><value>Pass</value></data>
+  <data name="App.Network.Failed" xml:space="preserve"><value>Fail</value></data>
+  <data name="App.Network.Warning" xml:space="preserve"><value>Review</value></data>
+  <data name="App.Network.Information" xml:space="preserve"><value>Info</value></data>
+  <data name="App.Grid.ResizeHint" xml:space="preserve"><value>Drag up or down to resize. Double-click to restore the default heights.</value></data>
+  <data name="App.Grid.Copy" xml:space="preserve"><value>Copy</value></data>
+  <data name="App.Edit.Undo" xml:space="preserve"><value>Undo</value></data>
+  <data name="App.Edit.Cut" xml:space="preserve"><value>Cut</value></data>
+  <data name="App.Edit.Paste" xml:space="preserve"><value>Paste</value></data>
+  <data name="App.Edit.Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="App.Edit.ClipboardBusy" xml:space="preserve"><value>The clipboard is busy. Try again.</value></data>
+  <data name="App.Grid.SelectAll" xml:space="preserve"><value>Select all</value></data>
+  <data name="App.Grid.ClipboardBusy" xml:space="preserve"><value>The clipboard is busy. Try copying again.</value></data>
+  <data name="App.Network.TargetHint" xml:space="preserve"><value>Check Ping, TCP and RPC communication with the target.</value></data>
+  <data name="App.Network.LocalPortRule" xml:space="preserve"><value>Local firewall</value></data>
+  <data name="App.Network.EmptyState" xml:space="preserve"><value>Enter the other PC’s IP and click Check. Add an OPC server to detect its dynamic ports.</value></data>
+  <data name="App.Network.Connection" xml:space="preserve"><value>Connection check</value></data>
+  <data name="App.Sidebar.ProcessArchitecture" xml:space="preserve"><value>{0}-bit application</value></data>
+  <data name="App.Nodes.Title" xml:space="preserve">
+    <value>OPC nodes</value>
+  </data>
+  <data name="App.Nodes.Search" xml:space="preserve">
+    <value>Filter loaded nodes or enter a complete ItemID</value>
+  </data>
+  <data name="App.Nodes.Refresh" xml:space="preserve">
+    <value>Refresh nodes</value>
+  </data>
+  <data name="App.Nodes.Read" xml:space="preserve">
+    <value>Read selected</value>
+  </data>
+  <data name="App.Nodes.Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="App.Nodes.ItemId" xml:space="preserve">
+    <value>ItemID</value>
+  </data>
+  <data name="App.Nodes.Value" xml:space="preserve">
+    <value>Current value</value>
+  </data>
+  <data name="App.Nodes.Quality" xml:space="preserve">
+    <value>Quality</value>
+  </data>
+  <data name="App.Nodes.Timestamp" xml:space="preserve">
+    <value>Server timestamp</value>
+  </data>
+  <data name="App.Nodes.Copy" xml:space="preserve">
+    <value>Copy ItemID</value>
+  </data>
+  <data name="App.Nodes.Empty" xml:space="preserve">
+    <value>Connect to load the first level. Expand folders on demand, or query a complete ItemID above.</value>
+  </data>
+  <data name="App.Nodes.Reading" xml:space="preserve">
+    <value>Reading the selected node…</value>
+  </data>
+  <data name="App.Nodes.Browsing" xml:space="preserve">
+    <value>Loading this directory…</value>
+  </data>
+  <data name="App.Nodes.NoResult" xml:space="preserve">
+    <value>No node results were returned. The connection result is retained.</value>
+  </data>
+  <data name="App.Nodes.Cancelled" xml:space="preserve">
+    <value>Node operation cancelled. The connection result is retained.</value>
+  </data>
+  <data name="App.Nodes.ReadDone" xml:space="preserve">
+    <value>Value read once from the device, with server quality and timestamp. Click again to refresh.</value>
+  </data>
+  <data name="App.Nodes.Partial" xml:space="preserve">
+    <value>Loaded {0} nodes from this directory; the size or time limit was reached.</value>
+  </data>
+  <data name="App.Nodes.Count" xml:space="preserve">
+    <value>Loaded {0} nodes. Expand to browse; right-click items to add them to monitoring.</value>
+  </data>
+  <data name="App.Nodes.Good" xml:space="preserve">
+    <value>Good</value>
+  </data>
+  <data name="App.Nodes.Uncertain" xml:space="preserve">
+    <value>Uncertain</value>
+  </data>
+  <data name="App.Nodes.Bad" xml:space="preserve">
+    <value>Bad</value>
+  </data>
+  <data name="App.Nodes.Property" xml:space="preserve">
+    <value>Property</value>
+  </data>
+  <data name="App.Nodes.Content" xml:space="preserve">
+    <value>Content</value>
+  </data>
+  <data name="App.Nodes.Query" xml:space="preserve"><value>Query ItemID</value></data>
+  <data name="App.Nodes.Expand" xml:space="preserve"><value>Expand to load children</value></data>
+  <data name="App.Nodes.Interval" xml:space="preserve"><value>Refresh interval</value></data>
+  <data name="App.Monitor.Value" xml:space="preserve"><value>Value</value></data>
+  <data name="App.Monitor.Interval" xml:space="preserve"><value>Interval</value></data>
+  <data name="App.Nodes.Seconds" xml:space="preserve"><value>{0} seconds</value></data>
+  <data name="App.Nodes.RefreshOff" xml:space="preserve"><value>Off</value></data>
+  <data name="App.Nodes.Inherit" xml:space="preserve"><value>Inherit from parent</value></data>
+  <data name="App.Nodes.CustomInterval" xml:space="preserve"><value>Custom…</value></data>
+  <data name="App.Nodes.IntervalRange" xml:space="preserve"><value>Refresh every 1–3600 seconds.</value></data>
+  <data name="App.Nodes.IntervalHint" xml:space="preserve"><value>Select monitoring rows, then right-click to set individual or batch refresh intervals.</value></data>
+  <data name="App.Nodes.ReadError" xml:space="preserve"><value>Read error</value></data>
+  <data name="App.Nodes.AutoUpdated" xml:space="preserve"><value>Scheduled refresh finished. Each item retains its value, quality, timestamp or read error.</value></data>
+  <data name="App.Nodes.Name" xml:space="preserve"><value>Node name</value></data>
+  <data name="App.History.Title" xml:space="preserve"><value>History</value></data>
+  <data name="App.Connection.Parameters" xml:space="preserve"><value>Connection settings</value></data>
+  <data name="App.Connection.ExecutionInfo" xml:space="preserve"><value>Execution details</value></data>
+  <data name="App.Connection.NetworkChecks" xml:space="preserve"><value>Network checks</value></data>
+  <data name="App.Connection.Recommendations" xml:space="preserve"><value>Recommended steps</value></data>
+  <data name="App.Connection.OriginalError" xml:space="preserve"><value>Original error</value></data>
+  <data name="App.Connection.ViewSteps" xml:space="preserve"><value>View troubleshooting steps</value></data>
+  <data name="App.History.Time" xml:space="preserve"><value>Test time</value></data>
+  <data name="App.History.Host" xml:space="preserve"><value>Host</value></data>
+  <data name="App.History.Server" xml:space="preserve"><value>OPC server</value></data>
+  <data name="App.History.Result" xml:space="preserve"><value>Result</value></data>
+  <data name="App.History.Success" xml:space="preserve"><value>Succeeded</value></data>
+  <data name="App.History.Failure" xml:space="preserve"><value>Failed / incomplete</value></data>
+  <data name="App.History.Port" xml:space="preserve"><value>Port</value></data>
+  <data name="App.History.User" xml:space="preserve"><value>Test user</value></data>
+  <data name="App.History.LoadFailed" xml:space="preserve"><value>Could not load connection history: {0}</value></data>
+  <data name="App.History.SaveFailed" xml:space="preserve"><value>Could not save connection history; the result remains available in this session: {0}</value></data>
+  <data name="App.Monitor.Title" xml:space="preserve"><value>Monitoring list</value></data>
+  <data name="App.Monitor.Item" xml:space="preserve"><value>Monitored ItemID</value></data>
+  <data name="App.Monitor.Add" xml:space="preserve"><value>Add to monitoring</value></data>
+  <data name="App.Monitor.AddLoaded" xml:space="preserve"><value>Add loaded descendant items</value></data>
+  <data name="App.Monitor.Remove" xml:space="preserve"><value>Remove selected monitors</value></data>
+  <data name="App.Monitor.Hint" xml:space="preserve"><value>Select monitoring rows, then right-click to set individual or batch refresh intervals.</value></data>
+  <data name="App.History.Restore" xml:space="preserve"><value>Restore connection inputs</value></data>
+  <data name="App.History.Delete" xml:space="preserve"><value>Delete this record</value></data>
+  <data name="App.History.DeleteFailed" xml:space="preserve"><value>Could not delete connection history: {0}</value></data>
+  <data name="App.Monitor.Stop" xml:space="preserve"><value>Stop monitoring</value></data>
+  <data name="App.Monitor.ReadOnce" xml:space="preserve"><value>Read once</value></data>
+  <data name="App.Nodes.BrowseHelp" xml:space="preserve"><value>Expand a branch to load its children. Right-click a point to add it to monitoring. You can also query a full ItemID above.</value></data>
+  <data name="App.Copy.FullMessage" xml:space="preserve"><value>View full message</value></data>
+  <data name="App.Monitor.CheckAll" xml:space="preserve"><value>Select all / clear all monitor points</value></data>
+  <data name="App.Probe.CleanupCode" xml:space="preserve"><value>Additional cleanup failure: {0}</value></data>
+  <data name="App.Probe.ExecutionContext" xml:space="preserve"><value>Attempt: {0}
+Started: {1}
+Finished: {2}
+Client: {3}
+Local execution account: {4}
+Local SID: {5}
+Probe PID: {6}
+Activation path: {7}
+The local identity does not confirm the identity recognized by the remote server.</value></data>
+  <data name="App.Nodes.ProbeFailureDetails" xml:space="preserve"><value>{0}
+Stage: {1}
+Code: {2}
+Original error: {3}
+Suggestion: {4}
+Additional cleanup error: {6}
+{5}</value></data>
+  <data name="App.Nodes.TransportFailureDetails" xml:space="preserve"><value>Stage: {0}
+Code: {1}
+{2}</value></data>
+  <data name="App.Configuration.ClearCredentials" xml:space="preserve"><value>Clear credentials</value></data>
+  <data name="App.Configuration.AutoValidatePending" xml:space="preserve"><value>The OPC user will be validated when you finish entering credentials.</value></data>
+  <data name="App.Configuration.AutoValidating" xml:space="preserve"><value>Validating the OPC user…</value></data>
+  <data name="App.Configuration.AutoValidationRetryHint" xml:space="preserve"><value>User validation status; click or press Enter to validate again</value></data>
+  <data name="App.Configuration.UserActions" xml:space="preserve"><value>Manage user ▾</value></data>
+  <data name="App.Configuration.DeleteLocalAccount" xml:space="preserve"><value>Delete local account…</value></data>
+  <data name="App.Configuration.UserActionsDescription" xml:space="preserve"><value>Open the menu to create a local OPC user, delete a DComEasy account, or clear saved credentials</value></data>
+  <data name="App.MainFormPresenter.DeleteUserNameRequired" xml:space="preserve"><value>Enter the local username to delete first.</value></data>
+  <data name="App.MainFormPresenter.DeleteLocalUser" xml:space="preserve"><value>Confirm local account deletion</value></data>
+  <data name="App.MainFormPresenter.DeleteLocalUserWarning" xml:space="preserve"><value>Windows local account: {0}&#13;&#10;SID: {1}&#13;&#10;&#13;&#10;Recreating the same name gives it a new SID. Existing DCOM permissions and file access may stop working.&#13;&#10;This cannot be undone. Delete this account?</value></data>
+  <data name="App.MainFormPresenter.LocalUserDeletedCanCreate" xml:space="preserve"><value>The local account was deleted. Choose Create user from the Manage user menu to recreate it.</value></data>
+  <data name="App.MainFormPresenter.LocalUserDeleted" xml:space="preserve"><value>Deleted local account {0}.</value></data>
+  <data name="App.Inspection.Conclusion" xml:space="preserve"><value>Diagnostic conclusion</value></data>
+  <data name="App.Inspection.PendingConclusion" xml:space="preserve"><value>Not diagnosed yet</value></data>
+  <data name="App.Inspection.SuggestedActions" xml:space="preserve"><value>Suggested actions</value></data>
+  <data name="App.Inspection.SuggestedActionsBody" xml:space="preserve"><value>1. Click the blue link under Details for steps.&#10;2. For permissions, review the DCOM roles below.&#10;3. Run Start diagnosis again after changes.</value></data>
+  <data name="App.Inspection.QuickHelp" xml:space="preserve"><value>Quick help</value></data>
+  <data name="App.Inspection.QuickHelpBody" xml:space="preserve"><value>• What are DCOM permissions?&#10;• How do I enable remote OPC access?&#10;• Common issues and solutions</value></data>
+  <data name="App.Inspection.Help.Back" xml:space="preserve"><value>Back</value></data>
+  <data name="App.Inspection.Help.Title" xml:space="preserve"><value>Troubleshooting</value></data>
+  <data name="App.Inspection.Help.Topic1" xml:space="preserve"><value>What are DCOM permissions?</value></data>
+  <data name="App.Inspection.Help.Topic1.Introduction" xml:space="preserve"><value>DCOM permissions determine which users can access, launch, and activate an OPC DA server.</value></data>
+  <data name="App.Inspection.Help.Topic1.Steps" xml:space="preserve"><value>1. Run diagnostics to identify missing access, launch, or activation permissions.&#10;&#10;2. Verify the OPC user or group and exclude unrelated accounts.&#10;&#10;3. Preview the configuration rules before applying any changes.</value></data>
+  <data name="App.Inspection.Help.Topic1.Reference" xml:space="preserve"><value>dcomcnfg</value></data>
+  <data name="App.Inspection.Help.Topic2" xml:space="preserve"><value>How do I enable remote OPC access?</value></data>
+  <data name="App.Inspection.Help.Topic2.Introduction" xml:space="preserve"><value>Remote OPC DA access requires matching DCOM permissions, authentication, and firewall settings.</value></data>
+  <data name="App.Inspection.Help.Topic2.Steps" xml:space="preserve"><value>1. Open Component Services&#10;Run “dcomcnfg” in Windows and locate DCOM Config.&#10;&#10;2. Configure DCOM permissions&#10;Grant the target OPC server remote access, launch, and activation.&#10;&#10;3. Allow network ports&#10;Allow TCP 135 and required server ports, then run the connection test.</value></data>
+  <data name="App.Inspection.Help.Topic2.Reference" xml:space="preserve"><value>Component Services &gt; Computers &gt; My Computer &gt; DCOM Config</value></data>
+  <data name="App.Inspection.Help.Topic3" xml:space="preserve"><value>Common issues and solutions</value></data>
+  <data name="App.Inspection.Help.Topic3.Expiry.Question" xml:space="preserve"><value>Why did the OPC password expire?</value></data>
+  <data name="App.Inspection.Help.Topic3.Expiry.Answer" xml:space="preserve"><value>Windows tracks account and password expiry separately. New DComEasy users get non-expiring passwords. Upgrades keep old settings. Change the password if Windows requires it.</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Question" xml:space="preserve"><value>How do I keep my account?</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Answer" xml:space="preserve"><value>If the password of an older DComEasy account has expired and policy permits, set it to never expire while keeping the password and permissions.</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.OpenFolder" xml:space="preserve"><value>Open install folder</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Shell" xml:space="preserve"><value>In File Explorer, press Alt + D to select the address bar. Type powershell and press Enter to open PowerShell in this folder.</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Copy" xml:space="preserve"><value>Copy repair command</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Copied" xml:space="preserve"><value>Command copied</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Run" xml:space="preserve"><value>In PowerShell, press Ctrl + V to paste, then Enter. Approve the administrator prompt if shown. Enter the existing username in the new window. After repair, click the status icon in Configuration to retry.&#10;The command includes -Apply. Omit it to check only.</value></data>
+  <data name="App.Inspection.Help.Topic3.Recreate.Question" xml:space="preserve"><value>Can I reuse the same name?</value></data>
+  <data name="App.Inspection.Help.Topic3.Recreate.Answer" xml:space="preserve"><value>Yes. The new SID can affect DCOM and file access. Verify both.</value></data>
+  <data name="App.Inspection.Help.Topic3.Connection.Question" xml:space="preserve"><value>What if the connection fails?</value></data>
+  <data name="App.Inspection.Help.Topic3.Connection.Answer" xml:space="preserve"><value>Fix red and amber items. Preview and apply changes. Run diagnostics, then test and browse nodes before scheduling refresh.</value></data>
+  <data name="App.Inspection.Help.Topic3.Reference" xml:space="preserve"><value>Configuration → Manage user</value></data>
+  <data name="App.Inspection.Help.Reference" xml:space="preserve"><value>Configuration path</value></data>
+  <data name="App.Inspection.Help.OpenConfiguration" xml:space="preserve"><value>Go to Configuration</value></data>
+  <data name="App.Inspection.PermissionGroup" xml:space="preserve"><value>{0}</value></data>
+  <data name="App.Inspection.Explanation" xml:space="preserve"><value>Diagnostic note</value></data>
+  <data name="App.Inspection.ExplanationBody" xml:space="preserve"><value>Checks only; no changes.</value></data>
+  <data name="App.Inspection.LegendConfiguredTitle" xml:space="preserve"><value>Ready</value></data>
+  <data name="App.Inspection.LegendReviewTitle" xml:space="preserve"><value>Review</value></data>
+  <data name="App.Inspection.LegendInformationTitle" xml:space="preserve"><value>Info</value></data>
+  <data name="App.Inspection.LegendConfigured" xml:space="preserve"><value>Good</value></data>
+  <data name="App.Inspection.LegendReview" xml:space="preserve"><value>Check</value></data>
+  <data name="App.Inspection.LegendInformation" xml:space="preserve"><value>Only</value></data>
+  <data name="App.Inspection.LegendUnset" xml:space="preserve"><value>Missing</value></data>
+  <data name="App.Inspection.Unset" xml:space="preserve"><value>Not set</value></data>
+  <data name="App.Inspection.Information" xml:space="preserve"><value>Read / info</value></data>
+  <data name="App.Inspection.Required" xml:space="preserve"><value>Required</value></data>
+  <data name="App.Inspection.EnvironmentHealthy" xml:space="preserve"><value>Local checks complete</value></data>
+  <data name="App.Inspection.EnvironmentHealthyHint" xml:space="preserve"><value>Test remote access next.</value></data>
+  <data name="App.Inspection.EnvironmentNeedsAttention" xml:space="preserve"><value>Issues found</value></data>
+  <data name="App.Inspection.EnvironmentNeedsAttentionHint" xml:space="preserve"><value>Fix issues and run again.</value></data>
+  <data name="App.Inspection.TotalLabel" xml:space="preserve"><value>Total</value></data>
+  <data name="App.Connection.Summary" xml:space="preserve"><value>Connection summary</value></data>
+  <data name="App.Connection.Log" xml:space="preserve"><value>Connection log</value></data>
+  <data name="App.Monitor.Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="App.Network.Suggestion" xml:space="preserve"><value>Suggested action</value></data>
+  <data name="App.Network.SuggestionBody" xml:space="preserve"><value>Review failed and attention items first. Confirm the target service is listening before adding a local firewall rule.</value></data>
+  <data name="App.Network.Suggestion1" xml:space="preserve"><value>Check the target&#13;&#10;Enter IP and OPC server. Keep port 135.</value></data>
+  <data name="App.Network.Suggestion2" xml:space="preserve"><value>View steps&#13;&#10;Click the blue link under Details.</value></data>
+  <data name="App.Network.Suggestion3" xml:space="preserve"><value>Check again&#13;&#10;Run the check again after changes.</value></data>
+  <data name="App.Protocol.Description" xml:space="preserve"><value>Description</value></data>
+  <data name="App.Protocol.CommunicationDescription" xml:space="preserve"><value>DCOM remote procedure call transport protocol</value></data>
+  <data name="App.Configuration.ConfirmTitle" xml:space="preserve"><value>Confirm what will be written before execution</value></data>
+  <data name="App.Network.Operation" xml:space="preserve"><value>Action</value></data>
+  <data name="App.Connection.ConnectionStatus" xml:space="preserve"><value>Connection status</value></data>
+  <data name="App.Connection.LoadedNodes" xml:space="preserve"><value>Loaded nodes</value></data>
+  <data name="App.Connection.Accessible" xml:space="preserve"><value>Accessible</value></data>
+  <data name="App.Connection.Elapsed" xml:space="preserve"><value>Elapsed</value></data>
+  <data name="App.Connection.NotTested" xml:space="preserve"><value>Not tested</value></data>
+  <data name="App.Connection.Succeeded" xml:space="preserve"><value>Connected</value></data>
+  <data name="App.Connection.Failed" xml:space="preserve"><value>Failed</value></data>
+  <data name="App.Connection.BrowseFailed" xml:space="preserve"><value>Browse failed</value></data>
+  <data name="App.Connection.ReadFailed" xml:space="preserve"><value>Read failed</value></data>
+  <data name="App.Connection.Normal" xml:space="preserve"><value>Normal</value></data>
+  <data name="App.Connection.Unavailable" xml:space="preserve"><value>Unavailable</value></data>
+  <data name="App.Inspection.BasicOverview" xml:space="preserve"><value>Basic configuration overview</value></data>
+  <data name="App.Inspection.ExportReport" xml:space="preserve"><value>Export report</value></data>
+  <data name="App.Configuration.AuthKeepHint" xml:space="preserve"><value>Do not change existing settings</value></data>
+  <data name="App.Configuration.AuthNoneHint" xml:space="preserve"><value>Unsafe. Avoid this level.</value></data>
+  <data name="App.Configuration.AuthConnectHint" xml:space="preserve"><value>Basic authentication</value></data>
+  <data name="App.Configuration.AuthCallHint" xml:space="preserve"><value>Authenticate every call</value></data>
+  <data name="App.Configuration.CurrentAuthentication" xml:space="preserve"><value>Current value  {0}</value></data>
+  <data name="App.Configuration.AuthPacketHint" xml:space="preserve"><value>Higher security</value></data>
+  <data name="App.Configuration.AuthIntegrityHint" xml:space="preserve"><value>Prevent tampering</value></data>
+  <data name="App.Configuration.AuthPrivacyHint" xml:space="preserve"><value>Highest security level</value></data>
+  <data name="App.Connection.ClearLog" xml:space="preserve"><value>Clear log</value></data>
+  <data name="App.Nodes.BrowseTitle" xml:space="preserve"><value>OPC node browser</value></data>
+  <data name="App.Network.CompletedDetail" xml:space="preserve"><value>Completed {0} checks: {1} passed and {2} need attention.</value></data>
+  <data name="App.Network.CheckedAt" xml:space="preserve"><value>Checked: {0}</value></data>
+  <data name="App.Network.ElapsedTime" xml:space="preserve"><value>Elapsed: {0} s</value></data>
+  <data name="App.Contact.Title" xml:space="preserve"><value>Contact developer</value></data>
+  <data name="App.Contact.Menu" xml:space="preserve"><value>Contact</value></data>
+  <data name="App.Contact.StarHint" xml:space="preserve"><value>If DComEasy helped you, a GitHub star would mean a lot to me!</value></data>
+  <data name="App.Contact.Body" xml:space="preserve"><value>GitHub: https://github.com/Todayos/DComEasy&#10;{0}&#10;&#10;Email: wangzd1618@gmail.com</value></data>
+  <data name="App.Discovery.Action" xml:space="preserve"><value>Discover OPC DA servers</value></data>
+  <data name="App.Discovery.SelectAction" xml:space="preserve"><value>Select a discovered server</value></data>
+  <data name="App.Discovery.Button" xml:space="preserve"><value>Discover servers</value></data>
+  <data name="App.Discovery.InProgress" xml:space="preserve"><value>Discovering OPC DA servers as the OPC test account</value></data>
+  <data name="App.Discovery.Empty" xml:space="preserve"><value>No registered OPC DA Server was found</value></data>
+  <data name="App.Discovery.Completed" xml:space="preserve"><value>Discovery completed: {0} OPC DA Server(s) found in {1} seconds.</value></data>
+  <data name="App.Discovery.ServerLog" xml:space="preserve"><value>Discovered server: {0}; ProgID={1}; CLSID={2}; registered categories={3}</value></data>
+  <data name="App.Discovery.IssueLog" xml:space="preserve"><value>Partial discovery failure: category={0}; code={1}; details={2}</value></data>
+  <data name="App.Discovery.VerifiedInterfaces" xml:space="preserve"><value>Connected; verified interface(s): {0}</value></data>
+  <data name="App.Discovery.Unavailable" xml:space="preserve"><value>The OPC DA Server discovery component is unavailable.</value></data>
+  <data name="App.Template.CreateImportedUserTitle" xml:space="preserve"><value>Create imported configuration user</value></data>
+  <data name="App.Template.CreateImportedUserMessage" xml:space="preserve"><value>The local user “{0}” does not exist. Create it before generating an accurate preview? The account will remain even if you later cancel or configuration fails.</value></data>
+  <data name="App.Template.ImportedDraftReady" xml:space="preserve"><value>Imported configuration draft from DComEasy {0}, created {1}. Review it and preview changes before applying.</value></data>
+  <data name="App.Template.Menu" xml:space="preserve"><value>Templates</value></data>
+  <data name="App.Template.MenuHint" xml:space="preserve"><value>Import a configuration template or export the current page settings</value></data>
+  <data name="App.Template.ImportHeading" xml:space="preserve"><value>Use a saved template</value></data>
+  <data name="App.Template.ExportHeading" xml:space="preserve"><value>Save current settings</value></data>
+  <data name="App.Template.IncludePassword" xml:space="preserve"><value>Include OPC password in this export</value></data>
+  <data name="App.Template.PasswordWarning" xml:space="preserve"><value>The password will be visible to anyone who can read the file.</value></data>
+  <data name="App.Template.CredentialNote" xml:space="preserve"><value>Only the username is saved by default.</value></data>
+  <data name="App.Template.ImportAction" xml:space="preserve"><value>Import</value></data>
+  <data name="App.Template.ExportAction" xml:space="preserve"><value>Export</value></data>
+  <data name="App.Template.ImportTitle" xml:space="preserve"><value>Import JSON configuration</value></data>
+  <data name="App.Template.ExportTitle" xml:space="preserve"><value>Export JSON configuration</value></data>
+  <data name="App.Template.ImportHint" xml:space="preserve"><value>Loads a draft. A missing password clears the password field.</value></data>
+  <data name="App.Template.ExportHint" xml:space="preserve"><value>Save the username, protocols, permissions and repairs as plaintext JSON (.dc).</value></data>
+  <data name="App.Template.FileFilter" xml:space="preserve"><value>DComEasy configuration files (*.dc)</value></data>
+  <data name="App.Template.ExportSucceeded" xml:space="preserve"><value>Configuration saved to {0}</value></data>
+  <data name="App.Template.ImportSucceeded" xml:space="preserve"><value>Loaded a configuration draft from {0}.</value></data>
+  <data name="App.Monitoring.Menu" xml:space="preserve"><value>Monitoring</value></data>
+  <data name="App.Monitoring.New" xml:space="preserve"><value>New task</value></data>
+  <data name="App.Monitoring.Trend" xml:space="preserve"><value>View point trends</value></data>
+  <data name="App.Monitoring.Start" xml:space="preserve"><value>Start detection</value></data>
+  <data name="App.Monitoring.Stop" xml:space="preserve"><value>Stop detection</value></data>
+  <data name="App.Monitoring.Add" xml:space="preserve"><value>Add to monitoring task…</value></data>
+  <data name="App.Monitoring.ErrorTitle" xml:space="preserve"><value>Monitoring task</value></data>
+  <data name="App.Monitoring.NoData" xml:space="preserve"><value>No samples available</value></data>
+  <data name="App.Monitoring.Collection.Waiting" xml:space="preserve"><value>Waiting</value></data>
+  <data name="App.Monitoring.Collection.Starting" xml:space="preserve"><value>Starting</value></data>
+  <data name="App.Monitoring.Collection.Collecting" xml:space="preserve"><value>Collecting</value></data>
+  <data name="App.Monitoring.Collection.Faulted" xml:space="preserve"><value>Error</value></data>
+  <data name="App.Monitoring.Detection.NotStarted" xml:space="preserve"><value>Not started</value></data>
+  <data name="App.Monitoring.Detection.Detecting" xml:space="preserve"><value>Detecting</value></data>
+  <data name="App.Monitoring.Detection.CollectingPostTrigger" xml:space="preserve"><value>Collecting post-trigger data</value></data>
+  <data name="App.Monitoring.Detection.Stopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="App.Probe.Stage.Identity" xml:space="preserve"><value>Account verification</value></data>
+  <data name="App.Probe.Stage.NameResolution" xml:space="preserve"><value>Host name resolution</value></data>
+  <data name="App.Probe.Stage.RpcEndpoint" xml:space="preserve"><value>RPC endpoint connection</value></data>
+  <data name="App.Probe.Stage.ClassResolution" xml:space="preserve"><value>OPC server resolution</value></data>
+  <data name="App.Probe.Stage.DcomActivation" xml:space="preserve"><value>DCOM activation</value></data>
+  <data name="App.Probe.Stage.ServerStatus" xml:space="preserve"><value>OPC server status</value></data>
+  <data name="App.Probe.Stage.Cleanup" xml:space="preserve"><value>Connection cleanup</value></data>
+  <data name="App.Probe.Stage.LocalAutomation" xml:space="preserve"><value>Local OPC components</value></data>
+  <data name="App.Probe.Stage.Timeout" xml:space="preserve"><value>Timed out</value></data>
+  <data name="App.Probe.TimeoutElapsed" xml:space="preserve"><value>{0}&#13;&#10;Elapsed: {1} seconds</value></data>
+  <data name="App.Probe.Stage.ServerDiscovery" xml:space="preserve"><value>OPCEnum server discovery</value></data>
+  <data name="App.Connection.UnknownFailureAction" xml:space="preserve"><value>Use the stage and error code above to check the event log on the target server.</value></data>
+  <data name="App.Inspection.Read" xml:space="preserve"><value>Read</value></data>
+  <data name="App.Inspection.Unverified" xml:space="preserve"><value>Unverified</value></data>
+  <data name="App.Inspection.ReadFailed" xml:space="preserve"><value>Read failed</value></data>
+
+
+
+
+
+
+
+  <data name="App.Inspection.HasUnverified" xml:space="preserve"><value>Items need review</value></data>
+
+  <data name="App.Inspection.EvidenceDetailHint" xml:space="preserve"><value>Double-click OPCEnum rows for full, copyable details.</value></data>
+  <data name="App.Inspection.ReferenceLink" xml:space="preserve"><value>Details</value></data>
+  <data name="App.Inspection.ConfigReference" xml:space="preserve"><value>Configuration reference (not check results)</value></data>
+
+  <data name="App.Inspection.ReferenceHint" xml:space="preserve"><value>Reference material only. Registry settings are not proof of effective remote permissions. No automatic changes are made here.</value></data>
+  <data name="App.Progress.Testing" xml:space="preserve"><value>Testing connection</value></data>
+  <data name="App.Progress.Configuring" xml:space="preserve"><value>Applying settings</value></data>
+  <data name="App.Progress.Credentials" xml:space="preserve"><value>Verify OPC user</value></data>
+  <data name="App.Progress.Connect" xml:space="preserve"><value>Connect to OPC server</value></data>
+  <data name="App.Progress.Browse" xml:space="preserve"><value>Browse nodes</value></data>
+  <data name="App.Progress.Prepare" xml:space="preserve"><value>Check settings and user</value></data>
+  <data name="App.Progress.Apply" xml:space="preserve"><value>Apply changes</value></data>
+  <data name="App.Progress.Verify" xml:space="preserve"><value>Verify settings</value></data>
+  <data name="App.Progress.Done" xml:space="preserve"><value>Done</value></data>
+  <data name="App.Progress.Waiting" xml:space="preserve"><value>Pending</value></data>
+  <data name="App.Progress.Running" xml:space="preserve"><value>In progress</value></data>
+  <data name="App.Progress.Skipped" xml:space="preserve"><value>Skipped</value></data>
+  <data name="App.Progress.Timeout" xml:space="preserve"><value>Timed out</value></data>
+  <data name="App.Progress.ProbeTimeout" xml:space="preserve"><value>Connection test timed out during {0}. No error code was returned.</value></data>
+  <data name="App.Progress.ApplyTimeout" xml:space="preserve"><value>Timed out during {0}. Remaining steps stopped. Run diagnostics to verify applied changes.</value></data>
+  <data name="App.Progress.CancelTest" xml:space="preserve"><value>Cancel test</value></data>
+  <data name="App.Progress.Cancelled" xml:space="preserve"><value>Cancelled</value></data>
+  <data name="App.Progress.TestCancelled" xml:space="preserve"><value>Connection test cancelled.&#13;&#10;Stage at cancellation: {0}&#13;&#10;Elapsed: {1} seconds</value></data>
+  <data name="App.Network.CancelCheck" xml:space="preserve"><value>Cancel check</value></data>
+  <data name="App.Network.Cancelled" xml:space="preserve"><value>Network check cancelled.</value></data>
+  <data name="App.Progress.ApplyingButton" xml:space="preserve"><value>Applying…</value></data>
+  <data name="App.Progress.Seconds" xml:space="preserve"><value>{0} s</value></data>
+  <data name="App.Progress.Retest" xml:space="preserve"><value>In Network Check, enter the target host and start a check. Retry the connection when communication is working.</value></data>
+  <data name="App.Network.Unverified" xml:space="preserve"><value>Unverified</value></data>
+  <data name="App.Network.OpcServer" xml:space="preserve"><value>OPC server</value></data>
+  <data name="App.Network.ServerHint" xml:space="preserve"><value>Enter ProgID or CLSID to test OPC</value></data>
+  <data name="App.Network.CheckOpc" xml:space="preserve"><value>Checking the dynamic ports of OPCEnum and the OPC server…</value></data>
+  <data name="App.Network.PortsOK" xml:space="preserve"><value>OPCEnum and OPC server responded</value></data>
+  <data name="App.Network.PortsFailed" xml:space="preserve"><value>{0} check failed</value></data>
+  <data name="App.Network.PortsPartial" xml:space="preserve"><value>Basic RPC passed. OPC checks incomplete</value></data>
+  <data name="App.Firewall.Local" xml:space="preserve"><value>Local IP</value></data>
+  <data name="App.Firewall.Clients" xml:space="preserve"><value>OPC clients</value></data>
+  <data name="App.Firewall.Custom" xml:space="preserve"><value>Custom ports</value></data>
+  <data name="App.Firewall.Add" xml:space="preserve"><value>Add rule</value></data>
+  <data name="App.Firewall.Save" xml:space="preserve"><value>Save changes</value></data>
+  <data name="App.Firewall.Source" xml:space="preserve"><value>Client IP / range</value></data>
+  <data name="App.Firewall.SourceHint" xml:space="preserve"><value>Enter IP or range</value></data>
+  <data name="App.Firewall.PortHint" xml:space="preserve"><value>Port or range</value></data>
+  <data name="App.Firewall.Dynamic" xml:space="preserve"><value>135, dynamic RPC ports</value></data>
+  <data name="App.Firewall.LocalPort" xml:space="preserve"><value>Local ports</value></data>
+  <data name="App.Firewall.Range" xml:space="preserve"><value>Local port range</value></data>
+  <data name="App.Firewall.State" xml:space="preserve"><value>Rule status</value></data>
+  <data name="App.Firewall.Adding" xml:space="preserve"><value>To add</value></data>
+  <data name="App.Firewall.Removing" xml:space="preserve"><value>To remove</value></data>
+  <data name="App.Firewall.Saved" xml:space="preserve"><value>Saved</value></data>
+  <data name="App.Firewall.Remove" xml:space="preserve"><value>Remove</value></data>
+  <data name="App.Firewall.CancelAdd" xml:space="preserve"><value>Cancel add</value></data>
+  <data name="App.Firewall.CancelRemove" xml:space="preserve"><value>Undo removal</value></data>
+  <data name="App.Firewall.OpcHint" xml:space="preserve"><value>Allow these clients to access local OPC services. Windows matches dynamic RPC ports.</value></data>
+  <data name="App.Firewall.CustomHint" xml:space="preserve"><value>Allow these clients to access the specified ports on this PC.</value></data>
+  <data name="App.Firewall.Examples" xml:space="preserve"><value>Examples</value></data>
+  <data name="App.Firewall.Sources" xml:space="preserve"><value>Single IP    192.168.100.3&#10;IP range    192.168.100.10-192.168.100.20&#10;CIDR subnet    192.168.100.16/28</value></data>
+  <data name="App.Firewall.Ports" xml:space="preserve"><value>Port    4840&#10;Port range    5000-5010 or 5000/5010</value></data>
+  <data name="App.Firewall.Empty" xml:space="preserve"><value>No rules yet. Select “Add rule” to begin.</value></data>
+  <data name="App.Firewall.Count" xml:space="preserve"><value>Saved rules  {0}</value></data>
+  <data name="App.Firewall.After" xml:space="preserve"><value>Rules after saving  {0}</value></data>
+  <data name="App.Firewall.Changes" xml:space="preserve"><value>Adding  {0}    Removing  {1}</value></data>
+  <data name="App.Firewall.Legacy" xml:space="preserve"><value>Legacy rules with unrestricted sources still exist. Check Windows Firewall.</value></data>
+  <data name="App.Firewall.Loading" xml:space="preserve"><value>Reading local firewall rules…</value></data>
+  <data name="App.Firewall.NoAddress" xml:space="preserve"><value>No local IPv4 address available.</value></data>
+  <data name="App.Firewall.Confirm" xml:space="preserve"><value>Confirm local firewall changes</value></data>
+  <data name="App.Firewall.Scope" xml:space="preserve"><value>Local IP    {0}    Current network profiles</value></data>
+  <data name="App.Firewall.New" xml:space="preserve"><value>Add</value></data>
+  <data name="App.Firewall.Addresses" xml:space="preserve"><value>IP range    {0} to {1} ({2} addresses)</value></data>
+  <data name="App.Firewall.PortCount" xml:space="preserve"><value>{0} ports</value></data>
+  <data name="App.Firewall.RpcScope" xml:space="preserve"><value>These clients may also reach other RPC services on this PC.</value></data>
+  <data name="App.Firewall.Owned" xml:space="preserve"><value>Only the inbound rules managed on this tab will change. Retest from the client after saving.</value></data>
+  <data name="App.Firewall.SavedLog" xml:space="preserve"><value>Saved and verified {0} local firewall changes.</value></data>
+</root>

@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="Backend.Join" xml:space="preserve"><value>{0}{1}{2}</value></data>
+  <data name="Backend.Probe.LocalMissing" xml:space="preserve"><value>The local OPC.Automation COM component is not registered.</value></data>
+  <data name="Backend.Probe.LocalInstall" xml:space="preserve"><value>Install and register OPC Core Components/OPC.Automation matching this application's architecture on this computer, then retry.</value></data>
+  <data name="Backend.Probe.LocalActivation" xml:space="preserve"><value>The local OPC.Automation component could not be activated.</value></data>
+  <data name="Backend.Probe.LocalCheck" xml:space="preserve"><value>Check the local OPC Core Components/OPC.Automation installation, registration, and application architecture.</value></data>
+  <data name="Backend.Probe.AccessDenied" xml:space="preserve"><value>DCOM access was denied; this HRESULT alone does not identify the responsible permission or policy.</value></data>
+  <data name="Backend.Probe.AccessCheck" xml:space="preserve"><value>Check remote DCOM launch/activation permissions, access permissions, and account mapping.</value></data>
+  <data name="Backend.Probe.RpcUnavailable" xml:space="preserve"><value>The RPC server is unavailable.</value></data>
+  <data name="Backend.Probe.RpcCheck" xml:space="preserve"><value>Check the remote RPC service and firewall rules for TCP 135 and dynamic RPC ports.</value></data>
+  <data name="Backend.Probe.RemoteClassMissing" xml:space="preserve"><value>The requested COM class registration was not found on the remote computer.</value></data>
+  <data name="Backend.Probe.RemoteClassCheck" xml:space="preserve"><value>Check the ProgID/CLSID and the remote OPC Server's 32-bit registration; connections using a ProgID also require OPCEnum and OPC Core Components.</value></data>
+  <data name="Backend.Probe.InterfaceMissing" xml:space="preserve"><value>The remote object does not support the required OPC DA interface.</value></data>
+  <data name="Backend.Probe.InterfaceCheck" xml:space="preserve"><value>Confirm that the target is an OPC DA Server and check OPCEnum, OPC Core Components, and interface versions; alternatively, enter the exact CLSID and retry.</value></data>
+  <data name="Backend.Probe.ServerStartFailed" xml:space="preserve"><value>The remote COM server failed to start.</value></data>
+  <data name="Backend.Probe.ServerStartCheck" xml:space="preserve"><value>Check the OPC Server service/process, DCOM identity, and launch permissions.</value></data>
+  <data name="Backend.Probe.Unknown" xml:space="preserve"><value>The connection test returned an unclassified error during a COM stage.</value></data>
+  <data name="Backend.Probe.UnknownCheck" xml:space="preserve"><value>Use the error code to check the remote OPC Server, Windows event logs, and DCOM configuration.</value></data>
+  <data name="Backend.Probe.Success" xml:space="preserve"><value>Remote OPC DA activation and status retrieval completed using the specified OPC user.</value></data>
+  <data name="Backend.Category.System" xml:space="preserve"><value>System</value></data>
+  <data name="Backend.Category.Identity" xml:space="preserve"><value>Identity</value></data>
+  <data name="Backend.Category.CurrentUser" xml:space="preserve"><value>User</value></data>
+  <data name="Backend.Category.Network" xml:space="preserve"><value>Network</value></data>
+  <data name="Backend.Category.Service" xml:space="preserve"><value>Services</value></data>
+  <data name="Backend.Category.Port" xml:space="preserve"><value>Ports</value></data>
+  <data name="Backend.Category.Firewall" xml:space="preserve"><value>Firewall</value></data>
+  <data name="Backend.Category.Permissions" xml:space="preserve"><value>DCOM permissions</value></data>
+  <data name="Backend.Category.OpcUser" xml:space="preserve"><value>OPC user</value></data>
+  <data name="Backend.Category.Basic" xml:space="preserve"><value>DCOM settings</value></data>
+  <data name="Backend.Inspection.Computer" xml:space="preserve"><value>Computer</value></data>
+  <data name="Backend.Inspection.WindowsVersion" xml:space="preserve"><value>Windows version</value></data>
+  <data name="Backend.Inspection.OsArchitecture" xml:space="preserve"><value>OS architecture</value></data>
+  <data name="Backend.Inspection.ProcessArchitecture" xml:space="preserve"><value>App architecture</value></data>
+  <data name="Backend.Inspection.LoginUser" xml:space="preserve"><value>Signed-in user</value></data>
+  <data name="Backend.Inspection.UserSid" xml:space="preserve"><value>User SID</value></data>
+  <data name="Backend.Inspection.AuthenticationType" xml:space="preserve"><value>Authentication type</value></data>
+  <data name="Backend.Inspection.Elevation" xml:space="preserve"><value>Admin rights</value></data>
+  <data name="Backend.Inspection.RunUser" xml:space="preserve"><value>App user</value></data>
+  <data name="Backend.Inspection.RunUserRequirement" xml:space="preserve"><value>Current process identity</value></data>
+  <data name="Backend.State.Unreadable" xml:space="preserve"><value>Unreadable</value></data>
+  <data name="Backend.State.Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Backend.State.Elevated" xml:space="preserve"><value>Elevated</value></data>
+  <data name="Backend.State.NotElevated" xml:space="preserve"><value>Not elevated</value></data>
+  <data name="Backend.State.NoAddress" xml:space="preserve"><value>No address resolved</value></data>
+  <data name="Backend.State.Unavailable" xml:space="preserve"><value>Missing or unreadable</value></data>
+  <data name="Backend.State.NotListening" xml:space="preserve"><value>Not listening</value></data>
+  <data name="Backend.State.Enabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="Backend.State.Off" xml:space="preserve"><value>Off</value></data>
+  <data name="Backend.State.CheckFailed" xml:space="preserve"><value>Check failed</value></data>
+  <data name="Backend.State.ReadFailed" xml:space="preserve"><value>Read failed</value></data>
+  <data name="Backend.State.NotConfigured" xml:space="preserve"><value>Not configured</value></data>
+  <data name="Backend.State.Unset" xml:space="preserve"><value>Not set</value></data>
+  <data name="Backend.Inspection.AdminReady" xml:space="preserve"><value>Admin rights available.</value></data>
+  <data name="Backend.Inspection.AdminRequired" xml:space="preserve"><value>Run as administrator to apply changes.</value></data>
+  <data name="Backend.Inspection.LocalIp" xml:space="preserve"><value>Local IPs</value></data>
+  <data name="Backend.Inspection.ServiceRunning" xml:space="preserve"><value>Required service running.</value></data>
+  <data name="Backend.Inspection.ServiceStopped" xml:space="preserve"><value>Service stopped; DCOM unavailable.</value></data>
+  <data name="Backend.Inspection.TcpMissing" xml:space="preserve"><value>TCP 135 not listening; remote DCOM endpoint lookup unavailable.</value></data>
+  <data name="Backend.Inspection.TcpReady" xml:space="preserve"><value>TCP 135 listening.</value></data>
+  <data name="Backend.Firewall.Domain" xml:space="preserve"><value>Domain</value></data>
+  <data name="Backend.Firewall.Private" xml:space="preserve"><value>Private</value></data>
+  <data name="Backend.Firewall.Public" xml:space="preserve"><value>Public</value></data>
+  <data name="Backend.Firewall.InboundRequired" xml:space="preserve"><value>Allow inbound TCP 135 and dynamic RPC ports.</value></data>
+  <data name="Backend.Firewall.DisabledNote" xml:space="preserve"><value>Firewall off. Network firewalls may still block traffic.</value></data>
+  <data name="Backend.Firewall.Unnamed" xml:space="preserve"><value>Unnamed rule</value></data>
+  <data name="Backend.Firewall.Inbound" xml:space="preserve"><value>RPC/DCOM inbound rules</value></data>
+  <data name="Backend.Firewall.NoMatch" xml:space="preserve"><value>No matching rules</value></data>
+  <data name="Backend.Firewall.NoMatchDetail" xml:space="preserve"><value>No active TCP 135/RPC allow rule for this profile. Check Group Policy and network firewalls.</value></data>
+  <data name="Backend.Firewall.Any" xml:space="preserve"><value>Any</value></data>
+  <data name="Backend.Firewall.Unspecified" xml:space="preserve"><value>Not specified</value></data>
+  <data name="Backend.Inspection.Section" xml:space="preserve"><value>Section check</value></data>
+  <data name="Backend.Inspection.RoleMatrix" xml:space="preserve"><value>Role permissions</value></data>
+  <data name="Backend.Inspection.RoleRequirement" xml:space="preserve"><value>Readable access, launch and activation limits/defaults</value></data>
+  <data name="Backend.Inspection.AvailableProtocols" xml:space="preserve"><value>Available protocols</value></data>
+  <data name="Backend.Inspection.ProtocolReadRequirement" xml:space="preserve"><value>Readable Windows RPC protocols</value></data>
+  <data name="Backend.User.InputName" xml:space="preserve"><value>User name</value></data>
+  <data name="Backend.User.NotEntered" xml:space="preserve"><value>Not entered</value></data>
+  <data name="Backend.User.EnterName" xml:space="preserve"><value>Enter a local OPC user. No password needed for this check.</value></data>
+  <data name="Backend.User.Requirement" xml:space="preserve"><value>Local account exists and is enabled</value></data>
+  <data name="Backend.User.QueryFailed" xml:space="preserve"><value>Query failed</value></data>
+  <data name="Backend.User.MissingDetail" xml:space="preserve"><value>Local account not found.</value></data>
+  <data name="Backend.User.Enabled" xml:space="preserve"><value>Account enabled</value></data>
+  <data name="Backend.User.Missing" xml:space="preserve"><value>Not found</value></data>
+  <data name="Backend.User.Disabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="Backend.User.Locked" xml:space="preserve"><value>Locked</value></data>
+  <data name="Backend.User.Expired" xml:space="preserve"><value>Expired</value></data>
+  <data name="Backend.User.MustChange" xml:space="preserve"><value>Password change required</value></data>
+  <data name="Backend.Dll.Check" xml:space="preserve"><value>OPC DA Automation Access check</value></data>
+  <data name="Backend.Dll.RequirementPair" xml:space="preserve"><value>Both bundled DLLs deployed and registered (32-bit)</value></data>
+  <data name="Backend.Dll.Ready" xml:space="preserve"><value>Component installed and ready to use</value></data>
+  <data name="Backend.Dll.Missing" xml:space="preserve"><value>System DLL missing</value></data>
+  <data name="Backend.Dll.Different" xml:space="preserve"><value>Installed and bundled files differ</value></data>
+  <data name="Backend.Dll.Invalid" xml:space="preserve"><value>Bundled file verification failed</value></data>
+  <data name="Backend.Dll.ActivationFailed" xml:space="preserve"><value>Registered, but local activation failed</value></data>
+  <data name="Backend.Dll.RegistrationInvalid" xml:space="preserve"><value>Invalid 32-bit COM registration</value></data>
+  <data name="Backend.Dll.Requirement" xml:space="preserve"><value>Matching version and ready to use</value></data>
+  <data name="Backend.Opc.Check" xml:space="preserve"><value>OPC components</value></data>
+  <data name="Backend.Opc.Requirement" xml:space="preserve"><value>Readable runtime, OPCEnum and proxy/stub status</value></data>
+  <data name="Backend.Opc.RepairHint" xml:space="preserve"><value>Repair runtime components</value></data>
+  <data name="Backend.Opc.Version" xml:space="preserve"><value>OPC Core version</value></data>
+  <data name="Backend.Opc.NotDetected" xml:space="preserve"><value>Not detected</value></data>
+  <data name="Backend.Opc.VersionReady" xml:space="preserve"><value>No action needed</value></data>
+  <data name="Backend.Opc.VersionRequirement" xml:space="preserve"><value>3.1.4.132 or later</value></data>
+  <data name="Backend.Opc.Registration" xml:space="preserve"><value>COM registration</value></data>
+  <data name="Backend.Opc.RegistrationReady" xml:space="preserve"><value>No action needed</value></data>
+  <data name="Backend.Opc.RegistrationRequirement" xml:space="preserve"><value>CLSID + 32-bit proxy registered</value></data>
+  <data name="Backend.Opc.Service" xml:space="preserve"><value>Service</value></data>
+  <data name="Backend.Opc.ServiceRunning" xml:space="preserve"><value>No action needed</value></data>
+  <data name="Backend.Opc.StartRecommended" xml:space="preserve"><value>The server discovery service is stopped. Start OPCEnum if other clients need to discover OPC servers on this computer.</value></data>
+  <data name="Backend.Opc.ServiceRequirement" xml:space="preserve"><value>Service installed, enabled and running</value></data>
+  <data name="Backend.Opc.ClassMissing" xml:space="preserve"><value>OPCEnum CLSID missing</value></data>
+  <data name="Backend.Opc.ProxyMissing" xml:space="preserve"><value>IOPCServerList2 proxy missing (32-bit)</value></data>
+  <data name="Backend.State.Registered" xml:space="preserve"><value>Registered</value></data>
+  <data name="Backend.State.ServiceMissing" xml:space="preserve"><value>Not installed</value></data>
+  <data name="Backend.State.ServiceDisabled" xml:space="preserve"><value>Service disabled</value></data>
+  <data name="Backend.State.Running" xml:space="preserve"><value>Running</value></data>
+  <data name="Backend.State.InstalledStopped" xml:space="preserve"><value>Installed, not running</value></data>
+  <data name="Backend.Rpc.Range" xml:space="preserve"><value>Dynamic RPC ports</value></data>
+  <data name="Backend.Rpc.DefaultRange" xml:space="preserve"><value>No custom range. Showing defaults for Windows Vista/Server 2008 or later.</value></data>
+  <data name="Backend.Rpc.InvalidRange" xml:space="preserve"><value>Invalid RPC Internet port range.</value></data>
+  <data name="Backend.Dcom.Authentication" xml:space="preserve"><value>Authentication</value></data>
+  <data name="Backend.Dcom.AuthenticationDetail" xml:space="preserve"><value>Default level; change in Configuration.</value></data>
+  <data name="Backend.Dcom.AuthenticationRequirement" xml:space="preserve"><value>User-selected level</value></data>
+  <data name="Backend.Dcom.Protocols" xml:space="preserve"><value>Default protocols</value></data>
+  <data name="Backend.Dcom.ProtocolsReady" xml:space="preserve"><value>Edit selection and priority in Configuration.</value></data>
+  <data name="Backend.Dcom.ProtocolsRequired" xml:space="preserve"><value>Select at least one supported protocol.</value></data>
+  <data name="Backend.Dcom.ProtocolRequirement" xml:space="preserve"><value>At least one selected protocol</value></data>
+  <data name="Backend.Dcom.RegistryMissing" xml:space="preserve"><value>Registry value missing</value></data>
+  <data name="Backend.Dcom.NoDacl" xml:space="preserve"><value>No DACL</value></data>
+  <data name="Backend.Dcom.AccessRights" xml:space="preserve"><value>Local access, remote access</value></data>
+  <data name="Backend.Dcom.LaunchRights" xml:space="preserve"><value>Local/remote launch and activation</value></data>
+  <data name="Backend.Dcom.MeetsRequirements" xml:space="preserve"><value>Required permissions granted to all target users/groups.</value></data>
+  <data name="Backend.Firewall.Profile" xml:space="preserve"><value>{0} profile</value></data>
+  <data name="Backend.Firewall.MatchCount" xml:space="preserve"><value>{0} matching rules</value></data>
+  <data name="Backend.Firewall.RuleDetail" xml:space="preserve"><value>{0} [ports={1}, service={2}]</value></data>
+  <data name="Backend.Error.WithCode" xml:space="preserve"><value>{0} [{1}]</value></data>
+  <data name="Backend.Error.WithHresult" xml:space="preserve"><value>{0} (0x{1})</value></data>
+  <data name="Backend.Dll.TargetPath" xml:space="preserve"><value>Target path: {0}</value></data>
+  <data name="Backend.Rpc.CustomRange" xml:space="preserve"><value>Custom range; Internet available={0}, used by default={1}.</value></data>
+  <data name="Backend.Dcom.InvalidDescriptor" xml:space="preserve"><value>Invalid security descriptor: {0}</value></data>
+  <data name="Backend.Dcom.MissingRights" xml:space="preserve"><value>Missing permissions: {0}</value></data>
+  <data name="Backend.Dcom.ConfiguredCount" xml:space="preserve"><value>{0}/{1} users/groups configured</value></data>
+  <data name="Backend.Dcom.AclRequirement" xml:space="preserve"><value>{0} target users/groups: {1}</value></data>
+  <data name="Backend.Authentication.KeepCurrent" xml:space="preserve"><value>Keep current</value></data>
+  <data name="Backend.Authentication.None" xml:space="preserve"><value>None</value></data>
+  <data name="Backend.Authentication.Connect" xml:space="preserve"><value>Connect</value></data>
+  <data name="Backend.Authentication.Call" xml:space="preserve"><value>Call</value></data>
+  <data name="Backend.Authentication.Packet" xml:space="preserve"><value>Packet</value></data>
+  <data name="Backend.Authentication.PacketIntegrity" xml:space="preserve"><value>Packet integrity</value></data>
+  <data name="Backend.Authentication.PacketPrivacy" xml:space="preserve"><value>Packet privacy</value></data>
+  <data name="Backend.Authentication.Default" xml:space="preserve"><value>OS default (Connect)</value></data>
+  <data name="Backend.Authentication.Invalid" xml:space="preserve"><value>Invalid value ({0})</value></data>
+  <data name="Backend.Protocol.Tcp" xml:space="preserve"><value>TCP/IP</value></data>
+  <data name="Backend.Protocol.Http" xml:space="preserve"><value>RPC over HTTP</value></data>
+  <data name="Backend.Protocol.Pipe" xml:space="preserve"><value>Named pipes</value></data>
+  <data name="Backend.Protocol.Udp" xml:space="preserve"><value>UDP/IP</value></data>
+  <data name="Backend.Protocol.Spx" xml:space="preserve"><value>SPX</value></data>
+  <data name="Backend.Protocol.Ipx" xml:space="preserve"><value>IPX</value></data>
+  <data name="Backend.User.RestoreState" xml:space="preserve"><value>Restore the account state in Windows user management, then retry.</value></data>
+  <data name="Backend.User.PasswordRejected" xml:space="preserve"><value>Password validation failed for the existing user; the password was not changed.</value></data>
+  <data name="Backend.User.CheckPassword" xml:space="preserve"><value>Verify the password and retry.</value></data>
+  <data name="Backend.User.CreatedValidationFailed" xml:space="preserve"><value>The user was created, but credential validation failed.</value></data>
+  <data name="Backend.User.CheckPolicy" xml:space="preserve"><value>Check local account policies and event logs.</value></data>
+  <data name="Backend.User.StateDisabled" xml:space="preserve"><value>The existing user is disabled.</value></data>
+  <data name="Backend.User.StateLocked" xml:space="preserve"><value>The existing user is locked.</value></data>
+  <data name="Backend.User.StateExpired" xml:space="preserve"><value>The existing user has expired.</value></data>
+  <data name="Backend.User.StateMustChange" xml:space="preserve"><value>The existing user's password has expired or must be changed at the next sign-in.</value></data>
+  <data name="Backend.User.StateUnavailable" xml:space="preserve"><value>The existing user is unavailable.</value></data>
+  <data name="Backend.User.Platform" xml:space="preserve"><value>Local user operations require Windows.</value></data>
+  <data name="Backend.User.CreatedSidFailed" xml:space="preserve"><value>The user was created, but its SID could not be resolved.</value></data>
+  <data name="Backend.User.PasswordPlatform" xml:space="preserve"><value>Password validation requires Windows.</value></data>
+  <data name="Backend.User.PasswordPolicy" xml:space="preserve"><value>The password does not meet local policy: it may be too short, reused, or fail another policy requirement.</value></data>
+  <data name="Backend.User.PasswordLong" xml:space="preserve"><value>The password exceeds the length allowed by local policy.</value></data>
+  <data name="Backend.User.PasswordComplexity" xml:space="preserve"><value>The password does not meet the local complexity policy.</value></data>
+  <data name="Backend.User.PasswordFilter" xml:space="preserve"><value>The password was rejected by the local password filter.</value></data>
+  <data name="Backend.User.AlreadyExists" xml:space="preserve"><value>The local user already exists; its password was not changed.</value></data>
+  <data name="Backend.User.Comment" xml:space="preserve"><value>OPC DCOM local user created by DComEasy</value></data>
+  <data name="Backend.Credential.Read" xml:space="preserve"><value>Failed to read saved OPC user credentials.</value></data>
+  <data name="Backend.Credential.NameMissing" xml:space="preserve"><value>The saved OPC credentials have no user name.</value></data>
+  <data name="Backend.Credential.Reenter" xml:space="preserve"><value>Clear the saved credentials and enter them again.</value></data>
+  <data name="Backend.Credential.Parse" xml:space="preserve"><value>Failed to parse saved OPC user credentials.</value></data>
+  <data name="Backend.Credential.Save" xml:space="preserve"><value>Failed to save OPC user credentials.</value></data>
+  <data name="Backend.Credential.Delete" xml:space="preserve"><value>Failed to clear saved OPC user credentials.</value></data>
+  <data name="Backend.Platform.Windows" xml:space="preserve"><value>Windows is required.</value></data>
+  <data name="Backend.Platform.Firewall" xml:space="preserve"><value>Firewall inspection requires Windows.</value></data>
+  <data name="Backend.Firewall.CreateFailed" xml:space="preserve"><value>Could not create the Windows Firewall policy object.</value></data>
+  <data name="Backend.Restart.SaveFailed" xml:space="preserve"><value>Could not save the installed components' restart requirement.</value></data>
+  <data name="Backend.Platform.Application" xml:space="preserve"><value>This application requires Windows.</value></data>
+  <data name="Backend.Platform.CurrentUser" xml:space="preserve"><value>Current user inspection requires Windows.</value></data>
+  <data name="Backend.Platform.OpcEnum" xml:space="preserve"><value>OPCEnum inspection requires Windows.</value></data>
+  <data name="Backend.Backup.MetadataHash" xml:space="preserve"><value>The SHA-256 in backup metadata does not match the contents.</value></data>
+  <data name="Backend.Backup.ContentHash" xml:space="preserve"><value>The DLL backup contents failed SHA-256 verification.</value></data>
+  <data name="Backend.Backup.InvalidMetadata" xml:space="preserve"><value>DLL backup metadata is invalid or does not match the contents.</value></data>
+  <data name="Backend.Backup.UnsafeCategory" xml:space="preserve"><value>The backup category contains unsafe characters.</value></data>
+  <data name="Backend.Probe.DnsCheck" xml:space="preserve"><value>Check the host name, DNS, and local network configuration.</value></data>
+  <data name="Backend.Probe.EndpointCheck" xml:space="preserve"><value>Check the remote service, TCP {0} firewall rules, and network routes.</value></data>
+  <data name="Backend.Probe.CreateAutomation" xml:space="preserve"><value>Could not create the OPC.Automation object.</value></data>
+  <data name="Backend.Probe.CreateRemote" xml:space="preserve"><value>Could not create the remote OPC COM object.</value></data>
+  <data name="Backend.Probe.Cancelled" xml:space="preserve"><value>The connection test was cancelled.</value></data>
+  <data name="Backend.Probe.Platform" xml:space="preserve"><value>Connection tests require Windows.</value></data>
+  <data name="Backend.Probe.Path" xml:space="preserve"><value>Could not determine the current application path.</value></data>
+  <data name="Backend.Probe.IdentityMismatch" xml:space="preserve"><value>The probe child process identity or nonce did not match.</value></data>
+  <data name="Backend.Probe.Timeout" xml:space="preserve"><value>The connection test timed out. Probing stopped.</value></data>
+  <data name="Backend.Probe.TimeoutCheck" xml:space="preserve"><value>Check whether the remote OPC Server is unresponsive and check dynamic RPC ports.</value></data>
+  <data name="Backend.Probe.AdminSid" xml:space="preserve"><value>Could not read the current administrator SID.</value></data>
+  <data name="Backend.Probe.MessageLarge" xml:space="preserve"><value>The probe message exceeds the 64 KiB limit.</value></data>
+  <data name="Backend.Probe.MessageLength" xml:space="preserve"><value>The probe message length is invalid.</value></data>
+  <data name="Backend.Probe.MessageJson" xml:space="preserve"><value>The probe message JSON is invalid.</value></data>
+  <data name="Backend.Dcom.RegistryPathMissing" xml:space="preserve"><value>The Windows DCOM registry path was not found.</value></data>
+  <data name="Backend.Dcom.AclUnsupported" xml:space="preserve"><value>This DCOM ACL registry value is not supported.</value></data>
+  <data name="Backend.Platform.DcomInspection" xml:space="preserve"><value>DCOM configuration inspection requires Windows.</value></data>
+  <data name="Backend.Dcom.RegistryOpen" xml:space="preserve"><value>Could not open the Windows DCOM registry path.</value></data>
+  <data name="Backend.Dcom.ProtocolRequired" xml:space="preserve"><value>At least one default DCOM protocol must be retained.</value></data>
+  <data name="Backend.Dcom.ProtocolRegistryOpen" xml:space="preserve"><value>Could not open the Windows DCOM protocol registry path.</value></data>
+  <data name="Backend.Platform.DcomBasic" xml:space="preserve"><value>DCOM basic configuration requires Windows.</value></data>
+  <data name="Backend.Dcom.BasicRead" xml:space="preserve"><value>Could not read the DCOM basic configuration.</value></data>
+  <data name="Backend.Dcom.AuthenticationVerify" xml:space="preserve"><value>The default authentication level did not match after writing.</value></data>
+  <data name="Backend.Dcom.ProtocolVerify" xml:space="preserve"><value>The default DCOM protocols did not match after writing.</value></data>
+  <data name="Backend.Dcom.BasicWrite" xml:space="preserve"><value>Failed to write the DCOM basic configuration.</value></data>
+  <data name="Backend.Dcom.NotExplicit" xml:space="preserve"><value>Not explicitly set</value></data>
+  <data name="Backend.Dcom.NoneInvalid" xml:space="preserve"><value>None (not allowed)</value></data>
+  <data name="Backend.Dcom.AdminHint" xml:space="preserve"><value>Run the application as administrator and check registry access permissions.</value></data>
+  <data name="Backend.Dcom.SelectProtocol" xml:space="preserve"><value>Select at least one default protocol and retry.</value></data>
+  <data name="Backend.Dcom.NoSelection" xml:space="preserve"><value>No DCOM permissions were selected; no changes were made.</value></data>
+  <data name="Backend.Dcom.KindMismatch" xml:space="preserve"><value>The selected DCOM permissions do not match the target ACL type.</value></data>
+  <data name="Backend.Dcom.VerifyRestored" xml:space="preserve"><value>DCOM permission verification failed after writing; the original value was restored.</value></data>
+  <data name="Backend.Dcom.PreviewInvalid" xml:space="preserve"><value>The DCOM permission preview selection is empty or has a mismatched type.</value></data>
+  <data name="Backend.Dcom.RestoreMismatch" xml:space="preserve"><value>Restored DCOM permission data does not match the backup.</value></data>
+  <data name="Backend.Platform.DcomRegistry" xml:space="preserve"><value>The DCOM registry requires Windows.</value></data>
+  <data name="Backend.Dcom.OneKind" xml:space="preserve"><value>An ACL merge can process only one DCOM permission type at a time.</value></data>
+  <data name="Backend.Dcom.NoRights" xml:space="preserve"><value>No DCOM permissions were selected.</value></data>
+  <data name="Backend.Dcom.NoActivationInAccess" xml:space="preserve"><value>Access permissions cannot include activation permissions.</value></data>
+  <data name="Backend.Platform.DcomSecurity" xml:space="preserve"><value>DCOM system security descriptors require Windows.</value></data>
+  <data name="Backend.Msi.Start" xml:space="preserve"><value>Could not start Windows Installer.</value></data>
+  <data name="Backend.Platform.OpcCheck" xml:space="preserve"><value>OPC Core Components inspection requires Windows.</value></data>
+  <data name="Backend.Platform.PayloadCheck" xml:space="preserve"><value>Official installer verification requires Windows.</value></data>
+  <data name="Backend.Opc.Repackage" xml:space="preserve"><value>Repackage using the verified OPC Foundation installer version included in the project.</value></data>
+  <data name="Backend.Opc.ProductCodeMissing" xml:space="preserve"><value>Damaged OPC Core Components registration was detected, but the Windows Installer product code could not be read.</value></data>
+  <data name="Backend.Opc.Reinstall" xml:space="preserve"><value>Reinstall using the official installer.</value></data>
+  <data name="Backend.Opc.InstallFailed" xml:space="preserve"><value>OPC Core Components installation failed.</value></data>
+  <data name="Backend.Opc.PostCheckFailed" xml:space="preserve"><value>Official components were installed, but OPCEnum, Proxy/Stub, or service verification still failed.</value></data>
+  <data name="Backend.Dll.Repackage" xml:space="preserve"><value>Obtain a complete DComEasy release folder again.</value></data>
+  <data name="Backend.Dll.BackupMissing" xml:space="preserve"><value>No DLL backup created during this run was found.</value></data>
+  <data name="Backend.Dll.BackupTargetInvalid" xml:space="preserve"><value>The DLL backup has no valid managed target path; restoration was refused.</value></data>
+  <data name="Backend.Dll.BackupHashInvalid" xml:space="preserve"><value>The DLL backup failed SHA-256 verification; restoration was refused.</value></data>
+  <data name="Backend.Dll.RestoreRegisterFailed" xml:space="preserve"><value>The DLL file was restored, but registration failed.</value></data>
+  <data name="Backend.Dll.CopyHash" xml:space="preserve"><value>The DLL hash does not match after copying.</value></data>
+  <data name="Backend.Dll.RegistryCheck" xml:space="preserve"><value>Registry verification failed.</value></data>
+  <data name="Backend.Dll.LocalActivation" xml:space="preserve"><value>Local COM activation failed.</value></data>
+  <data name="Backend.Dll.ManualVerify" xml:space="preserve"><value>Manually verify the target file and COM registration.</value></data>
+  <data name="Backend.Dll.UnsafeName" xml:space="preserve"><value>The DLL manifest contains an unsafe file name.</value></data>
+  <data name="Backend.Dll.StartRegistrar" xml:space="preserve"><value>Could not start the DLL registration program.</value></data>
+  <data name="Backend.Dll.ActivationPlatform" xml:space="preserve"><value>COM activation requires Windows.</value></data>
+  <data name="Backend.Dll.NoActivationResult" xml:space="preserve"><value>Local COM activation returned no result.</value></data>
+  <data name="Backend.User.ReadFailed" xml:space="preserve"><value>Failed to read the local user: {0}</value></data>
+  <data name="Backend.User.ValidateFailed" xml:space="preserve"><value>Failed to validate local user credentials: {0}</value></data>
+  <data name="Backend.User.CreateFailed" xml:space="preserve"><value>Failed to create the local user: {0}</value></data>
+  <data name="Backend.User.DeleteMissing" xml:space="preserve"><value>The local user does not exist.</value></data>
+  <data name="Backend.User.DeleteUnmanaged" xml:space="preserve"><value>This is not a local OPC user created by DComEasy and cannot be deleted here.</value></data>
+  <data name="Backend.User.DeleteChanged" xml:space="preserve"><value>The account SID changed. Deletion was cancelled; confirm the user again.</value></data>
+  <data name="Backend.User.DeleteVerifyFailed" xml:space="preserve"><value>The local user still exists after deletion. Check Windows user management.</value></data>
+  <data name="Backend.User.DeleteFailed" xml:space="preserve"><value>Failed to delete the local user: {0}</value></data>
+  <data name="Backend.Environment.ReadFailed" xml:space="preserve"><value>Failed to read Windows environment status: {0}</value></data>
+  <data name="Backend.Probe.DnsFailed" xml:space="preserve"><value>Host name resolution failed: {0}</value></data>
+  <data name="Backend.Probe.EndpointFailed" xml:space="preserve"><value>Could not connect to the remote TCP port: {0}</value></data>
+  <data name="Backend.Probe.TransportFailed" xml:space="preserve"><value>Could not start or communicate with the probe child process: {0}</value></data>
+  <data name="Backend.Dll.PayloadInvalid" xml:space="preserve"><value>Bundled DLL verification failed: {0}</value></data>
+  <data name="Backend.Dll.RegisterExit" xml:space="preserve"><value>regsvr32 returned error code {0}.</value></data>
+  <data name="Backend.Dll.RestoreRegisterExit" xml:space="preserve"><value>regsvr32 returned error code {0} after restoration.</value></data>
+  <data name="Backend.Dll.RestoreFailure" xml:space="preserve"><value>Original OPC DLL failure: {0}; restoration failure: {1}</value></data>
+  <data name="Backend.Dll.Failed" xml:space="preserve"><value>OPC DA Automation Access error. {0}</value></data>
+  <data name="Backend.Dll.Timeout" xml:space="preserve"><value>The DLL registration program exceeded {0} seconds; this regsvr32 process was terminated.</value></data>
+  <data name="Backend.Dll.ActivateFailed" xml:space="preserve"><value>Local COM activation failed: {0}</value></data>
+  <data name="Backend.Dcom.ValueMissing" xml:space="preserve"><value>{0} does not exist after writing.</value></data>
+  <data name="Backend.Dcom.BinaryInvalid" xml:space="preserve"><value>{0} is not a valid binary security descriptor.</value></data>
+  <data name="Backend.Dcom.RegistryFailed" xml:space="preserve"><value>DCOM registry operation failed: {0}</value></data>
+  <data name="Backend.Dcom.SystemDescriptorMissing" xml:space="preserve"><value>Windows did not return the {0} security descriptor.</value></data>
+  <data name="Backend.Dcom.SystemDescriptorLength" xml:space="preserve"><value>Windows returned an invalid length for the {0} security descriptor.</value></data>
+  <data name="Backend.Opc.Architecture" xml:space="preserve"><value>OPC Core Components does not support the current OS architecture: {0}.</value></data>
+  <data name="Backend.Opc.PayloadMissing" xml:space="preserve"><value>The official installer does not exist: {0}</value></data>
+  <data name="Backend.Opc.HashMismatch" xml:space="preserve"><value>The official installer hash does not match: {0}</value></data>
+  <data name="Backend.Opc.SignatureInvalid" xml:space="preserve"><value>The official installer digital signature is invalid: {0}</value></data>
+  <data name="Backend.Opc.CheckFailed" xml:space="preserve"><value>OPC Core Components check failed: {0}</value></data>
+  <data name="Backend.Opc.LaunchFailed" xml:space="preserve"><value>Could not run the OPC Core Components installer: {0}</value></data>
+  <data name="Backend.Opc.InstallerLog" xml:space="preserve"><value>See the Windows Installer log: {0}</value></data>
+  <data name="Backend.Opc.RestartCheckFailed" xml:space="preserve"><value>The installer finished and requires a restart, but post-installation verification failed: {0}</value></data>
+  <data name="Backend.Msi.Fatal" xml:space="preserve"><value>Windows Installer installation failed (1603). Detailed log: {0}</value></data>
+  <data name="Backend.Msi.Busy" xml:space="preserve"><value>Another Windows Installer installation is in progress (1618). Retry later. Detailed log: {0}</value></data>
+  <data name="Backend.Msi.Other" xml:space="preserve"><value>Windows Installer returned error {0}. Detailed log: {1}</value></data>
+  <data name="Backend.Error.WithDetail" xml:space="preserve"><value>{0} {1}</value></data>
+  <data name="Backend.Configuration.ConfirmCreate" xml:space="preserve"><value>Local user {0} does not exist; confirmation is required to create it.</value></data>
+  <data name="Backend.Configuration.UserMissing" xml:space="preserve"><value>Local user {0} does not exist.</value></data>
+  <data name="Backend.Configuration.CreateHint" xml:space="preserve"><value>Confirm user creation, then check again.</value></data>
+  <data name="Backend.Configuration.NotReady" xml:space="preserve"><value>The Windows environment does not meet the configuration requirements.</value></data>
+  <data name="Backend.Configuration.EnvironmentHint" xml:space="preserve"><value>Use administrator permissions and ensure that the RPC, DCOM Launcher, and RPC Endpoint Mapper services are running.</value></data>
+  <data name="Backend.Configuration.SyncRemoved" xml:space="preserve"><value>Synchronize permissions with the table (including revoked allow permissions)</value></data>
+  <data name="Backend.Configuration.SyncDeny" xml:space="preserve"><value>Add selected permissions (overlapping deny entries may prevent the new allow entries from taking effect)</value></data>
+  <data name="Backend.Configuration.Sync" xml:space="preserve"><value>Synchronize selected permissions with the table</value></data>
+  <data name="Backend.Configuration.CoreTarget" xml:space="preserve"><value>OPCEnum, Proxy/Stub, and shared runtime components</value></data>
+  <data name="Backend.Configuration.Stale" xml:space="preserve"><value>The configuration preview has expired; check and confirm again.</value></data>
+  <data name="Backend.Configuration.EnvironmentChanged" xml:space="preserve"><value>The environment changed before execution; check again.</value></data>
+  <data name="Backend.Configuration.AuditPreflight" xml:space="preserve"><value>The audit log directory is not writable; no system changes were made: {0}</value></data>
+  <data name="Backend.Configuration.AuditFailure" xml:space="preserve"><value>System change results were retained, but writing the audit log failed: {0}</value></data>
+  <data name="Backend.Configuration.Skipped" xml:space="preserve"><value>Not executed because the preceding stage failed.</value></data>
+  <data name="Backend.Configuration.CoreApplied" xml:space="preserve"><value>Official components were installed or repaired; this step is not rolled back automatically.</value></data>
+  <data name="Backend.Configuration.NoChanges" xml:space="preserve"><value>No changes required.</value></data>
+  <data name="Backend.Configuration.Restored" xml:space="preserve"><value>Writing failed ({0}); the snapshot from before execution was restored.</value></data>
+  <data name="Backend.Configuration.RestoreFailed" xml:space="preserve"><value>Writing failed ({0}); restoration also failed.</value></data>
+  <data name="Backend.Configuration.NoSnapshot" xml:space="preserve"><value>Writing failed ({0}); no snapshot from before execution was available.</value></data>
+  <data name="Backend.Configuration.UnconfirmedDll" xml:space="preserve"><value>Some DLLs were retained without replacement confirmation; this was not treated as a write failure.</value></data>
+  <data name="Backend.Configuration.CopyDll" xml:space="preserve"><value>Copy and register the bundled 32-bit DLL</value></data>
+  <data name="Backend.Configuration.ReplaceDll" xml:space="preserve"><value>The files differ. Only this target file will be backed up and replaced before registration. Replacement may affect other applications.</value></data>
+  <data name="Backend.Configuration.InvalidDll" xml:space="preserve"><value>The bundled DLL failed verification; configuration cannot proceed</value></data>
+  <data name="Backend.Configuration.RegisterDll" xml:space="preserve"><value>Register again and verify local COM activation</value></data>
+  <data name="Backend.Configuration.Unchanged" xml:space="preserve"><value>No changes required</value></data>
+  <data name="Backend.Configuration.InstallCore" xml:space="preserve"><value>Silently install the bundled official runtime components, then start and verify OPCEnum unless Windows requires a restart</value></data>
+  <data name="Backend.Configuration.UpgradeCore" xml:space="preserve"><value>Silently upgrade from {0} to 3.1.4.132, then start and verify OPCEnum unless Windows requires a restart</value></data>
+  <data name="Backend.Configuration.RepairCore" xml:space="preserve"><value>Repair the installed version using Windows Installer, then start and verify OPCEnum unless Windows requires a restart</value></data>
+  <data name="Backend.Configuration.ValueChange" xml:space="preserve"><value>{0} → {1}</value></data>
+  <data name="Backend.Configuration.DcomStep" xml:space="preserve"><value>DCOM {0}</value></data>
+  <data name="Backend.Acl.MachineAccessRestriction" xml:space="preserve"><value>Access limits</value></data>
+  <data name="Backend.Acl.DefaultAccessPermission" xml:space="preserve"><value>Default access</value></data>
+  <data name="Backend.Acl.MachineLaunchRestriction" xml:space="preserve"><value>Launch/activation limits</value></data>
+  <data name="Backend.Acl.DefaultLaunchPermission" xml:space="preserve"><value>Default launch/activation</value></data>
+  <data name="Backend.Audit.WriteFailed" xml:space="preserve"><value>Failed to write the audit log: {0}</value></data>
+  <data name="Backend.Audit.SensitiveField" xml:space="preserve"><value>The audit field name identifies sensitive information: {0}</value></data>
+  <data name="Backend.Validation.Sid" xml:space="preserve"><value>The SID format is invalid.</value></data>
+  <data name="Backend.Validation.Input" xml:space="preserve"><value>The input length is invalid or the input contains control characters.</value></data>
+  <data name="Backend.Rights.Execute" xml:space="preserve"><value>Execute</value></data>
+  <data name="Backend.Rights.LocalAccessLaunch" xml:space="preserve"><value>Local access/launch</value></data>
+  <data name="Backend.Rights.RemoteAccessLaunch" xml:space="preserve"><value>Remote access/launch</value></data>
+  <data name="Backend.Rights.LocalActivation" xml:space="preserve"><value>Local activation</value></data>
+  <data name="Backend.Rights.RemoteActivation" xml:space="preserve"><value>Remote activation</value></data>
+  <data name="Backend.Rights.Unknown" xml:space="preserve"><value>Unknown bits 0x{0}</value></data>
+  <data name="Backend.Identity.Sid" xml:space="preserve"><value>SID={0}</value></data>
+  <data name="Backend.Service.Stopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="Backend.Service.StartPending" xml:space="preserve"><value>Starting</value></data>
+  <data name="Backend.Service.StopPending" xml:space="preserve"><value>Stopping</value></data>
+  <data name="Backend.Service.Running" xml:space="preserve"><value>Running</value></data>
+  <data name="Backend.Service.ContinuePending" xml:space="preserve"><value>Continuing</value></data>
+  <data name="Backend.Service.PausePending" xml:space="preserve"><value>Pausing</value></data>
+  <data name="Backend.Service.Paused" xml:space="preserve"><value>Paused</value></data>
+  <data name="Backend.Opc.StartPlan" xml:space="preserve"><value>Start the installed OPCEnum service and wait until it is running; do not reinstall the components.</value></data>
+  <data name="Backend.Opc.Started" xml:space="preserve"><value>Components verified; OPCEnum is running. Existing configuration changes are not rolled back by stopping this service.</value></data>
+  <data name="Backend.Opc.StartTimeout" xml:space="preserve"><value>OPCEnum did not reach Running within the startup timeout. Last service state: {0}.</value></data>
+  <data name="Backend.Opc.StartFailed" xml:space="preserve"><value>Could not start OPCEnum. Windows error {0}: {1}</value></data>
+  <data name="Backend.Opc.StartNotRunning" xml:space="preserve"><value>The post-start check did not confirm that OPCEnum is running with valid component registration.</value></data>
+  <data name="Backend.Opc.StartHint" xml:space="preserve"><value>Check OPCEnum in Windows Services and the Service Control Manager events in Event Viewer. Components may already have been installed or repaired; a startup failure does not undo those changes.</value></data>
+  <data name="Backend.Opc.StartAfterRestart" xml:space="preserve"><value>Windows Installer requires a restart. OPCEnum startup has not been verified; restart the computer and apply configuration again.</value></data>
+  <data name="Backend.Probe.DnsResolved" xml:space="preserve"><value>Resolved: {0}</value></data>
+  <data name="Backend.Probe.PingReply" xml:space="preserve"><value>Reply from {0}, {1} ms</value></data>
+  <data name="Backend.Probe.PingNoReply" xml:space="preserve"><value>No reply ({0}); ICMP may be blocked. Continuing with TCP.</value></data>
+  <data name="Backend.Probe.PortOpen" xml:space="preserve"><value>Reachable</value></data>
+  <data name="Backend.Probe.PortTimeout" xml:space="preserve"><value>Connection timed out; check the network and firewall.</value></data>
+  <data name="Backend.Probe.PortRefused" xml:space="preserve"><value>Connection refused; check the remote service and firewall.</value></data>
+  <data name="Backend.Probe.InvalidPort" xml:space="preserve"><value>Enter a port from 1 to 65535.</value></data>
+  <data name="Backend.State.Disabled" xml:space="preserve"><value>Disabled</value></data>
+  <data name="Backend.Network.NoProfile" xml:space="preserve"><value>No active network profile was found. Select a network profile.</value></data>
+  <data name="Backend.Network.PolicyRestricted" xml:space="preserve"><value>Current firewall policy does not allow local rule changes to take effect.</value></data>
+  <data name="Backend.Network.RuleConflict" xml:space="preserve"><value>A different rule uses this name: {0}. It was not changed.</value></data>
+  <data name="Backend.Network.RuleReadback" xml:space="preserve"><value>Could not verify the saved rule: {0}. Inspect the local firewall rules.</value></data>
+  <data name="Backend.Network.Target" xml:space="preserve"><value>Target: {0}</value></data>
+  <data name="Backend.Network.Local" xml:space="preserve"><value>Local</value></data>
+  <data name="Backend.Network.Rpc" xml:space="preserve"><value>RPC check</value></data>
+  <data name="Backend.Network.RpcLocal" xml:space="preserve"><value>Local RPC check passed</value></data>
+  <data name="Backend.Network.RpcRemote" xml:space="preserve"><value>Basic RPC responded</value></data>
+  <data name="Backend.Network.RpcLocalHint" xml:space="preserve"><value>Enter the other PC’s IP.</value></data>
+  <data name="Backend.Network.RpcRemoteHint" xml:space="preserve"><value>RPC on TCP 135 only</value></data>
+  <data name="Backend.Network.RpcNoDns" xml:space="preserve"><value>RPC skipped. DNS failed.</value></data>
+  <data name="Backend.Network.RpcNoTcp" xml:space="preserve"><value>RPC skipped. TCP 135 failed.</value></data>
+  <data name="Backend.Network.RpcDenied" xml:space="preserve"><value>RPC request denied ({0})</value></data>
+  <data name="Backend.Network.RpcFault" xml:space="preserve"><value>RPC call failed ({0})</value></data>
+  <data name="Backend.Network.RpcInvalid" xml:space="preserve"><value>Invalid DCOM reply</value></data>
+  <data name="Backend.Network.RpcDisconnected" xml:space="preserve"><value>RPC connection lost</value></data>
+  <data name="Backend.Network.RpcTimeout" xml:space="preserve"><value>RPC response timed out</value></data>
+  <data name="Backend.Network.RpcHelp" xml:space="preserve"><value>Troubleshoot RPC</value></data>
+  <data name="Backend.Network.PingNoReply" xml:space="preserve"><value>No reply ({0})</value></data>
+  <data name="Backend.Network.PingOptional" xml:space="preserve"><value>RPC succeeded without Ping.</value></data>
+  <data name="Backend.Network.TcpScope" xml:space="preserve"><value>TCP reachability only; this does not validate OPC or remote firewall settings.</value></data>
+  <data name="Backend.Network.Addresses" xml:space="preserve"><value>IP addresses</value></data>
+  <data name="Backend.Network.Listeners" xml:space="preserve"><value>Port listeners</value></data>
+  <data name="Backend.Network.ListenScope" xml:space="preserve"><value>Start the local service if this port is needed.</value></data>
+  <data name="Backend.Network.Listening" xml:space="preserve"><value>Listening</value></data>
+  <data name="Backend.Network.NoActiveProfile" xml:space="preserve"><value>No active network</value></data>
+  <data name="Backend.Network.TcpRules" xml:space="preserve"><value>TCP {0} rules</value></data>
+  <data name="Backend.Network.RuleCounts" xml:space="preserve"><value>Allow: {0} / Block: {1}</value></data>
+  <data name="Backend.Network.BlockRuleHint" xml:space="preserve"><value>Potential block rules found. Check their app and address scopes.</value></data>
+  <data name="Backend.Network.RuleSummaryHint" xml:space="preserve"><value>Enabled rules for the current network; counts do not confirm access.</value></data>
+  <data name="Backend.Network.Services" xml:space="preserve"><value>Services</value></data>
+  <data name="Backend.Network.Policy" xml:space="preserve"><value>Local rule policy</value></data>
+  <data name="Backend.Network.Active" xml:space="preserve"><value>Active</value></data>
+  <data name="Backend.Network.Inactive" xml:space="preserve"><value>Inactive</value></data>
+  <data name="Backend.Network.Block" xml:space="preserve"><value>Block</value></data>
+  <data name="Backend.Network.Allow" xml:space="preserve"><value>Allow</value></data>
+  <data name="Backend.Network.BlockAll" xml:space="preserve"><value>All inbound traffic blocked</value></data>
+  <data name="Backend.Network.RulesAllowed" xml:space="preserve"><value>Inbound rules allowed</value></data>
+  <data name="Backend.Network.Editable" xml:space="preserve"><value>Local changes allowed</value></data>
+  <data name="Backend.Network.Managed" xml:space="preserve"><value>Policy restricted</value></data>
+  <data name="Backend.Network.ProfileDetail" xml:space="preserve"><value>{0}; default inbound: {1}; {2}</value></data>
+  <data name="Backend.Network.FirewallScope" xml:space="preserve"><value>Domain policy may override local firewall settings.</value></data>
+  <data name="Backend.Network.MatchingRules" xml:space="preserve"><value>Matching inbound rules</value></data>
+  <data name="Backend.Network.RulesScope" xml:space="preserve"><value>Port matches only. Profiles, addresses, apps, services, and block rules also affect access.</value></data>
+  <data name="Backend.Network.RuleDetail" xml:space="preserve"><value>{0} {1}; {2}; {3}
+App: {4}; service: {5}; remote: {6}</value></data>
+  <data name="Backend.Nodes.Failed" xml:space="preserve">
+    <value>Node operation failed ({0}): {1}</value>
+  </data>
+  <data name="Backend.Probe.EmptyServerClass" xml:space="preserve"><value>OPCEnum returned an empty CLSID.</value></data>
+  <data name="Backend.Probe.ServerDiscoveryFailed" xml:space="preserve"><value>OPCEnum server discovery failed before activating the OPC server.</value></data>
+  <data name="Backend.Probe.ServerDiscoveryCheck" xml:space="preserve"><value>Check remote OPCEnum availability and permissions, or provide the OPC server CLSID to connect directly.</value></data>
+  <data name="Backend.Dll.ReadAdvice" xml:space="preserve"><value>Check file locks and access permissions, then run diagnostics again.</value></data>
+  <data name="Backend.Dll.RestoreBusy" xml:space="preserve"><value>The Automation interface could not be restored because a file is in use.</value></data>
+  <data name="Backend.Dll.CloseAndRetry" xml:space="preserve"><value>Close the application using the file and retry the restore.</value></data>
+  <data name="Backend.Dll.ReadyAdvice" xml:space="preserve"><value>No action needed</value></data>
+  <data name="Backend.Dll.InstallAdvice" xml:space="preserve"><value>Preview installation and registration of this interface.</value></data>
+  <data name="Backend.Dll.ReplacementAdvice" xml:space="preserve"><value>Replacement may affect other applications. Check the target before confirming.</value></data>
+  <data name="Backend.Dll.PayloadAdvice" xml:space="preserve"><value>Obtain the complete installer again.</value></data>
+  <data name="Backend.Dll.RepairAdvice" xml:space="preserve"><value>Review the technical details before previewing the repair for this interface.</value></data>
+  <data name="Backend.Dll.RegisterAdvice" xml:space="preserve"><value>Select this interface and preview the registration repair.</value></data>
+  <data name="Backend.Opc.InstallAdvice" xml:space="preserve"><value>Install runtime components</value></data>
+  <data name="Backend.Opc.UpdateAdvice" xml:space="preserve"><value>Update runtime components</value></data>
+  <data name="Backend.Opc.RegisterAdvice" xml:space="preserve"><value>Repair component registration</value></data>
+  <data name="Backend.Opc.ServiceInstallAdvice" xml:space="preserve"><value>The server discovery service is missing. Check the local OPC DA runtime and preview the installation or repair.</value></data>
+  <data name="Backend.Opc.ServiceEnableAdvice" xml:space="preserve"><value>The server discovery service is disabled. If needed, ask an administrator to enable OPCEnum in accordance with site policy.</value></data>
+  <data name="Backend.Discovery.Timeout" xml:space="preserve"><value>OPC DA Server discovery timed out.</value></data>
+  <data name="Backend.Discovery.TimeoutCheck" xml:space="preserve"><value>Check the target host, RPC/DCOM configuration, and firewall, then try again.</value></data>
+  <data name="Backend.Template.PackageTooLarge" xml:space="preserve"><value>The configuration file exceeds the 1 MiB limit.</value></data>
+  <data name="Backend.Template.SerializeFailed" xml:space="preserve"><value>Could not serialize the configuration as JSON.</value></data>
+  <data name="Backend.Template.InvalidContainer" xml:space="preserve"><value>The file is not a valid UTF-8 JSON configuration template.</value></data>
+  <data name="Backend.Template.LegacyFormat" xml:space="preserve"><value>This is a legacy encrypted template. Export a new JSON template using the current DComEasy on the source PC.</value></data>
+  <data name="Backend.Template.SchemaMismatch" xml:space="preserve"><value>The configuration items do not match this client.</value></data>
+  <data name="Backend.Template.FileMissing" xml:space="preserve"><value>The configuration file does not exist.</value></data>
+  <data name="Backend.Template.DirectoryMissing" xml:space="preserve"><value>The destination folder does not exist.</value></data>
+  <data name="Backend.Template.ReadFailed" xml:space="preserve"><value>Failed to read the configuration file: {0}</value></data>
+  <data name="Backend.Template.WriteFailed" xml:space="preserve"><value>Failed to save the configuration file: {0}</value></data>
+  <data name="Backend.Template.PathInvalid" xml:space="preserve"><value>The configuration file path is invalid.</value></data>
+  <data name="Backend.Dcom.BasicRestore" xml:space="preserve"><value>Failed to restore the DCOM settings.</value></data>
+  <data name="Backend.Dcom.BasicRestoreSnapshot" xml:space="preserve"><value>The DCOM settings snapshot cannot be restored.</value></data>
+  <data name="Backend.Dcom.BasicRestoreVerify" xml:space="preserve"><value>The restored DCOM settings did not match the original values.</value></data>
+  <data name="Backend.Configuration.RestoredConfiguration" xml:space="preserve"><value>The original configuration was restored.</value></data>
+  <data name="Backend.Probe.EndpointMapperPortFailed" xml:space="preserve"><value>RPC Endpoint Mapper TCP {0} failed: {1}</value></data>
+  <data name="Backend.Probe.CustomPortFailed" xml:space="preserve"><value>Custom check port TCP {0} failed: {1}</value></data>
+  <data name="Backend.Probe.EndpointMapperCheck" xml:space="preserve"><value>Ensure the RPC Endpoint Mapper service is running and TCP 135 is allowed.</value></data>
+  <data name="Backend.Probe.DiscoveryAccessDenied" xml:space="preserve"><value>The target server denied access to OPCEnum. The OPC server has not been connected yet.</value></data>
+  <data name="Backend.Probe.DiscoveryAccessCheck" xml:space="preserve"><value>1. On the target server, open Component Services &gt; Computers &gt; My Computer &gt; DCOM Config &gt; OPCEnum &gt; Properties &gt; Security. Check Remote Launch, Remote Activation and Remote Access for the actual connection account.&#13;&#10;2. If already allowed, check Event Viewer &gt; Windows Logs &gt; System for this attempt's DistributedCOM events to identify the rejected account or authentication requirement. Do not keep widening permissions.&#13;&#10;3. Alternatively, enter the actual OPC server CLSID on this page to bypass OPCEnum, not OPCEnum's own CLSID. OPC server permissions still apply.</value></data>
+  <data name="Backend.Probe.DiscoveryUnavailable" xml:space="preserve"><value>The remote OPCEnum service could not be reached. The OPC server has not been connected yet.</value></data>
+  <data name="Backend.Probe.DiscoveryUnavailableCheck" xml:space="preserve"><value>1. On the target server, open Services and ensure OPCEnum is running.&#13;&#10;2. Have the administrator check RPC service availability and firewall rules for TCP 135 and dynamic RPC traffic. An open port 135 alone is not sufficient.&#13;&#10;3. If you have the actual OPC server CLSID, enter it on this page to bypass OPCEnum and retry.</value></data>
+  <data name="Backend.Probe.DiscoveryMissing" xml:space="preserve"><value>OPCEnum or the requested OPC server registration could not be found on the target server.</value></data>
+  <data name="Backend.Probe.DiscoveryMissingCheck" xml:space="preserve"><value>1. On the target server, repair or install the vendor-supported OPC Core Components and OPCEnum registration.&#13;&#10;2. Confirm the OPC server ProgID is registered on that server, or obtain its actual CLSID and enter it on this page to bypass OPCEnum.</value></data>
+  <data name="Backend.OpcSecurity.Category" xml:space="preserve"><value>OPCEnum security</value></data>
+  <data name="Backend.OpcSecurity.Mapping" xml:space="preserve"><value>OPCEnum AppID</value></data>
+  <data name="Backend.OpcSecurity.Access" xml:space="preserve"><value>OPCEnum access</value></data>
+  <data name="Backend.OpcSecurity.Launch" xml:space="preserve"><value>OPCEnum launch</value></data>
+  <data name="Backend.OpcSecurity.Authentication" xml:space="preserve"><value>OPCEnum auth</value></data>
+  <data name="Backend.OpcSecurity.MappingDetail" xml:space="preserve"><value>AppID read from the 32-bit OPCEnum class {0}. This identifies the inspected application, not a successful connection.</value></data>
+  <data name="Backend.OpcSecurity.MappingMissing" xml:space="preserve"><value>OPCEnum has no valid AppID mapping. On this OPC server, repair OPC Core Components and recheck its registration in Component Services. Application permissions cannot be inferred from machine defaults.</value></data>
+  <data name="Backend.OpcSecurity.SystemDefault" xml:space="preserve"><value>System default (effective level unverified)</value></data>
+  <data name="Backend.OpcSecurity.AuthUnknown" xml:space="preserve"><value>No explicit application or machine authentication level was read. Use Connection to run a remote test and review any failure guidance; runtime COM security may override registry settings.</value></data>
+  <data name="Backend.OpcSecurity.AuthDetail" xml:space="preserve"><value>Configured level: {0}. This is registry evidence only; runtime COM security and Windows DCOM hardening may change effective behavior. Use Connection to review the actual connection result.</value></data>
+  <data name="Backend.OpcSecurity.InvalidAuthentication" xml:space="preserve"><value>Invalid authentication registry value.</value></data>
+  <data name="Backend.OpcSecurity.InvalidAcl" xml:space="preserve"><value>Invalid security descriptor registry value.</value></data>
+  <data name="Backend.OpcSecurity.DefaultUnreadable" xml:space="preserve"><value>No application ACL or readable default descriptor was obtained. Check Component Services &gt; My Computer &gt; COM Security on this server; absence is not permission granted.</value></data>
+  <data name="Backend.OpcSecurity.AclScope" xml:space="preserve"><value>Entries below are configured rules, not an effective-access decision for a remote user. Check the actual caller and group membership together with machine limits. In Component Services &gt; DCOM Config &gt; OPCEnum &gt; Security, review Remote Access, Remote Launch and Remote Activation. Runtime security can override access settings.</value></data>
+  <data name="Backend.OpcSecurity.NullAcl" xml:space="preserve"><value>No restrictive DACL: this descriptor itself does not limit access. Review its scope; machine limits and runtime security still apply.</value></data>
+  <data name="Backend.OpcSecurity.EmptyAcl" xml:space="preserve"><value>Empty DACL: this descriptor grants no access. Review intended accounts in OPCEnum security settings.</value></data>
+  <data name="Backend.OpcSecurity.Ace" xml:space="preserve"><value>{0} | {1} | 0x{2} | {3} | Flags: {4}</value></data>
+  <data name="Backend.OpcSecurity.Allow" xml:space="preserve"><value>Allow</value></data>
+  <data name="Backend.OpcSecurity.Deny" xml:space="preserve"><value>Deny</value></data>
+  <data name="Backend.OpcSecurity.Requirement" xml:space="preserve"><value>Read source and rules; verify actual caller separately</value></data>
+  <data name="Backend.OpcSecurity.ReadAdvice" xml:space="preserve"><value>Could not read this setting (0x{0}). Run DComEasy as administrator on the OPC server and check OPCEnum properties in Component Services. This is a read failure, not a confirmed missing permission.</value></data>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <data name="Backend.OpcSecurity.WindowsDefault" xml:space="preserve"><value>Windows system default: {0} (CoGetSystemSecurityPermissions; registry value absent)</value></data>
+  <data name="Backend.OpcSecurity.Source" xml:space="preserve"><value>Source: {0}</value></data>
+  <data name="Backend.OpcSecurity.AclSummary" xml:space="preserve"><value>Allow: {0} rules; deny: {1} rules</value></data>
+  <data name="Backend.OpcSecurity.NullAclSummary" xml:space="preserve"><value>Unrestricted DACL</value></data>
+  <data name="Backend.OpcSecurity.EmptyAclSummary" xml:space="preserve"><value>Empty DACL (no grants)</value></data>
+  <data name="Backend.OpcSecurity.MappingUnavailable" xml:space="preserve"><value>AppID mapping missing</value></data>
+  <data name="Backend.Configuration.Cancelled" xml:space="preserve"><value>Configuration cancelled. No further steps were started.</value></data>
+  <data name="Backend.Network.EnumPort" xml:space="preserve"><value>OPCEnum dynamic port</value></data>
+  <data name="Backend.Network.ServerPort" xml:space="preserve"><value>OPC server dynamic port</value></data>
+  <data name="Backend.Network.NotChecked" xml:space="preserve"><value>Not tested</value></data>
+  <data name="Backend.Network.NeedResolution" xml:space="preserve"><value>Restore OPCEnum or enter a CLSID</value></data>
+  <data name="Backend.Network.SelectOpc" xml:space="preserve"><value>Enter a ProgID or CLSID</value></data>
+  <data name="Backend.Network.VerifyOpc" xml:space="preserve"><value>Verify the OPC user</value></data>
+  <data name="Backend.Network.NeedRpc" xml:space="preserve"><value>Check basic RPC first</value></data>
+  <data name="Backend.Network.PortUnknown" xml:space="preserve"><value>Port unknown</value></data>
+  <data name="Backend.Network.PortConnected" xml:space="preserve"><value>TCP {0} connected</value></data>
+  <data name="Backend.Network.PortPending" xml:space="preserve"><value>TCP {0} not connected</value></data>
+  <data name="Backend.Network.EnumAnswered" xml:space="preserve"><value>OPCEnum responded</value></data>
+  <data name="Backend.Network.ServerAnswered" xml:space="preserve"><value>Server status received</value></data>
+  <data name="Backend.Network.PortTimeout" xml:space="preserve"><value>Connection timed out</value></data>
+  <data name="Backend.Network.CallTimeout" xml:space="preserve"><value>Call timed out</value></data>
+  <data name="Backend.Network.DeniedCode" xml:space="preserve"><value>Access denied ({0})</value></data>
+  <data name="Backend.Network.RefusedCode" xml:space="preserve"><value>Connection refused ({0})</value></data>
+  <data name="Backend.Network.CallError" xml:space="preserve"><value>Call failed ({0})</value></data>
+  <data name="Backend.Network.OpcDenied" xml:space="preserve"><value>Check application permissions</value></data>
+  <data name="Backend.Network.CheckProgram" xml:space="preserve"><value>Check target firewall</value></data>
+  <data name="Backend.Network.CheckService" xml:space="preserve"><value>Check service and network</value></data>
+  <data name="Backend.Firewall.Source" xml:space="preserve"><value>Enter an IPv4 address, ascending IP range or aligned CIDR network.</value></data>
+  <data name="Backend.Firewall.Self" xml:space="preserve"><value>Enter the client IP instead of this PC’s address.</value></data>
+  <data name="Backend.Firewall.Ports" xml:space="preserve"><value>Enter a port or ascending range within 1–65535.</value></data>
+  <data name="Backend.Firewall.Overlap" xml:space="preserve"><value>The scope of {0} overlaps another rule.</value></data>
+  <data name="Backend.Firewall.Rollback" xml:space="preserve"><value>Save failed ({0}). Recovery failed ({1}). Check Windows Firewall.</value></data>
+  <data name="Backend.Firewall.AddFailed" xml:space="preserve"><value>Could not add the firewall rule ({0}). {1}</value></data>
+  <data name="Backend.Firewall.RemoveFailed" xml:space="preserve"><value>Could not remove the firewall rule ({0}). {1}</value></data>
+  <data name="Backend.Firewall.ReadFailed" xml:space="preserve"><value>Could not read firewall rules ({0}). {1}</value></data>
+  <data name="Backend.Firewall.InvalidParameter" xml:space="preserve"><value>Windows rejected an invalid rule parameter.</value></data>
+  <data name="Backend.Firewall.AccessDenied" xml:space="preserve"><value>Access denied. Check administrator privileges and firewall policy.</value></data>
+  <data name="Backend.Display.Runtime" xml:space="preserve"><value>OPC DA Runtime</value></data>
+  <data name="Backend.Display.Automation" xml:space="preserve"><value>OPC DA Automation Access</value></data>
+  <data name="Backend.Display.Interface" xml:space="preserve"><value>{0} Automation interface</value></data>
+  <data name="Backend.Display.File" xml:space="preserve"><value>{0} ({1})</value></data>
+  <data name="Backend.Display.Version" xml:space="preserve"><value>Core component version</value></data>
+  <data name="Backend.Display.VersionFull" xml:space="preserve"><value>OPC DA core component version</value></data>
+  <data name="Backend.Display.Registration" xml:space="preserve"><value>Discovery interface registration (32-bit)</value></data>
+  <data name="Backend.Display.RegistrationFull" xml:space="preserve"><value>OPC server discovery interface registration (32-bit)</value></data>
+  <data name="Backend.Display.Service" xml:space="preserve"><value>Server discovery service</value></data>
+  <data name="Backend.Display.ServiceFull" xml:space="preserve"><value>OPC server discovery service (OPCEnum)</value></data>
+  <data name="Backend.Display.Components" xml:space="preserve"><value>OPC DA core components and server discovery service (OPCEnum)</value></data>
+  <data name="Backend.Display.Technical" xml:space="preserve"><value>{0} · ProgID {1} {2}</value></data>
+  <data name="Backend.Display.Cause" xml:space="preserve"><value>[{0}/{1}] {2}</value></data>
+  <data name="Backend.Display.Payload" xml:space="preserve"><value>The bundled file for the {0} failed verification.&#10;{1} → {2} · ProgID {3}</value></data>
+  <data name="Backend.Display.RestoreFailure" xml:space="preserve"><value>Repair of the {0} failed and recovery was incomplete.&#10;{1} · ProgID {2}&#10;Original error [dll.install/{5}] {3}&#10;Recovery error {4}</value></data>
+  <data name="Backend.Display.RegisterFailed" xml:space="preserve"><value>Registration of the {0} failed. See the error details.&#10;{1} · ProgID {2}&#10;{3} {4}</value></data>
+  <data name="Backend.Display.RepairFailed" xml:space="preserve"><value>Repair of the {0} failed.&#10;{1} · ProgID {2}&#10;{3} {4}</value></data>
+  <data name="Backend.Display.Restored" xml:space="preserve"><value>The original file was restored and registered again.</value></data>
+  <data name="Backend.Display.Removed" xml:space="preserve"><value>The newly installed file was removed.</value></data>
+  <data name="Backend.Display.RestoreRegister" xml:space="preserve"><value>The file for the {0} was restored but registration failed. {1}</value></data>
+  <data name="Backend.Display.ReadFailed" xml:space="preserve"><value>Could not check the {0}. {1} · ProgID {2}&#10;{3}</value></data>
+  <data name="Backend.Display.Core" xml:space="preserve"><value>Core components</value></data>
+  <data name="Backend.Display.Tip" xml:space="preserve"><value>{0} · {1}</value></data>
+  <data name="Backend.Display.OpenDetail" xml:space="preserve"><value>Double-click to view check details.</value></data>
+  <data name="Backend.Display.RuntimeCheck" xml:space="preserve"><value>OPC DA runtime check</value></data>
+  <data name="Backend.Display.GroupFailure" xml:space="preserve"><value>{0}&#10;[{1}/{2}] {3}</value></data>
+  <data name="Backend.Display.RuntimeFailure" xml:space="preserve"><value>The OPC DA runtime check could not be completed. See the error details.</value></data>
+  <data name="Backend.Display.AutomationFailure" xml:space="preserve"><value>The OPC DA Automation access check could not be completed. See the error details.</value></data>
+  <data name="Backend.Display.ReadUnverified" xml:space="preserve"><value>The file version and registration status of the {0} could not be verified.</value></data>
+  <data name="Backend.Display.Different" xml:space="preserve"><value>The installed file for the {0} differs from the bundled file.</value></data>
+  <data name="Backend.Display.Activation" xml:space="preserve"><value>The {0} is registered, but local activation failed.</value></data>
+  <data name="Backend.Display.RegistrationInvalid" xml:space="preserve"><value>The 32-bit COM registration for the {0} is invalid.</value></data>
+  <data name="Backend.Display.Invalid" xml:space="preserve"><value>The bundled file for the {0} failed validation.</value></data>
+</root>

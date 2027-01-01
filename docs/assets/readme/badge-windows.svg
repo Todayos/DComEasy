@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="28" viewBox="0 0 124 28" role="img" aria-label="Windows · x86">
+  <title>Windows · x86</title>
+  <clipPath id="rounded"><rect width="124" height="28" rx="6"/></clipPath>
+  <g clip-path="url(#rounded)"><path fill="#e9edf2" d="M0 0h76v28H0z"/><path fill="#1767b1" d="M76 0h48v28H76z"/></g>
+  <rect x=".5" y=".5" width="123" height="27" rx="5.5" fill="none" stroke="#ccd4de"/>
+  <g fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="38" y="18.5" fill="#202b3b">Windows</text><text x="100" y="18.5" font-weight="600">x86</text>
+  </g>
+</svg>

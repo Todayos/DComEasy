@@ -1,0 +1,23 @@
+**/bin/
+**/obj/
+artifacts/
+TestResults/
+*.user
+*.suo
+.idea
+/.run/
+.codex
+.agents
+.codegraph/
+.git/
+tmp
+AGENTS.md
+*:Zone.Identifier
+
+# Private release material
+/output/
+issuer-key*.b64
+*.pfx
+*.pem
+*.key
+*.dc

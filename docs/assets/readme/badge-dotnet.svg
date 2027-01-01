@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="28" viewBox="0 0 154 28" role="img" aria-label=".NET 10 · runtime bundled">
+  <title>.NET 10 · runtime bundled</title>
+  <clipPath id="rounded"><rect width="154" height="28" rx="6"/></clipPath>
+  <g clip-path="url(#rounded)"><path fill="#e9edf2" d="M0 0h52v28H0z"/><path fill="#7042a0" d="M52 0h102v28H52z"/></g>
+  <rect x=".5" y=".5" width="153" height="27" rx="5.5" fill="none" stroke="#ccd4de"/>
+  <g fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="26" y="18.5" fill="#202b3b">.NET</text><text x="103" y="18.5" font-weight="600">10 / bundled</text>
+  </g>
+</svg>

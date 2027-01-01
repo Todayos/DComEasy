@@ -1,0 +1,11 @@
+OPC Data Access Automation Wrapper
+OPCDAAuto.dll 2.02.5.30 (x86)
+Copyright © 1997-2005 OPC Foundation
+SHA-256 57EDB569C1C2330632FB7D370919EB123CEFDB311F369DD7A45A74C1B73F22B0
+
+The product name, version and copyright above come from the DLL's version
+resource. This binary matches the copy in DComEasy v2.1.2.
+
+This attribution grants no rights. The original redistribution terms for
+this binary have not been verified. Do not assume that the DComEasy,
+Graybox or OPC Core Components licenses apply to this file.

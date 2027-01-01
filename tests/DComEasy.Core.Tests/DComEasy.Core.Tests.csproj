@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\DComEasy.Core\DComEasy.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\..\src\DComEasy.App\MainFormPresenter.cs" Link="Presentation\MainFormPresenter.cs" />
+    <Compile Include="..\..\src\DComEasy.App\LanguagePreference.cs" Link="Localization\LanguagePreference.cs" />
+    <Compile Include="..\..\src\DComEasy.App\DcomPermissionGridLayout.cs" Link="Presentation\DcomPermissionGridLayout.cs" />
+    <Compile Include="..\..\src\DComEasy.App\MergedCellLayout.cs" Link="Presentation\MergedCellLayout.cs" />
+    <Compile Include="..\..\src\DComEasy.App\SlimScrollBarLayout.cs" Link="Presentation\SlimScrollBarLayout.cs" />
+    <Compile Include="..\..\src\DComEasy.App\ConfigurationPageLayout.cs" Link="Presentation\ConfigurationPageLayout.cs" />
+    <Compile Include="..\..\src\DComEasy.App\ConfigurationTemplates\ConfigurationTemplateDraftMapper.cs" Link="Presentation\ConfigurationTemplateDraftMapper.cs" />
+    <Compile Include="..\..\src\DComEasy.App\ConfigurationTemplates\ConfigurationTemplateWorkflow.cs" Link="Presentation\ConfigurationTemplateWorkflow.cs" />
+  </ItemGroup>
+
+</Project>

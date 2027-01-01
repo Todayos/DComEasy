@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="Navigation.Inspection" xml:space="preserve"><value>配置检查</value></data>
+  <data name="Common.ErrorDetail" xml:space="preserve"><value>错误 {0}：{1}</value></data>
+  <data name="Language.Select" xml:space="preserve"><value>语言</value></data>
+  <data name="Language.SaveFailed" xml:space="preserve"><value>语言已切换，但未能保存偏好：{0}</value></data>
+  <data name="Common.Running" xml:space="preserve"><value>运行</value></data>
+  <data name="Common.StoppedMissing" xml:space="preserve"><value>停止/缺失</value></data>
+  <data name="Common.Yes" xml:space="preserve"><value>是</value></data>
+  <data name="Common.No" xml:space="preserve"><value>否</value></data>
+  <data name="Common.LocalMachine" xml:space="preserve"><value>本机</value></data>
+</root>

@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="App.CloseChoiceDialog.CloseDComEasy" xml:space="preserve"><value>关闭 DComEasy</value></data>
+  <data name="App.CloseChoiceDialog.WhatShouldHappenWhenYouCloseThe" xml:space="preserve"><value>关闭窗口后，你希望如何处理？</value></data>
+  <data name="App.CloseChoiceDialog.AnOperationIsStillRunningMinimizeTo" xml:space="preserve"><value>当前操作仍在进行，可以最小化到托盘继续运行。&#13;&#10;操作完成后可退出程序。</value></data>
+  <data name="App.CloseChoiceDialog.ThereAreUnappliedConfigurationChangesMinimizeTo" xml:space="preserve"><value>当前有未执行的配置选择。最小化可保留这些选择。&#13;&#10;退出将丢弃本次选择，不会撤销已生效的系统配置。</value></data>
+  <data name="App.CloseChoiceDialog.MinimizeToKeepTheAppInThe" xml:space="preserve"><value>最小化后程序会在托盘中保留，可双击图标重新打开。</value></data>
+  <data name="App.CloseChoiceDialog.RememberMyChoice" xml:space="preserve"><value>记住我的选择</value></data>
+  <data name="App.CloseChoiceDialog.ResetRememberedChoiceHint" xml:space="preserve"><value>可在托盘图标的右键菜单中重置关闭偏好。</value></data>
+  <data name="App.CloseChoiceDialog.MinimizeToTray" xml:space="preserve"><value>最小化到托盘</value></data>
+  <data name="App.CloseChoiceDialog.DiscardAndExit" xml:space="preserve"><value>放弃选择并退出</value></data>
+  <data name="App.CloseChoiceDialog.Exit" xml:space="preserve"><value>退出程序</value></data>
+  <data name="App.DialogHeader.CloseDialog" xml:space="preserve"><value>关闭提示框</value></data>
+  <data name="App.HelpHintIcon.ElementPlusHelpIconResourceIsMissing" xml:space="preserve"><value>缺少 Element Plus 帮助图标资源。</value></data>
+  <data name="App.MainForm_ConnectionLog.DragTheDividerAboveTheExpandedLog" xml:space="preserve"><value>展开后可拖动上方分隔条调整日志高度</value></data>
+  <data name="App.MainForm_ConnectionLog.CouldNotSaveLogHeightPreference" xml:space="preserve"><value>日志高度偏好未保存：</value></data>
+  <data name="App.MainForm_ConnectionLog.CollapseOperationLog" xml:space="preserve"><value>收起运行日志</value></data>
+  <data name="App.MainForm_ConnectionLog.ExpandOperationLog" xml:space="preserve"><value>展开运行日志</value></data>
+  <data name="App.MainForm_ConnectionLog.ExpandOperationLog15" xml:space="preserve"><value>展开运行日志</value></data>
+  <data name="App.MainForm.InvalidCLSIDFormat" xml:space="preserve"><value>CLSID 格式无效。</value></data>
+  <data name="App.MainForm.EnvironmentArchitectureAdministrator" xml:space="preserve"><value>配置环境：{0}；架构：{1}；管理员：{2}；{3}</value></data>
+  <data name="App.MainForm.NoChangesNeededTheCurrentConfigurationMeets" xml:space="preserve"><value>本次选择没有需要写入的变更。</value></data>
+  <data name="App.MainForm.PreviewReadyPlanActualChanges" xml:space="preserve"><value>配置预览完成，计划 {0}，实际变更 {1} 项。</value></data>
+  <data name="App.MainForm.PreviewMeaning" xml:space="preserve"><value>仅预览主动选择的变更，本次未选择环境修复。</value></data>
+  <data name="App.MainForm.StageCode" xml:space="preserve"><value>{0}&#13;&#10;阶段：{1}&#13;&#10;代码：{2}</value></data>
+  <data name="App.MainForm.Suggestion" xml:space="preserve"><value>&#13;&#10;建议：{0}</value></data>
+  <data name="App.MainForm.Failed" xml:space="preserve"><value>失败 [{0}/{1}] {2} {3}</value></data>
+  <data name="App.MainForm.ConnectionTestIncomplete" xml:space="preserve"><value>连接测试未完成&#13;&#10;</value></data>
+  <data name="App.MainForm.OperationFailed" xml:space="preserve"><value>操作失败</value></data>
+  <data name="App.MainForm.ConnectionTestPassed" xml:space="preserve"><value>连接测试成功</value></data>
+  <data name="App.MainForm.ConnectionTestFailed" xml:space="preserve"><value>连接测试失败</value></data>
+  <data name="App.MainForm.StageElapsedSeconds" xml:space="preserve"><value>{0}&#13;&#10;阶段：{1}&#13;&#10;耗时：{2} 秒</value></data>
+  <data name="App.MainForm.Code" xml:space="preserve"><value>&#13;&#10;代码：{0}</value></data>
+  <data name="App.MainForm.ElapsedSeconds" xml:space="preserve"><value>{0} [{1}/{2}] {3} 耗时：{4} 秒。{5}</value></data>
+  <data name="App.MainForm.DefaultAuthenticationLevel" xml:space="preserve"><value>默认身份验证级别</value></data>
+  <data name="App.MainForm.NotRead" xml:space="preserve"><value>未读取</value></data>
+  <data name="App.MainForm.CheckedTotalConfiguredNotConfiguredAttention" xml:space="preserve"><value>检查时间：{0}；共 {1} 项；已配置 {2} 项；未配置 {3} 项；需处理 {4} 项</value></data>
+  <data name="App.MainForm.ConfigurationCheckCompleteTotalConfiguredNotConfigured" xml:space="preserve"><value>配置检查完成：共 {0} 项，已配置 {1} 项，未配置 {2} 项，需处理 {3} 项。</value></data>
+  <data name="App.MainForm.CheckResultsUpdatedUnappliedSelectionsArePreserved" xml:space="preserve"><value>检查结果已更新；执行配置页的未执行选择已保留，执行前会重新生成变更计划。</value></data>
+  <data name="App.MainForm.ShowPassword" xml:space="preserve"><value>显示密码</value></data>
+  <data name="App.MainForm.ShowPassword37" xml:space="preserve"><value>显示密码</value></data>
+  <data name="App.MainForm.ValidatingCredentialsAndCheckingConnectionPrerequisitesPlease" xml:space="preserve"><value>正在验证用户并测试连接，请稍候……</value></data>
+  <data name="App.MainForm.ReadingConfigurationAndPreparingAChangePlan" xml:space="preserve"><value>读取配置并生成变更计划</value></data>
+  <data name="App.MainForm.UserValidationAndConnectionPreflight" xml:space="preserve"><value>用户验证与连接测试</value></data>
+  <data name="App.MainForm.CheckingCurrentConfiguration" xml:space="preserve"><value>检查当前配置</value></data>
+  <data name="App.MainForm.ValidatingOPCUser" xml:space="preserve"><value>验证 OPC 用户</value></data>
+  <data name="App.MainForm.CreatingOPCUser" xml:space="preserve"><value>创建 OPC 用户</value></data>
+  <data name="App.MainForm.Processing" xml:space="preserve"><value>正在处理</value></data>
+  <data name="App.MainForm.OperationCancelled" xml:space="preserve"><value>操作已取消。</value></data>
+  <data name="App.MainForm.UserDetailsChangedPleaseValidateAgain" xml:space="preserve"><value>用户信息已修改，请重新验证。</value></data>
+  <data name="App.MainForm.NotYet" xml:space="preserve"><value>尚未</value></data>
+  <data name="App.MainForm.Loaded" xml:space="preserve"><value>已加载</value></data>
+  <data name="App.MainForm.Cleared" xml:space="preserve"><value>已清空</value></data>
+  <data name="App.MainForm.UserDetailsChanged" xml:space="preserve"><value>用户信息已修改</value></data>
+  <data name="App.MainForm.TestUserValidatedPrerequisitesWillBeChecked" xml:space="preserve"><value>测试用户：{0}</value></data>
+  <data name="App.MainForm.TestIdentityEnterAnOPCUserFirst" xml:space="preserve"><value>测试用户：尚未填写</value></data>
+  <data name="App.MainForm.TestUserCredentialsAndLocalPrerequisitesWill" xml:space="preserve"><value>测试用户：{0}</value></data>
+  <data name="App.MainForm.NotChecked" xml:space="preserve"><value>未检查</value></data>
+  <data name="App.MainForm.ReadFailed" xml:space="preserve"><value>读取失败</value></data>
+  <data name="App.MainForm.PermissionExistsUncheckToRemoveAfterConfirmation" xml:space="preserve"><value>当前已有权限；取消勾选将在确认后移除。</value></data>
+  <data name="App.MainForm.PermissionIsAbsentCheckToAddAfter" xml:space="preserve"><value>当前没有权限；勾选后将在确认后新增。</value></data>
+  <data name="App.MainForm.ThisPermissionWillBeAdded" xml:space="preserve"><value>准备新增此权限。</value></data>
+  <data name="App.MainForm.ThisPermissionWillBeRemoved" xml:space="preserve"><value>准备取消此权限。</value></data>
+  <data name="App.MainForm.HidePassword" xml:space="preserve"><value>隐藏密码</value></data>
+  <data name="App.MainForm.ShowPassword61" xml:space="preserve"><value>显示密码</value></data>
+  <data name="App.MainForm.Configured" xml:space="preserve"><value>已配置</value></data>
+  <data name="App.MainForm.Available" xml:space="preserve"><value>可用</value></data>
+  <data name="App.MainForm.NoDefaultProtocolConfiguredSystemDefaultTCP" xml:space="preserve"><value>当前未配置默认协议，已选择系统默认 TCP/IP 作为保底项。</value></data>
+  <data name="App.MainForm.ReadAvailableProtocolsSelectedProtocolsWillBe" xml:space="preserve"><value>已读取 {0} 个可用协议；勾选项将按当前顺序写入。</value></data>
+  <data name="App.MainForm.SelectedProtocolsWillBeAppliedInThis" xml:space="preserve"><value>勾选项将按当前顺序写入；未勾选的现有协议会被移除。</value></data>
+  <data name="App.MainForm.KeepAtLeastOneDCOMDefaultProtocol" xml:space="preserve"><value>至少保留一个 DCOM 默认协议。</value></data>
+  <data name="App.MainForm.WindowsDefault" xml:space="preserve"><value>Windows 默认</value></data>
+  <data name="App.MainForm.NotConfigured" xml:space="preserve"><value>未配置</value></data>
+  <data name="App.MainForm.NotAdded" xml:space="preserve"><value>未添加</value></data>
+  <data name="App.MainForm.Saved" xml:space="preserve"><value>已保存</value></data>
+  <data name="App.MainForm.InsufficientPermissions" xml:space="preserve"><value>权限不足</value></data>
+  <data name="App.MainForm.AccessPermissions" xml:space="preserve"><value>访问权限</value></data>
+  <data name="App.MainForm.LaunchAndActivation" xml:space="preserve"><value>启动和激活权限</value></data>
+  <data name="App.MainForm.EditLimits" xml:space="preserve"><value>编辑限制</value></data>
+  <data name="App.MainForm.EditDefaults" xml:space="preserve"><value>编辑默认值</value></data>
+  <data name="App.MainForm.Configured80" xml:space="preserve"><value>已配置</value></data>
+  <data name="App.MainForm.Information" xml:space="preserve"><value>信息</value></data>
+  <data name="App.MainForm.NeedsAttention" xml:space="preserve"><value>需处理</value></data>
+  <data name="App.MainForm.NotConfigured83" xml:space="preserve"><value>未配置</value></data>
+  <data name="App.MainForm_Designer.RunCheck" xml:space="preserve"><value>开始诊断</value></data>
+  <data name="App.MainForm_Designer.ApplyConfiguration" xml:space="preserve"><value>执行配置</value></data>
+  <data name="App.MainForm_Designer.PreviewChanges" xml:space="preserve"><value>预览变更</value></data>
+  <data name="App.MainForm_Designer.TestConnection" xml:space="preserve"><value>测试连接</value></data>
+  <data name="App.MainForm_Designer.ValidateUser" xml:space="preserve"><value>验证用户</value></data>
+  <data name="App.MainForm_Designer.CreateUser" xml:space="preserve"><value>创建用户</value></data>
+  <data name="App.MainForm_Designer.ClearUserDetailsAndSavedOPCCredentials" xml:space="preserve"><value>清除界面中的用户信息和 Windows 凭据管理器中保存的 OPC 用户凭据</value></data>
+  <data name="App.MainForm_Designer.ClearSavedOPCCredentials" xml:space="preserve"><value>清除已保存的 OPC 用户凭据</value></data>
+  <data name="App.MainForm_Designer.ClearSavedOPCCredentials92" xml:space="preserve"><value>清除已保存的 OPC 用户凭据</value></data>
+  <data name="App.MainForm_Designer.ConfigurationCheck" xml:space="preserve"><value>配置诊断</value></data>
+  <data name="App.MainForm_Designer.ApplyConfiguration94" xml:space="preserve"><value>执行配置</value></data>
+  <data name="App.MainForm_Designer.OPCDAConnectionTest" xml:space="preserve"><value>连接测试</value></data>
+  <data name="App.MainForm_Designer.ConfigurationCheck96" xml:space="preserve"><value>配置诊断</value></data>
+  <data name="App.MainForm_Designer.ApplyConfiguration97" xml:space="preserve"><value>执行配置</value></data>
+  <data name="App.MainForm_Designer.ConnectionTest" xml:space="preserve"><value>连接测试</value></data>
+  <data name="App.MainForm_Designer.OperationLog" xml:space="preserve"><value>运行日志</value></data>
+  <data name="App.MainForm_Designer.OperationLogHelp" xml:space="preserve"><value>运行日志说明</value></data>
+  <data name="App.MainForm_Designer.LiveOutputFromChecksConfigurationAndSystem" xml:space="preserve"><value>检查、配置和系统操作的实时输出，可选择文字复制。</value></data>
+  <data name="App.MainForm_Designer.LiveOutputFromChecksConfigurationAndSystem102" xml:space="preserve"><value>检查、配置和系统操作的实时输出，可选择文字复制。&#10;&#10;点击右下角日志图标展开或收起，拖动分隔条可调整高度。</value></data>
+  <data name="App.MainForm_Designer.DComEasyOPCDADCOMConfigurationAssistant" xml:space="preserve"><value>DComEasy - OPC DA / DCOM 配置助手</value></data>
+  <data name="App.MainForm_Designer.OPCDADCOMTools" xml:space="preserve"><value>工业通信诊断与配置工具</value></data>
+  <data name="App.MainForm_Designer.CheckTheCurrentWindowsUserAndThe" xml:space="preserve"><value>读取当前 Windows 用户以及 DCOM 权限、默认属性和 OPC 运行环境。</value></data>
+  <data name="App.MainForm_Designer.Category" xml:space="preserve"><value>类别</value></data>
+  <data name="App.MainForm_Designer.Setting" xml:space="preserve"><value>检查项</value></data>
+  <data name="App.MainForm_Designer.RequiredValue" xml:space="preserve"><value>目标状态</value></data>
+  <data name="App.MainForm_Designer.CurrentValue" xml:space="preserve"><value>当前值</value></data>
+  <data name="App.MainForm_Designer.Status" xml:space="preserve"><value>状态</value></data>
+  <data name="App.MainForm_Designer.ReasonSuggestedAction" xml:space="preserve"><value>原因 / 处理建议</value></data>
+  <data name="App.MainForm_Designer.BasicConfiguration" xml:space="preserve"><value>基础配置</value></data>
+  <data name="App.Inspection.Results" xml:space="preserve"><value>检查结果</value></data>
+  <data name="App.Inspection.Details" xml:space="preserve"><value>检查项详情</value></data>
+  <data name="App.Inspection.SummaryPending" xml:space="preserve"><value>运行配置检查后查看当前状态。</value></data>
+  <data name="App.Inspection.Summary" xml:space="preserve"><value>正常  {0}     ·     注意  {1}     ·     异常  {2}     ·     共 {3} 项</value></data>
+  <data name="App.Inspection.Healthy" xml:space="preserve"><value>正常</value></data>
+  <data name="App.Inspection.Review" xml:space="preserve"><value>建议关注</value></data>
+  <data name="App.Inspection.Failed" xml:space="preserve"><value>异常</value></data>
+  <data name="App.Inspection.Total" xml:space="preserve"><value>共 {0} 项</value></data>
+  <data name="App.Inspection.RolePermissionsExpand" xml:space="preserve"><value>⌄   DCOM 角色权限详情</value></data>
+  <data name="App.Inspection.RolePermissionsCollapse" xml:space="preserve"><value>⌃   收起 DCOM 角色权限</value></data>
+  <data name="App.Inspection.Category" xml:space="preserve"><value>所属组件</value></data>
+  <data name="App.Inspection.Description" xml:space="preserve"><value>说明</value></data>
+  <data name="App.Inspection.Advice" xml:space="preserve"><value>建议</value></data>
+  <data name="App.Inspection.RelatedActions" xml:space="preserve"><value>相关操作</value></data>
+  <data name="App.Inspection.OpenWindowsServices" xml:space="preserve"><value>打开 Windows 服务</value></data>
+  <data name="App.Inspection.LogCount" xml:space="preserve"><value>活动日志 ({0})</value></data>
+  <data name="App.Inspection.HeaderContext" xml:space="preserve"><value>当前计算机：{0}     ·     上次检查：{1}</value></data>
+  <data name="App.Inspection.NoSelection" xml:space="preserve"><value>未选择检查项</value></data>
+  <data name="App.Inspection.SelectHint" xml:space="preserve"><value>选择检查项后查看当前值和处理建议。</value></data>
+  <data name="App.MainForm_Designer.PermissionType" xml:space="preserve"><value>权限类型</value></data>
+  <data name="App.MainForm_Designer.Settings" xml:space="preserve"><value>设置项</value></data>
+  <data name="App.MainForm_Designer.UserGroup" xml:space="preserve"><value>用户 / 组</value></data>
+  <data name="App.MainForm_Designer.LocalAccess" xml:space="preserve"><value>本地访问</value></data>
+  <data name="App.MainForm_Designer.RemoteAccess" xml:space="preserve"><value>远程访问</value></data>
+  <data name="App.MainForm_Designer.LocalLaunch" xml:space="preserve"><value>本地启动</value></data>
+  <data name="App.MainForm_Designer.RemoteLaunch" xml:space="preserve"><value>远程启动</value></data>
+  <data name="App.MainForm_Designer.LocalActivation" xml:space="preserve"><value>本地激活</value></data>
+  <data name="App.MainForm_Designer.RemoteActivation" xml:space="preserve"><value>远程激活</value></data>
+  <data name="App.MainForm_Designer.Status123" xml:space="preserve"><value>状态</value></data>
+  <data name="App.MainForm_Designer.DCOMRolePermissions" xml:space="preserve"><value>DCOM 角色权限</value></data>
+  <data name="App.MainForm_Designer.GreenGrantedRedInsufficientGrayNotAdded" xml:space="preserve"><value>绿色 已拥有  ·  红色 权限不足  ·  灰色 未添加</value></data>
+  <data name="App.MainForm_Designer.ShowOrHideThePassword" xml:space="preserve"><value>切换密码的显示和隐藏</value></data>
+  <data name="App.MainForm_Designer.ShowPassword" xml:space="preserve"><value>显示密码</value></data>
+  <data name="App.MainForm_Designer.OPCUser" xml:space="preserve"><value>OPC 用户</value></data>
+  <data name="App.MainForm_Designer.Password" xml:space="preserve"><value>密码</value></data>
+  <data name="App.MainForm_Designer.OPCUserCredentialsHaveNotBeenValidated" xml:space="preserve"><value>尚未验证 OPC 用户信息。</value></data>
+  <data name="App.MainForm_Designer.OPCUserCredentials" xml:space="preserve"><value>OPC 用户凭据</value></data>
+  <data name="App.MainForm_Designer.ValidateCredentialsBeforeApplyingConfigurationOrTesting" xml:space="preserve"><value>用户验证成功后才允许执行配置和连接测试</value></data>
+  <data name="App.MainForm_Designer.CheckTheCurrentConfigurationFirst" xml:space="preserve"><value>请先检查当前配置</value></data>
+  <data name="App.MainForm_Designer.KeepCurrent" xml:space="preserve"><value>保持当前值</value></data>
+  <data name="App.MainForm_Designer.None" xml:space="preserve"><value>无</value></data>
+  <data name="App.MainForm_Designer.Connect" xml:space="preserve"><value>连接</value></data>
+  <data name="App.MainForm_Designer.Call" xml:space="preserve"><value>调用</value></data>
+  <data name="App.MainForm_Designer.Packet" xml:space="preserve"><value>数据包</value></data>
+  <data name="App.MainForm_Designer.PacketIntegrity" xml:space="preserve"><value>数据包完整性</value></data>
+  <data name="App.MainForm_Designer.PacketPrivacy" xml:space="preserve"><value>数据包隐私</value></data>
+  <data name="App.MainForm_Designer.CurrentValue142" xml:space="preserve"><value>当前值</value></data>
+  <data name="App.MainForm_Designer.ApplyValue" xml:space="preserve"><value>本次配置</value></data>
+  <data name="App.MainForm_Designer.DefaultAuthenticationLevel" xml:space="preserve"><value>默认身份验证级别</value></data>
+  <data name="App.MainForm_Designer.KeepTheCurrentValueUnlessAnotherLevel" xml:space="preserve"><value>未主动选择时保持当前值</value></data>
+  <data name="App.MainForm_Designer.Enabled" xml:space="preserve"><value>启用</value></data>
+  <data name="App.MainForm_Designer.Protocol" xml:space="preserve"><value>协议</value></data>
+  <data name="App.MainForm_Designer.ProtocolID" xml:space="preserve"><value>协议标识</value></data>
+  <data name="App.MainForm_Designer.CurrentStatus" xml:space="preserve"><value>当前状态</value></data>
+  <data name="App.MainForm_Designer.CheckTheCurrentConfigurationFirst150" xml:space="preserve"><value>请先检查当前配置</value></data>
+  <data name="App.MainForm_Designer.DefaultProtocols" xml:space="preserve"><value>默认协议</value></data>
+  <data name="App.MainForm_Designer.CheckToEnableDragProtocolNamesTo" xml:space="preserve"><value>拖动协议名称行调整优先级</value></data>
+  <data name="App.MainForm_Designer.PermissionType153" xml:space="preserve"><value>权限类型</value></data>
+  <data name="App.MainForm_Designer.Settings154" xml:space="preserve"><value>设置项</value></data>
+  <data name="App.MainForm_Designer.UserGroup155" xml:space="preserve"><value>用户 / 组</value></data>
+  <data name="App.MainForm_Designer.LocalAccess156" xml:space="preserve"><value>本地访问</value></data>
+  <data name="App.MainForm_Designer.RemoteAccess157" xml:space="preserve"><value>远程访问</value></data>
+  <data name="App.MainForm_Designer.LocalLaunch158" xml:space="preserve"><value>本地启动</value></data>
+  <data name="App.MainForm_Designer.RemoteLaunch159" xml:space="preserve"><value>远程启动</value></data>
+  <data name="App.MainForm_Designer.LocalActivation160" xml:space="preserve"><value>本地激活</value></data>
+  <data name="App.MainForm_Designer.RemoteActivation161" xml:space="preserve"><value>远程激活</value></data>
+  <data name="App.MainForm_Designer.CurrentStatus162" xml:space="preserve"><value>当前状态</value></data>
+  <data name="App.MainForm_Designer.DCOMUserPermissions" xml:space="preserve"><value>DCOM 用户权限</value></data>
+  <data name="App.MainForm_Designer.ClickAPermissionHeaderToSelectClear" xml:space="preserve"><value>点击列头全选或取消，跳过不可用项</value></data>
+  <data name="App.MainForm_Designer.AfterCheckingAndSelectingSettingsYourChange" xml:space="preserve"><value>请先到“配置诊断”点击“开始诊断”。</value></data>
+  <data name="App.Configuration.RepairTitle" xml:space="preserve"><value>环境修复</value></data>
+  <data name="App.Configuration.Select" xml:space="preserve"><value>选择</value></data>
+  <data name="App.Configuration.Item" xml:space="preserve"><value>检查项目</value></data>
+  <data name="App.Configuration.State" xml:space="preserve"><value>当前状态</value></data>
+  <data name="App.Configuration.Action" xml:space="preserve"><value>修复操作</value></data>
+  <data name="App.Configuration.CheckFirst" xml:space="preserve"><value>请先运行配置诊断</value></data>
+  <data name="App.Configuration.CanRepair" xml:space="preserve"><value>发现 {0} 项可修复的问题</value></data>
+  <data name="App.Configuration.NothingToRepair" xml:space="preserve"><value>暂无可自动修复的项目</value></data>
+  <data name="App.Configuration.Service" xml:space="preserve"><value>服务器发现服务（OPCEnum）</value></data>
+  <data name="App.Configuration.RepairComponents" xml:space="preserve"><value>修复核心组件和服务器发现服务</value></data>
+  <data name="App.Configuration.RestoreProtocol" xml:space="preserve"><value>补全默认协议</value></data>
+  <data name="App.Configuration.RepairCount" xml:space="preserve"><value>已选择 {0} 项修复</value></data>
+  <data name="App.Configuration.Unchanged" xml:space="preserve"><value>保持不变</value></data>
+  <data name="App.Configuration.Pending" xml:space="preserve"><value>待选择变更</value></data>
+  <data name="App.Configuration.PlanAction" xml:space="preserve"><value>计划操作</value></data>
+  <data name="App.Configuration.DraftCount" xml:space="preserve"><value>待预览变更共 {0} 项</value></data>
+  <data name="App.Configuration.PreviewCount" xml:space="preserve"><value>本次计划 · {0} 项</value></data>
+  <data name="App.Configuration.PreviewRepairs" xml:space="preserve"><value>已选择环境修复，确认后才执行。</value></data>
+  <data name="App.Configuration.OutsidePlan" xml:space="preserve"><value>{0} 项未列入计划</value></data>
+  <data name="App.Configuration.Edited" xml:space="preserve"><value>已编辑 {0} 项配置</value></data>
+  <data name="App.Configuration.RepairOff" xml:space="preserve"><value>未选择的修复共 {0} 项</value></data>
+  <data name="App.Configuration.NeedsSelection" xml:space="preserve"><value>{0} 项配置待确认</value></data>
+  <data name="App.Configuration.MissingRights" xml:space="preserve"><value>缺少{0}</value></data>
+  <data name="App.Configuration.Manual" xml:space="preserve"><value>需手动处理 {0} 项</value></data>
+  <data name="App.Configuration.Healthy" xml:space="preserve"><value>本次诊断未发现待处理项。</value></data>
+  <data name="App.MainForm_Designer.Changes" xml:space="preserve"><value>本次变更</value></data>
+  <data name="App.MainForm_Designer.ConfirmTheChangesBeforeApplying" xml:space="preserve"><value>执行前确认将要写入的内容</value></data>
+  <data name="App.MainForm_Designer.TestIdentityConfigurationNotCompleted" xml:space="preserve"><value>当前测试身份：尚未完成配置</value></data>
+  <data name="App.MainForm_Designer.EGOrOPCSERVER" xml:space="preserve"><value>例如：192.168.1.10 或 OPC-SERVER</value></data>
+  <data name="App.Connection.TabDefault" xml:space="preserve"><value>{0}（按 Tab 填入）</value></data>
+  <data name="App.MainForm_Designer.EG" xml:space="preserve"><value>例如：{XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX}</value></data>
+  <data name="App.MainForm_Designer.Host" xml:space="preserve"><value>主机</value></data>
+  <data name="App.MainForm_Designer.CLSIDOptional" xml:space="preserve"><value>CLSID（可选）</value></data>
+  <data name="App.MainForm_Designer.RemoteOPCDAServer" xml:space="preserve"><value>远程 OPC DA 服务器</value></data>
+  <data name="App.MainForm_Designer.UsesTheOPCUserFromApplyConfiguration" xml:space="preserve"><value>使用执行配置页的 OPC 用户；ProgID / CLSID 至少填写一项，填写 CLSID 时优先使用 CLSID</value></data>
+  <data name="App.MainForm_Designer.NoConnectionTestHasBeenRun" xml:space="preserve"><value>尚未执行连接测试。</value></data>
+  <data name="App.MainForm_Designer.ConnectionResult" xml:space="preserve"><value>本次连接结果</value></data>
+  <data name="App.MainForm_Designer.LatestConclusionCauseAndSuggestedActionSee" xml:space="preserve"><value>展示最近一次测试的结论、原因及建议；详细过程见下方运行日志</value></data>
+  <data name="App.MainForm_Designer.ClickToSelectOrClearAllApplicable" xml:space="preserve"><value>点击此列表头可全选或取消本列可配置项</value></data>
+  <data name="App.MainForm_WindowLifetime.OpenDComEasy" xml:space="preserve"><value>打开 DComEasy</value></data>
+  <data name="App.MainForm_WindowLifetime.ResetClosePreference" xml:space="preserve"><value>重置关闭时的选择</value></data>
+  <data name="App.MainForm_WindowLifetime.Exit" xml:space="preserve"><value>退出程序</value></data>
+  <data name="App.MainForm_WindowLifetime.CouldNotSaveTheClosePreferenceYou" xml:space="preserve"><value>无法保存关闭偏好，下次仍会询问。&#13;&#10;</value></data>
+  <data name="App.MainForm_WindowLifetime.ClosePreferenceNotSaved" xml:space="preserve"><value>关闭偏好未保存</value></data>
+  <data name="App.MainForm_Workflow.PreparingOperation" xml:space="preserve"><value>准备操作</value></data>
+  <data name="App.MainForm_Workflow.SelectedChangesApplied" xml:space="preserve"><value>本次选择执行成功</value></data>
+  <data name="App.MainForm_Workflow.ConfigurationPartiallyFailed" xml:space="preserve"><value>本次配置未全部成功</value></data>
+  <data name="App.MainForm_Workflow.Plan" xml:space="preserve"><value>计划：{0}</value></data>
+  <data name="App.MainForm_Workflow.Completed" xml:space="preserve"><value>已完成</value></data>
+  <data name="App.MainForm_Workflow.NoChangeVerified" xml:space="preserve"><value>无需更改 / 已复核</value></data>
+  <data name="App.MainForm_Workflow.Failed" xml:space="preserve"><value>失败</value></data>
+  <data name="App.MainForm_Workflow.Skipped" xml:space="preserve"><value>未执行</value></data>
+  <data name="App.MainForm_Workflow.FailedRestored" xml:space="preserve"><value>执行失败，已恢复</value></data>
+  <data name="App.MainForm_Workflow.FailedRestorationAlsoFailed" xml:space="preserve"><value>执行失败，恢复也失败</value></data>
+  <data name="App.MainForm_Workflow.LogReportNotice" xml:space="preserve"><value>日志 / 报告提示：</value></data>
+  <data name="App.MainForm_Workflow.TheOfficialComponentsRequireARestartThe" xml:space="preserve"><value>官方组件要求重启电脑；不会自动重启。 </value></data>
+  <data name="App.MainForm_Workflow.EarlierSuccessfulStepsMayRemainAppliedFix" xml:space="preserve"><value>此前完成的步骤可能仍保留；请按结果修复后重试，不能将失败理解为未修改电脑。</value></data>
+  <data name="App.MainForm_Workflow.ProtocolPriorityChangedSelectedEntriesWillBe" xml:space="preserve"><value>协议优先级已调整；勾选项按列表顺序写入。</value></data>
+  <data name="App.MainForm_Workflow.ExampleOnlyNeverSubmittedAutomatically" xml:space="preserve"><value>；仅为样例，不会自动提交</value></data>
+  <data name="App.MainForm_Workflow.Elapsed" xml:space="preserve"><value>{0} · 已用时 {1} · </value></data>
+  <data name="App.MainForm_Workflow.WindowsInstallerIsStillRunningCheckMSI" xml:space="preserve"><value>Windows Installer 仍在运行，请查看 logs 下 MSI 日志，勿强制结束安装。</value></data>
+  <data name="App.MainForm_Workflow.ThisIsTakingLongerThanExpectedCheck" xml:space="preserve"><value>等待时间较长，请查看运行日志中的当前阶段。</value></data>
+  <data name="App.MainFormPresenter.Warning" xml:space="preserve"><value>警告：{0} {1}</value></data>
+  <data name="App.MainFormPresenter.SavedUserDetailsLoadedPleaseValidate" xml:space="preserve"><value>已加载保存的用户信息，请执行验证。</value></data>
+  <data name="App.MainFormPresenter.LastOPCUsernameLoadedPleaseEnterThe" xml:space="preserve"><value>已加载上次输入的 OPC 用户名，请重新输入密码。</value></data>
+  <data name="App.MainFormPresenter.PreviouslyValidatedOPCCredentialsLoaded" xml:space="preserve"><value>已加载上次验证成功的 OPC 用户凭据。</value></data>
+  <data name="App.MainFormPresenter.ClearUserDetails" xml:space="preserve"><value>确认清除用户信息</value></data>
+  <data name="App.MainFormPresenter.ClearTheCurrentOPCUsernameAndPassword" xml:space="preserve"><value>确定要清空当前 OPC 用户名、密码，以及 Windows 凭据管理器中保存的凭据吗？</value></data>
+  <data name="App.MainFormPresenter.OPCUserDetailsAndSavedCredentialsCleared" xml:space="preserve"><value>已清空 OPC 用户信息和保存的凭据。</value></data>
+  <data name="App.MainFormPresenter.SavedOPCCredentialsCleared" xml:space="preserve"><value>已清除保存的 OPC 用户凭据。</value></data>
+  <data name="App.MainFormPresenter.OPCCredentialsValidated" xml:space="preserve"><value>OPC 用户信息验证成功。</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsAccountStatusAndPassword" xml:space="preserve"><value>OPC 用户 {0} 已存在，账户状态和密码验证通过。</value></data>
+  <data name="App.MainFormPresenter.CreateUser" xml:space="preserve"><value>确认创建用户</value></data>
+  <data name="App.MainFormPresenter.CreateLocalUserExistingUsersPasswordsWill" xml:space="preserve"><value>将在本机创建用户 {0}，不会覆盖已有用户的密码。是否继续？</value></data>
+  <data name="App.MainFormPresenter.OPCUserCreatedAndValidated" xml:space="preserve"><value>OPC 用户创建并验证成功。</value></data>
+  <data name="App.MainFormPresenter.OPCUserCreatedOrValidatedCredentialsSaved" xml:space="preserve"><value>OPC 用户 {0} 已创建或已验证，凭据已保存。</value></data>
+  <data name="App.MainFormPresenter.CheckingSettingsAndPreparingChangesNothingHas" xml:space="preserve"><value>正在检查并生成变更计划，尚未执行配置</value></data>
+  <data name="App.MainFormPresenter.OPCCredentialsValidated224" xml:space="preserve"><value>OPC 用户信息验证成功。</value></data>
+  <data name="App.MainFormPresenter.RequirementsAreAlreadyMetRunFinalVerification" xml:space="preserve"><value>当前设置已与本次配置选择一致。是否执行最终验证？</value></data>
+  <data name="App.MainFormPresenter.IncludesDLLReplacementFilesWillBeBacked" xml:space="preserve"><value>&#13;&#10;&#13;&#10;包含 DLL 替换：确认后先备份再替换并注册。</value></data>
+  <data name="App.MainFormPresenter.OverlappingDenyEntriesExistTheyWillNot" xml:space="preserve"><value>&#13;&#10;&#13;&#10;存在重叠拒绝项：不会删除拒绝项，新增允许权限可能仍受拒绝项限制。</value></data>
+  <data name="App.MainFormPresenter.ConfirmConfigurationPlan" xml:space="preserve"><value>确认配置计划</value></data>
+  <data name="App.MainFormPresenter.ChangePlanConfirmedApplyingConfiguration" xml:space="preserve"><value>已确认变更计划，开始执行配置</value></data>
+  <data name="App.MainFormPresenter.InstallingUpgradingOrRepairingOPCCoreComponents" xml:space="preserve"><value>正在静默安装、升级或修复 OPC DA 核心组件，请稍候……</value></data>
+  <data name="App.MainFormPresenter.CouldNotSaveTheRestartReminderRestart" xml:space="preserve"><value>重启提示状态保存失败，请务必重启电脑后再测试：</value></data>
+  <data name="App.MainFormPresenter.OfficialComponentsInstalledWindowsInstallerRequiresA" xml:space="preserve"><value>官方组件已安装；Windows Installer 要求重启，重启后请重新检查配置。</value></data>
+  <data name="App.MainFormPresenter.SelectedChangesAppliedAndVerifiedDifferencesFrom" xml:space="preserve"><value>本次选择已执行并复核。连接测试可直接执行，每次都会验证指定用户。</value></data>
+  <data name="App.MainFormPresenter.SomeConfigurationStepsFailedCompletedStepsMay" xml:space="preserve"><value>本次配置未全部成功，已完成的步骤可能仍保留，请查看执行结果和当前配置。 </value></data>
+  <data name="App.MainFormPresenter.CouldNotDetermineRestartRequirementsCheckApplication" xml:space="preserve"><value>无法确认重启要求，请检查助手权限：</value></data>
+  <data name="App.MainFormPresenter.DCOMPermissions" xml:space="preserve"><value>DCOM 权限</value></data>
+  <data name="App.MainFormPresenter.ReadOnlyConnectionPreflight" xml:space="preserve"><value>连接前只读预检</value></data>
+  <data name="App.MainFormPresenter.DCOMPermissions239" xml:space="preserve"><value>DCOM 权限</value></data>
+  <data name="App.MainFormPresenter.TheOfficialComponentInstallationRequiresARestart" xml:space="preserve"><value>官方组件安装要求重启电脑，请重启后重新检查。</value></data>
+  <data name="App.MainFormPresenter.LocalPreflightFailed" xml:space="preserve"><value>本机预检未通过：&#13;&#10;</value></data>
+  <data name="App.MainFormPresenter.ThisCheckIsReadOnlyResolveThe" xml:space="preserve"><value>检查只读，不会修改配置。请按检查结果处理缺失项后重试。</value></data>
+  <data name="App.MainFormPresenter.TestingAsTheSpecifiedOPCUserUp" xml:space="preserve"><value>连接 OPC 服务器</value></data>
+  <data name="App.MainFormPresenter.OPCCredentialsValidated244" xml:space="preserve"><value>OPC 用户信息验证成功。</value></data>
+  <data name="App.MainFormPresenter.OPCUser" xml:space="preserve"><value>{0} OPC 用户：{1}</value></data>
+  <data name="App.MainFormPresenter.ThisOPCUserDoesNotExistLocally" xml:space="preserve"><value>本机不存在该 OPC 用户，可在“用户管理”菜单中选择“创建用户”。</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsButThePasswordIs" xml:space="preserve"><value>OPC 用户已存在，但密码错误，请确认密码后重试。</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsButTheAccountIs" xml:space="preserve"><value>OPC 用户已存在，但账户已禁用。</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsButTheAccountIs249" xml:space="preserve"><value>OPC 用户已存在，但账户已锁定。</value></data>
+  <data name="App.MainFormPresenter.OPCUserExistsButTheAccountHas" xml:space="preserve"><value>OPC 用户已存在，但账户已过期。</value></data>
+  <data name="App.MainFormPresenter.TheOPCUserMustChangeTheirPassword" xml:space="preserve"><value>密码已过期或下次登录须修改。</value></data>
+  <data name="App.MainFormPresenter.Warning252" xml:space="preserve"><value>警告：{0} {1}</value></data>
+  <data name="App.MainFormPresenter.PasswordValidationFailedOnlyTheUsernameWas" xml:space="preserve"><value>密码校验失败，已仅保存 OPC 用户名，未保存输入的密码。</value></data>
+  <data name="App.MainFormPresenter.EnterTheOPCUsernameAndPassword" xml:space="preserve"><value>请输入 OPC 用户名和密码。</value></data>
+  <data name="App.Program.OpenAsAdministrator" xml:space="preserve"><value>请使用管理员权限打开本程序。</value></data>
+  <data name="App.SelectableMessageDialog.MessageContent" xml:space="preserve"><value>提示内容</value></data>
+  <data name="App.SelectableMessageDialog.SelectMessageTextAndPressCtrlC" xml:space="preserve"><value>可选择提示文字并使用 Ctrl+C 复制</value></data>
+  <data name="App.SelectableMessageDialog.Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="App.SelectableMessageDialog.Confirm" xml:space="preserve"><value>确定</value></data>
+  <data name="App.SelectableMessageDialog.OK" xml:space="preserve"><value>确定</value></data>
+  <data name="App.Startup.Title" xml:space="preserve"><value>正在启动 DComEasy</value></data>
+  <data name="App.Startup.Initializing" xml:space="preserve"><value>正在初始化应用</value></data>
+  <data name="App.Startup.PreparingWindow" xml:space="preserve"><value>正在准备工作界面</value></data>
+  <data name="App.Startup.Ready" xml:space="preserve"><value>准备就绪</value></data>
+  <data name="App.Startup.Failed" xml:space="preserve"><value>DComEasy 启动失败</value></data>
+  <data name="App.Report.Title" xml:space="preserve"><value>诊断报告</value></data>
+  <data name="App.Report.Principal" xml:space="preserve"><value>用户 / 组</value></data>
+  <data name="App.Report.LocalAccess" xml:space="preserve"><value>本地访问</value></data>
+  <data name="App.Report.RemoteAccess" xml:space="preserve"><value>远程访问</value></data>
+  <data name="App.Report.LocalLaunch" xml:space="preserve"><value>本地启动</value></data>
+  <data name="App.Report.RemoteLaunch" xml:space="preserve"><value>远程启动</value></data>
+  <data name="App.Report.LocalActivation" xml:space="preserve"><value>本地激活</value></data>
+  <data name="App.Report.RemoteActivation" xml:space="preserve"><value>远程激活</value></data>
+  <data name="App.Report.Granted" xml:space="preserve"><value>有权限</value></data>
+  <data name="App.Report.NotGranted" xml:space="preserve"><value>无权限</value></data>
+  <data name="App.Report.Protocols" xml:space="preserve"><value>DCOM 默认协议</value></data>
+  <data name="App.Report.Order" xml:space="preserve"><value>顺序</value></data>
+  <data name="App.Report.Protocol" xml:space="preserve"><value>协议</value></data>
+  <data name="App.Report.Code" xml:space="preserve"><value>协议代码</value></data>
+  <data name="App.Report.Machine" xml:space="preserve"><value>计算机</value></data>
+  <data name="App.Report.Version" xml:space="preserve"><value>软件版本</value></data>
+  <data name="App.Report.InspectedAt" xml:space="preserve"><value>检查时间</value></data>
+  <data name="App.Report.Page" xml:space="preserve"><value>页</value></data>
+  <data name="App.Report.Note" xml:space="preserve"><value>本报告记录本机配置，不证明远程连接通过。“已读取”仅表示取得配置，不代表实际账号已获授权；“未验证”和“读取失败”不计为通过。不含未执行的配置和密码；权限表破折号表示未添加该用户或组。</value></data>
+  <data name="App.Report.Export" xml:space="preserve"><value>导出诊断报告</value></data>
+  <data name="App.Report.Format" xml:space="preserve"><value>文件格式</value></data>
+  <data name="App.Report.Save" xml:space="preserve"><value>导出</value></data>
+  <data name="App.Report.Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="App.Report.Filter" xml:space="preserve"><value>PDF 报告 (*.pdf)|*.pdf|HTML 报告 (*.html)|*.html</value></data>
+  <data name="App.Report.SaveTitle" xml:space="preserve"><value>保存诊断报告</value></data>
+  <data name="App.Report.Saved" xml:space="preserve"><value>诊断报告已保存：{0}</value></data>
+  <data name="App.Report.ExportSucceeded" xml:space="preserve"><value>诊断报告导出成功</value></data>
+  <data name="App.Report.Exporting" xml:space="preserve"><value>正在导出诊断报告</value></data>
+  <data name="App.Report.Failed" xml:space="preserve"><value>导出报告失败</value></data>
+  <data name="App.Report.FormatHint" xml:space="preserve"><value>导出最近一次完成的检查结果。</value></data>
+  <data name="App.Report.ManualCheck" xml:space="preserve"><value>手动检查</value></data>
+  <data name="App.Report.CheckDetails" xml:space="preserve"><value>请查看下方对应检查项的完整说明。</value></data>
+  <data name="App.Report.Method" xml:space="preserve"><value>处理方式</value></data>
+  <data name="App.Connection.Port" xml:space="preserve"><value>检测端口</value></data>
+  <data name="App.Connection.PortHint" xml:space="preserve"><value>用于连接前的 TCP 检测，实际 DCOM 端口由 Windows 协商。</value></data>
+  <data name="App.Network.Title" xml:space="preserve"><value>网络检测</value></data>
+  <data name="App.Network.Menu" xml:space="preserve"><value>网络检测</value></data>
+  <data name="App.Connection.Workspace" xml:space="preserve"><value>连接工作区</value></data>
+  <data name="App.Connection.EmptyTitle" xml:space="preserve"><value>尚未开始连接测试</value></data>
+  <data name="App.Connection.EmptyHint" xml:space="preserve"><value>填写目标主机与 ProgID，点击“测试连接”。</value></data>
+  <data name="App.Network.Idle" xml:space="preserve"><value>检查连接条件与本机防火墙。</value></data>
+  <data name="App.Network.Check" xml:space="preserve"><value>开始检测</value></data>
+  <data name="App.Network.Host" xml:space="preserve"><value>目标主机</value></data>
+  <data name="App.Network.Target" xml:space="preserve"><value>目标网络</value></data>
+  <data name="App.Network.Port" xml:space="preserve"><value>端口</value></data>
+  <data name="App.Network.Protocol" xml:space="preserve"><value>协议</value></data>
+  <data name="App.Network.Profiles" xml:space="preserve"><value>适用网络</value></data>
+  <data name="App.Network.Current" xml:space="preserve"><value>当前网络</value></data>
+  <data name="App.Network.Domain" xml:space="preserve"><value>域网络</value></data>
+  <data name="App.Network.Private" xml:space="preserve"><value>专用网络</value></data>
+  <data name="App.Network.Public" xml:space="preserve"><value>公用网络</value></data>
+  <data name="App.Network.LocalRule" xml:space="preserve"><value>本机防火墙</value></data>
+  <data name="App.Network.Results" xml:space="preserve"><value>检测结果</value></data>
+  <data name="App.Network.Scope" xml:space="preserve"><value>范围</value></data>
+  <data name="App.Network.Item" xml:space="preserve"><value>检查项</value></data>
+  <data name="App.Network.Value" xml:space="preserve"><value>当前结果</value></data>
+  <data name="App.Network.Status" xml:space="preserve"><value>状态</value></data>
+  <data name="App.Network.Detail" xml:space="preserve"><value>说明</value></data>
+  <data name="App.Network.Checking" xml:space="preserve"><value>正在检测网络和 RPC 通信……</value></data>
+  <data name="App.Network.Checked" xml:space="preserve"><value>已完成 {0}、TCP {1} 的检测。</value></data>
+  <data name="App.Network.Passed" xml:space="preserve"><value>通过</value></data>
+  <data name="App.Network.Failed" xml:space="preserve"><value>失败</value></data>
+  <data name="App.Network.Warning" xml:space="preserve"><value>需关注</value></data>
+  <data name="App.Network.Information" xml:space="preserve"><value>信息</value></data>
+  <data name="App.Grid.ResizeHint" xml:space="preserve"><value>上下拖动调整高度，双击恢复默认高度。</value></data>
+  <data name="App.Grid.Copy" xml:space="preserve"><value>复制</value></data>
+  <data name="App.Edit.Undo" xml:space="preserve"><value>撤销</value></data>
+  <data name="App.Edit.Cut" xml:space="preserve"><value>剪切</value></data>
+  <data name="App.Edit.Paste" xml:space="preserve"><value>粘贴</value></data>
+  <data name="App.Edit.Delete" xml:space="preserve"><value>删除</value></data>
+  <data name="App.Edit.ClipboardBusy" xml:space="preserve"><value>剪贴板正被占用，请重试。</value></data>
+  <data name="App.Grid.SelectAll" xml:space="preserve"><value>全选</value></data>
+  <data name="App.Grid.ClipboardBusy" xml:space="preserve"><value>剪贴板正被占用，请重试复制。</value></data>
+  <data name="App.Network.TargetHint" xml:space="preserve"><value>检测目标主机的 Ping、TCP 和 RPC 通信。</value></data>
+  <data name="App.Network.LocalPortRule" xml:space="preserve"><value>本机防火墙</value></data>
+  <data name="App.Network.EmptyState" xml:space="preserve"><value>输入对方 IP，点“开始检测”。填入 OPC 服务器后可自动检测动态端口。</value></data>
+  <data name="App.Network.Connection" xml:space="preserve"><value>连接检测</value></data>
+  <data name="App.Sidebar.ProcessArchitecture" xml:space="preserve"><value>{0} 位应用程序</value></data>
+  <data name="App.Nodes.Title" xml:space="preserve">
+    <value>OPC 节点</value>
+  </data>
+  <data name="App.Nodes.Search" xml:space="preserve">
+    <value>筛选已加载节点，或输入完整 ItemID 查询</value>
+  </data>
+  <data name="App.Nodes.Refresh" xml:space="preserve">
+    <value>刷新节点</value>
+  </data>
+  <data name="App.Nodes.Read" xml:space="preserve">
+    <value>读取选中</value>
+  </data>
+  <data name="App.Nodes.Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="App.Nodes.ItemId" xml:space="preserve">
+    <value>ItemID</value>
+  </data>
+  <data name="App.Nodes.Value" xml:space="preserve">
+    <value>当前值</value>
+  </data>
+  <data name="App.Nodes.Quality" xml:space="preserve">
+    <value>质量</value>
+  </data>
+  <data name="App.Nodes.Timestamp" xml:space="preserve">
+    <value>服务器时间戳</value>
+  </data>
+  <data name="App.Nodes.Copy" xml:space="preserve">
+    <value>复制 ItemID</value>
+  </data>
+  <data name="App.Nodes.Empty" xml:space="preserve">
+    <value>连接后显示第一层；点击目录加载下级，也可在上方查询完整 ItemID。</value>
+  </data>
+  <data name="App.Nodes.Reading" xml:space="preserve">
+    <value>正在读取所选节点的当前值…</value>
+  </data>
+  <data name="App.Nodes.Browsing" xml:space="preserve">
+    <value>正在加载当前目录…</value>
+  </data>
+  <data name="App.Nodes.NoResult" xml:space="preserve">
+    <value>未返回节点结果，连接测试结果已保留。</value>
+  </data>
+  <data name="App.Nodes.Cancelled" xml:space="preserve">
+    <value>节点操作已取消，连接测试结果已保留。</value>
+  </data>
+  <data name="App.Nodes.ReadDone" xml:space="preserve">
+    <value>已按设备读取方式读取一次，质量与时间戳由服务器返回。再次点击可刷新。</value>
+  </data>
+  <data name="App.Nodes.Partial" xml:space="preserve">
+    <value>当前目录已获取 {0} 个节点；达到数量、大小或时间限制，列表尚不完整。</value>
+  </data>
+  <data name="App.Nodes.Count" xml:space="preserve">
+    <value>已加载 {0} 个节点；展开目录查询下级，右键添加点到监控。</value>
+  </data>
+  <data name="App.Nodes.Good" xml:space="preserve">
+    <value>良好</value>
+  </data>
+  <data name="App.Nodes.Uncertain" xml:space="preserve">
+    <value>不确定</value>
+  </data>
+  <data name="App.Nodes.Bad" xml:space="preserve">
+    <value>不良</value>
+  </data>
+  <data name="App.Nodes.Property" xml:space="preserve">
+    <value>属性</value>
+  </data>
+  <data name="App.Nodes.Content" xml:space="preserve">
+    <value>内容</value>
+  </data>
+  <data name="App.Nodes.Query" xml:space="preserve"><value>查询点名</value></data>
+  <data name="App.Nodes.Expand" xml:space="preserve"><value>展开以加载下级</value></data>
+  <data name="App.Nodes.Interval" xml:space="preserve"><value>刷新间隔</value></data>
+  <data name="App.Monitor.Value" xml:space="preserve"><value>当前值</value></data>
+  <data name="App.Monitor.Interval" xml:space="preserve"><value>刷新间隔</value></data>
+  <data name="App.Nodes.Seconds" xml:space="preserve"><value>{0} 秒</value></data>
+  <data name="App.Nodes.RefreshOff" xml:space="preserve"><value>关闭</value></data>
+  <data name="App.Nodes.Inherit" xml:space="preserve"><value>继承父节点</value></data>
+  <data name="App.Nodes.CustomInterval" xml:space="preserve"><value>自定义…</value></data>
+  <data name="App.Nodes.IntervalRange" xml:space="preserve"><value>刷新间隔：1–3600 秒。</value></data>
+  <data name="App.Nodes.IntervalHint" xml:space="preserve"><value>在右侧选择监控点，右键设置单点或批量刷新间隔。</value></data>
+  <data name="App.Nodes.ReadError" xml:space="preserve"><value>读取错误</value></data>
+  <data name="App.Nodes.AutoUpdated" xml:space="preserve"><value>定时刷新已完成，各点位分别保留值、质量、时间戳或读取错误。</value></data>
+  <data name="App.Nodes.Name" xml:space="preserve"><value>节点名称</value></data>
+  <data name="App.History.Title" xml:space="preserve"><value>连接历史</value></data>
+  <data name="App.Connection.Parameters" xml:space="preserve"><value>连接参数</value></data>
+  <data name="App.Connection.ExecutionInfo" xml:space="preserve"><value>执行信息</value></data>
+  <data name="App.Connection.NetworkChecks" xml:space="preserve"><value>网络检查</value></data>
+  <data name="App.Connection.Recommendations" xml:space="preserve"><value>处理建议</value></data>
+  <data name="App.Connection.OriginalError" xml:space="preserve"><value>原始错误</value></data>
+  <data name="App.Connection.ViewSteps" xml:space="preserve"><value>查看解决步骤</value></data>
+  <data name="App.History.Time" xml:space="preserve"><value>测试时间</value></data>
+  <data name="App.History.Host" xml:space="preserve"><value>主机</value></data>
+  <data name="App.History.Server" xml:space="preserve"><value>OPC 服务器</value></data>
+  <data name="App.History.Result" xml:space="preserve"><value>结果</value></data>
+  <data name="App.History.Success" xml:space="preserve"><value>成功</value></data>
+  <data name="App.History.Failure" xml:space="preserve"><value>失败 / 未完成</value></data>
+  <data name="App.History.Port" xml:space="preserve"><value>端口</value></data>
+  <data name="App.History.User" xml:space="preserve"><value>测试用户</value></data>
+  <data name="App.History.LoadFailed" xml:space="preserve"><value>读取连接历史失败：{0}</value></data>
+  <data name="App.History.SaveFailed" xml:space="preserve"><value>保存连接历史失败，本次结果仍可在当前会话中查看：{0}</value></data>
+  <data name="App.Monitor.Title" xml:space="preserve"><value>监控列表</value></data>
+  <data name="App.Monitor.Item" xml:space="preserve"><value>监控点名</value></data>
+  <data name="App.Monitor.Add" xml:space="preserve"><value>添加到监控</value></data>
+  <data name="App.Monitor.AddLoaded" xml:space="preserve"><value>添加已加载点到监控</value></data>
+  <data name="App.Monitor.Remove" xml:space="preserve"><value>移除选中监控</value></data>
+  <data name="App.Monitor.Hint" xml:space="preserve"><value>在右侧选择监控点，右键设置单点或批量刷新间隔。</value></data>
+  <data name="App.History.Restore" xml:space="preserve"><value>回填连接参数</value></data>
+  <data name="App.History.Delete" xml:space="preserve"><value>删除这条记录</value></data>
+  <data name="App.History.DeleteFailed" xml:space="preserve"><value>删除连接历史失败：{0}</value></data>
+  <data name="App.Monitor.Stop" xml:space="preserve"><value>停止监控</value></data>
+  <data name="App.Monitor.ReadOnce" xml:space="preserve"><value>读取一次</value></data>
+  <data name="App.Nodes.BrowseHelp" xml:space="preserve"><value>展开目录查询下级，右键添加点到监控。也可在上方输入完整 ItemID 查询。</value></data>
+  <data name="App.Copy.FullMessage" xml:space="preserve"><value>查看完整信息</value></data>
+  <data name="App.Monitor.CheckAll" xml:space="preserve"><value>全选 / 取消全选监控点</value></data>
+  <data name="App.Probe.CleanupCode" xml:space="preserve"><value>清理阶段附加错误：{0}</value></data>
+  <data name="App.Probe.ExecutionContext" xml:space="preserve"><value>测试编号：{0}
+开始时间：{1}
+结束时间：{2}
+客户端：{3}
+本机执行账户：{4}
+本机 SID：{5}
+探测进程 PID：{6}
+激活路径：{7}
+本机身份不代表远端实际识别的身份。</value></data>
+  <data name="App.Nodes.ProbeFailureDetails" xml:space="preserve"><value>{0}
+阶段：{1}
+代码：{2}
+原始错误：{3}
+建议：{4}
+清理阶段附加错误：{6}
+{5}</value></data>
+  <data name="App.Nodes.TransportFailureDetails" xml:space="preserve"><value>阶段：{0}
+代码：{1}
+{2}</value></data>
+  <data name="App.Configuration.ClearCredentials" xml:space="preserve"><value>清除凭据</value></data>
+  <data name="App.Configuration.AutoValidatePending" xml:space="preserve"><value>填写完成后将自动验证 OPC 用户。</value></data>
+  <data name="App.Configuration.AutoValidating" xml:space="preserve"><value>正在验证 OPC 用户…</value></data>
+  <data name="App.Configuration.AutoValidationRetryHint" xml:space="preserve"><value>用户验证状态；点击或按 Enter 重新验证</value></data>
+  <data name="App.Configuration.UserActions" xml:space="preserve"><value>用户管理 ▾</value></data>
+  <data name="App.Configuration.DeleteLocalAccount" xml:space="preserve"><value>删除本地账户…</value></data>
+  <data name="App.Configuration.UserActionsDescription" xml:space="preserve"><value>打开菜单，创建本地 OPC 用户、删除 DComEasy 账户或清除保存的凭据</value></data>
+  <data name="App.MainFormPresenter.DeleteUserNameRequired" xml:space="preserve"><value>请先填写要删除的本地用户名。</value></data>
+  <data name="App.MainFormPresenter.DeleteLocalUser" xml:space="preserve"><value>确认删除本地账户</value></data>
+  <data name="App.MainFormPresenter.DeleteLocalUserWarning" xml:space="preserve"><value>Windows 本地账户：{0}&#13;&#10;SID：{1}&#13;&#10;&#13;&#10;删除后重建同名账户会产生新的 SID，原有 DCOM 权限和文件访问可能失效。&#13;&#10;此操作不可撤销。确定删除吗？</value></data>
+  <data name="App.MainFormPresenter.LocalUserDeletedCanCreate" xml:space="preserve"><value>本地账户已删除，可在“用户管理”菜单中选择“创建用户”重新创建。</value></data>
+  <data name="App.MainFormPresenter.LocalUserDeleted" xml:space="preserve"><value>已删除本地账户 {0}。</value></data>
+  <data name="App.Inspection.Conclusion" xml:space="preserve"><value>诊断结论</value></data>
+  <data name="App.Inspection.PendingConclusion" xml:space="preserve"><value>尚未开始诊断</value></data>
+  <data name="App.Inspection.SuggestedActions" xml:space="preserve"><value>建议操作</value></data>
+  <data name="App.Inspection.SuggestedActionsBody" xml:space="preserve"><value>1. 点击异常行的蓝色处理建议，查看步骤。&#10;2. 权限异常时，查看下方“DCOM 角色权限”。&#10;3. 处理后点“开始诊断”复查。</value></data>
+  <data name="App.Inspection.QuickHelp" xml:space="preserve"><value>快速帮助</value></data>
+  <data name="App.Inspection.QuickHelpBody" xml:space="preserve"><value>• 什么是 DCOM 权限？&#10;• 如何配置 OPC 远程访问？&#10;• 常见问题与解决方法</value></data>
+  <data name="App.Inspection.Help.Back" xml:space="preserve"><value>返回</value></data>
+  <data name="App.Inspection.Help.Title" xml:space="preserve"><value>帮助与排障</value></data>
+  <data name="App.Inspection.Help.Topic1" xml:space="preserve"><value>什么是 DCOM 权限？</value></data>
+  <data name="App.Inspection.Help.Topic1.Introduction" xml:space="preserve"><value>DCOM 权限决定哪些用户能够访问、启动和激活 OPC DA 服务器。</value></data>
+  <data name="App.Inspection.Help.Topic1.Steps" xml:space="preserve"><value>1. 先运行配置诊断，确认缺失的访问、启动或激活权限。&#10;&#10;2. 核对 OPC 用户或用户组，排除无关账户。&#10;&#10;3. 预览配置规则，确认变更内容后再执行。</value></data>
+  <data name="App.Inspection.Help.Topic1.Reference" xml:space="preserve"><value>dcomcnfg</value></data>
+  <data name="App.Inspection.Help.Topic2" xml:space="preserve"><value>如何配置 OPC 远程访问？</value></data>
+  <data name="App.Inspection.Help.Topic2.Introduction" xml:space="preserve"><value>远程 OPC DA 访问需要同时满足 DCOM 权限、身份验证和防火墙要求。</value></data>
+  <data name="App.Inspection.Help.Topic2.Steps" xml:space="preserve"><value>1. 打开组件服务&#10;在 Windows 中运行“dcomcnfg”，定位 DCOM 配置。&#10;&#10;2. 配置 DCOM 权限&#10;为目标 OPC 服务器设置远程访问、启动和激活权限。&#10;&#10;3. 放行网络端口&#10;允许 TCP 135 及服务器所需端口，然后运行连接测试。</value></data>
+  <data name="App.Inspection.Help.Topic2.Reference" xml:space="preserve"><value>组件服务 &gt; 计算机 &gt; 我的电脑 &gt; DCOM 配置</value></data>
+  <data name="App.Inspection.Help.Topic3" xml:space="preserve"><value>常见问题与解决方法</value></data>
+  <data name="App.Inspection.Help.Topic3.Expiry.Question" xml:space="preserve"><value>为什么 OPC 密码还会过期？</value></data>
+  <data name="App.Inspection.Help.Topic3.Expiry.Answer" xml:space="preserve"><value>账户和密码的有效期相互独立。新版只为新用户设置“密码永不过期”，升级会保留旧设置。若 Windows 要求下次登录改密，请先修改密码。</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Question" xml:space="preserve"><value>怎样保留原账户和权限？</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Answer" xml:space="preserve"><value>旧版账户密码已到期且策略允许时，可将密码设为永不过期，保留原密码和权限。</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.OpenFolder" xml:space="preserve"><value>打开安装目录</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Shell" xml:space="preserve"><value>在资源管理器按 Alt + D 选中地址栏。&#10;输入 powershell，按 Enter 即可在当前目录打开 PowerShell。</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Copy" xml:space="preserve"><value>一键复制修复命令</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Copied" xml:space="preserve"><value>已复制修复命令</value></data>
+  <data name="App.Inspection.Help.Topic3.Repair.Run" xml:space="preserve"><value>在 PowerShell 中按 Ctrl + V 粘贴，再按 Enter。按提示确认管理员权限，在新窗口输入原账户名。修复后，点击“执行配置”中的状态图标重新验证。&#10;命令已含 -Apply，去掉后仅检查。</value></data>
+  <data name="App.Inspection.Help.Topic3.Recreate.Question" xml:space="preserve"><value>可以同名重建吗？</value></data>
+  <data name="App.Inspection.Help.Topic3.Recreate.Answer" xml:space="preserve"><value>可以。即使用户名相同，重建后 SID 也会变化。请复查 DCOM 和文件权限。</value></data>
+  <data name="App.Inspection.Help.Topic3.Connection.Question" xml:space="preserve"><value>连接失败时先检查什么？</value></data>
+  <data name="App.Inspection.Help.Topic3.Connection.Answer" xml:space="preserve"><value>先处理诊断中的红色和黄色项目。预览并执行配置后，再次诊断。连接测试和节点浏览成功后，再启用定时刷新。</value></data>
+  <data name="App.Inspection.Help.Topic3.Reference" xml:space="preserve"><value>执行配置 → 用户管理</value></data>
+  <data name="App.Inspection.Help.Reference" xml:space="preserve"><value>配置路径</value></data>
+  <data name="App.Inspection.Help.OpenConfiguration" xml:space="preserve"><value>前往执行配置</value></data>
+  <data name="App.Inspection.PermissionGroup" xml:space="preserve"><value>{0}</value></data>
+  <data name="App.Inspection.Explanation" xml:space="preserve"><value>诊断说明</value></data>
+  <data name="App.Inspection.ExplanationBody" xml:space="preserve"><value>仅检测，不修改设置。</value></data>
+  <data name="App.Inspection.LegendConfiguredTitle" xml:space="preserve"><value>已配置</value></data>
+  <data name="App.Inspection.LegendReviewTitle" xml:space="preserve"><value>复核</value></data>
+  <data name="App.Inspection.LegendInformationTitle" xml:space="preserve"><value>信息</value></data>
+  <data name="App.Inspection.LegendConfigured" xml:space="preserve"><value>推荐配置</value></data>
+  <data name="App.Inspection.LegendReview" xml:space="preserve"><value>需检查</value></data>
+  <data name="App.Inspection.LegendInformation" xml:space="preserve"><value>不阻断</value></data>
+  <data name="App.Inspection.LegendUnset" xml:space="preserve"><value>未配置</value></data>
+  <data name="App.Inspection.Unset" xml:space="preserve"><value>未设置</value></data>
+  <data name="App.Inspection.Information" xml:space="preserve"><value>读取／信息</value></data>
+  <data name="App.Inspection.Required" xml:space="preserve"><value>需处理</value></data>
+  <data name="App.Inspection.EnvironmentHealthy" xml:space="preserve"><value>本机检查未发现失败项</value></data>
+  <data name="App.Inspection.EnvironmentHealthyHint" xml:space="preserve"><value>远程访问仍须从客户端验证。</value></data>
+  <data name="App.Inspection.EnvironmentNeedsAttention" xml:space="preserve"><value>当前环境需要处理</value></data>
+  <data name="App.Inspection.EnvironmentNeedsAttentionHint" xml:space="preserve"><value>请按检查结果处理异常项后重试。</value></data>
+  <data name="App.Inspection.TotalLabel" xml:space="preserve"><value>总项数</value></data>
+  <data name="App.Connection.Summary" xml:space="preserve"><value>连接结果摘要</value></data>
+  <data name="App.Connection.Log" xml:space="preserve"><value>连接日志</value></data>
+  <data name="App.Monitor.Clear" xml:space="preserve"><value>清空</value></data>
+  <data name="App.Network.Suggestion" xml:space="preserve"><value>建议处理</value></data>
+  <data name="App.Network.SuggestionBody" xml:space="preserve"><value>优先处理“失败”和“需关注”项目；添加本机防火墙规则前，请先确认目标服务已启动并监听对应端口。</value></data>
+  <data name="App.Network.Suggestion1" xml:space="preserve"><value>核对目标&#13;&#10;填写 IP 和 OPC 服务器，端口保留 135。</value></data>
+  <data name="App.Network.Suggestion2" xml:space="preserve"><value>查看处理步骤&#13;&#10;点击“说明”列的蓝色链接。</value></data>
+  <data name="App.Network.Suggestion3" xml:space="preserve"><value>重新检测&#13;&#10;处理后点右上角“开始检测”。</value></data>
+  <data name="App.Protocol.Description" xml:space="preserve"><value>说明</value></data>
+  <data name="App.Protocol.CommunicationDescription" xml:space="preserve"><value>用于 DCOM 远程过程调用通信</value></data>
+  <data name="App.Configuration.ConfirmTitle" xml:space="preserve"><value>执行前请确认将要写入的内容</value></data>
+  <data name="App.Network.Operation" xml:space="preserve"><value>操作</value></data>
+  <data name="App.Connection.ConnectionStatus" xml:space="preserve"><value>连接状态</value></data>
+  <data name="App.Connection.LoadedNodes" xml:space="preserve"><value>已加载节点数</value></data>
+  <data name="App.Connection.Accessible" xml:space="preserve"><value>可访问</value></data>
+  <data name="App.Connection.Elapsed" xml:space="preserve"><value>耗时</value></data>
+  <data name="App.Connection.NotTested" xml:space="preserve"><value>尚未测试</value></data>
+  <data name="App.Connection.Succeeded" xml:space="preserve"><value>连接成功</value></data>
+  <data name="App.Connection.Failed" xml:space="preserve"><value>连接失败</value></data>
+  <data name="App.Connection.BrowseFailed" xml:space="preserve"><value>目录加载失败</value></data>
+  <data name="App.Connection.ReadFailed" xml:space="preserve"><value>点位读取失败</value></data>
+  <data name="App.Connection.Normal" xml:space="preserve"><value>正常</value></data>
+  <data name="App.Connection.Unavailable" xml:space="preserve"><value>不可用</value></data>
+  <data name="App.Inspection.BasicOverview" xml:space="preserve"><value>基础配置概览</value></data>
+  <data name="App.Inspection.ExportReport" xml:space="preserve"><value>导出报告</value></data>
+  <data name="App.Configuration.AuthKeepHint" xml:space="preserve"><value>不修改系统现有配置</value></data>
+  <data name="App.Configuration.AuthNoneHint" xml:space="preserve"><value>不推荐，存在安全风险</value></data>
+  <data name="App.Configuration.AuthConnectHint" xml:space="preserve"><value>提供基本身份验证</value></data>
+  <data name="App.Configuration.AuthCallHint" xml:space="preserve"><value>每次调用时验证身份</value></data>
+  <data name="App.Configuration.CurrentAuthentication" xml:space="preserve"><value>当前值　{0}</value></data>
+  <data name="App.Configuration.AuthPacketHint" xml:space="preserve"><value>更高的安全性</value></data>
+  <data name="App.Configuration.AuthIntegrityHint" xml:space="preserve"><value>防止数据被篡改</value></data>
+  <data name="App.Configuration.AuthPrivacyHint" xml:space="preserve"><value>最高安全级别</value></data>
+  <data name="App.Connection.ClearLog" xml:space="preserve"><value>清空日志</value></data>
+  <data name="App.Nodes.BrowseTitle" xml:space="preserve"><value>OPC 节点浏览</value></data>
+  <data name="App.Network.CompletedDetail" xml:space="preserve"><value>已完成 {0} 项检查，其中 {1} 项通过，{2} 项需关注。</value></data>
+  <data name="App.Network.CheckedAt" xml:space="preserve"><value>检测时间：{0}</value></data>
+  <data name="App.Network.ElapsedTime" xml:space="preserve"><value>耗时：{0} 秒</value></data>
+  <data name="App.Contact.Title" xml:space="preserve"><value>联系开发者</value></data>
+  <data name="App.Contact.Menu" xml:space="preserve"><value>联系开发者</value></data>
+  <data name="App.Contact.StarHint" xml:space="preserve"><value>如果 DComEasy 帮到了你，欢迎点个 Star。你的支持对我很重要！</value></data>
+  <data name="App.Contact.Body" xml:space="preserve"><value>GitHub: https://github.com/Todayos/DComEasy&#10;{0}&#10;&#10;邮箱: wangzd1618@gmail.com</value></data>
+  <data name="App.Discovery.Action" xml:space="preserve"><value>发现 OPC DA 服务器</value></data>
+  <data name="App.Discovery.SelectAction" xml:space="preserve"><value>选择已发现的服务器</value></data>
+  <data name="App.Discovery.Button" xml:space="preserve"><value>发现服务器</value></data>
+  <data name="App.Discovery.InProgress" xml:space="preserve"><value>正在使用 OPC 测试账户发现 OPC DA Server</value></data>
+  <data name="App.Discovery.Empty" xml:space="preserve"><value>未发现已注册的 OPC DA Server</value></data>
+  <data name="App.Discovery.Completed" xml:space="preserve"><value>发现完成：共 {0} 个 OPC DA Server，耗时 {1} 秒。</value></data>
+  <data name="App.Discovery.ServerLog" xml:space="preserve"><value>发现服务器：{0}；ProgID={1}；CLSID={2}；注册类别={3}</value></data>
+  <data name="App.Discovery.IssueLog" xml:space="preserve"><value>发现部分失败：类别={0}；代码={1}；详情={2}</value></data>
+  <data name="App.Discovery.VerifiedInterfaces" xml:space="preserve"><value>连接成功，已验证接口：{0}</value></data>
+  <data name="App.Discovery.Unavailable" xml:space="preserve"><value>OPC DA Server 发现组件不可用。</value></data>
+  <data name="App.Template.CreateImportedUserTitle" xml:space="preserve"><value>创建导入配置用户</value></data>
+  <data name="App.Template.CreateImportedUserMessage" xml:space="preserve"><value>本机不存在用户“{0}”。是否先创建该用户以生成准确预览？即使之后取消或配置失败，该账户也会保留。</value></data>
+  <data name="App.Template.ImportedDraftReady" xml:space="preserve"><value>已导入 DComEasy {0} 创建于 {1} 的配置草稿。请检查内容并预览变更后再执行。</value></data>
+  <data name="App.Template.Menu" xml:space="preserve"><value>配置模板</value></data>
+  <data name="App.Template.MenuHint" xml:space="preserve"><value>导入配置模板或导出当前页面配置</value></data>
+  <data name="App.Template.ImportHeading" xml:space="preserve"><value>使用已有模板</value></data>
+  <data name="App.Template.ExportHeading" xml:space="preserve"><value>保存当前配置</value></data>
+  <data name="App.Template.IncludePassword" xml:space="preserve"><value>本次导出包含 OPC 密码</value></data>
+  <data name="App.Template.PasswordWarning" xml:space="preserve"><value>密码将以明文保存。能读取文件的人都能看到密码。</value></data>
+  <data name="App.Template.CredentialNote" xml:space="preserve"><value>默认只保存用户名，不保存密码。</value></data>
+  <data name="App.Template.ImportAction" xml:space="preserve"><value>导入配置</value></data>
+  <data name="App.Template.ExportAction" xml:space="preserve"><value>导出配置</value></data>
+  <data name="App.Template.ImportTitle" xml:space="preserve"><value>导入 JSON 配置</value></data>
+  <data name="App.Template.ExportTitle" xml:space="preserve"><value>导出 JSON 配置</value></data>
+  <data name="App.Template.ImportHint" xml:space="preserve"><value>仅回填草稿。文件未包含密码时，原密码将清空。</value></data>
+  <data name="App.Template.ExportHint" xml:space="preserve"><value>将用户名、协议、权限和修复选项保存为明文 JSON（.dc）。</value></data>
+  <data name="App.Template.FileFilter" xml:space="preserve"><value>DComEasy 配置文件（*.dc）</value></data>
+  <data name="App.Template.ExportSucceeded" xml:space="preserve"><value>配置已导出到 {0}</value></data>
+  <data name="App.Template.ImportSucceeded" xml:space="preserve"><value>已从 {0} 导入配置草稿。</value></data>
+  <data name="App.Monitoring.Menu" xml:space="preserve"><value>监测任务</value></data>
+  <data name="App.Monitoring.New" xml:space="preserve"><value>新建任务</value></data>
+  <data name="App.Monitoring.Trend" xml:space="preserve"><value>查看点位趋势</value></data>
+  <data name="App.Monitoring.Start" xml:space="preserve"><value>开始检测</value></data>
+  <data name="App.Monitoring.Stop" xml:space="preserve"><value>停止检测</value></data>
+  <data name="App.Monitoring.Add" xml:space="preserve"><value>添加到监测任务…</value></data>
+  <data name="App.Monitoring.ErrorTitle" xml:space="preserve"><value>监测任务</value></data>
+  <data name="App.Monitoring.NoData" xml:space="preserve"><value>暂无采样数据</value></data>
+  <data name="App.Monitoring.Collection.Waiting" xml:space="preserve"><value>等待采集</value></data>
+  <data name="App.Monitoring.Collection.Starting" xml:space="preserve"><value>正在启动</value></data>
+  <data name="App.Monitoring.Collection.Collecting" xml:space="preserve"><value>采集中</value></data>
+  <data name="App.Monitoring.Collection.Faulted" xml:space="preserve"><value>异常</value></data>
+  <data name="App.Monitoring.Detection.NotStarted" xml:space="preserve"><value>未启动</value></data>
+  <data name="App.Monitoring.Detection.Detecting" xml:space="preserve"><value>检测中</value></data>
+  <data name="App.Monitoring.Detection.CollectingPostTrigger" xml:space="preserve"><value>收集触发后数据</value></data>
+  <data name="App.Monitoring.Detection.Stopped" xml:space="preserve"><value>已停止</value></data>
+  <data name="App.Probe.Stage.Identity" xml:space="preserve"><value>验证账户</value></data>
+  <data name="App.Probe.Stage.NameResolution" xml:space="preserve"><value>解析主机名</value></data>
+  <data name="App.Probe.Stage.RpcEndpoint" xml:space="preserve"><value>连接 RPC 端点</value></data>
+  <data name="App.Probe.Stage.ClassResolution" xml:space="preserve"><value>解析 OPC 服务器标识</value></data>
+  <data name="App.Probe.Stage.DcomActivation" xml:space="preserve"><value>激活 DCOM 组件</value></data>
+  <data name="App.Probe.Stage.ServerStatus" xml:space="preserve"><value>查询 OPC 服务器状态</value></data>
+  <data name="App.Probe.Stage.Cleanup" xml:space="preserve"><value>释放连接</value></data>
+  <data name="App.Probe.Stage.LocalAutomation" xml:space="preserve"><value>加载本机 OPC 组件</value></data>
+  <data name="App.Probe.Stage.Timeout" xml:space="preserve"><value>等待超时</value></data>
+  <data name="App.Probe.TimeoutElapsed" xml:space="preserve"><value>{0}&#13;&#10;耗时：{1} 秒</value></data>
+  <data name="App.Probe.Stage.ServerDiscovery" xml:space="preserve"><value>通过 OPCEnum 查找服务器</value></data>
+  <data name="App.Connection.UnknownFailureAction" xml:space="preserve"><value>请根据本次失败阶段和错误码核对目标服务器的事件日志。</value></data>
+  <data name="App.Inspection.Read" xml:space="preserve"><value>已读取</value></data>
+  <data name="App.Inspection.Unverified" xml:space="preserve"><value>未验证</value></data>
+  <data name="App.Inspection.ReadFailed" xml:space="preserve"><value>读取失败</value></data>
+
+
+
+
+
+
+
+  <data name="App.Inspection.HasUnverified" xml:space="preserve"><value>存在待核实项目</value></data>
+
+  <data name="App.Inspection.EvidenceDetailHint" xml:space="preserve"><value>双击OPCEnum 行可查看、复制完整详情。</value></data>
+  <data name="App.Inspection.ReferenceLink" xml:space="preserve"><value>排查资料</value></data>
+  <data name="App.Inspection.ConfigReference" xml:space="preserve"><value>配置资料（不计入检测结论）</value></data>
+
+  <data name="App.Inspection.ReferenceHint" xml:space="preserve"><value>以下为排查资料。注册表配置不代表远端账号实际权限。此处不自动修改配置。</value></data>
+  <data name="App.Progress.Testing" xml:space="preserve"><value>正在测试连接</value></data>
+  <data name="App.Progress.Configuring" xml:space="preserve"><value>正在执行配置</value></data>
+  <data name="App.Progress.Credentials" xml:space="preserve"><value>验证 OPC 用户</value></data>
+  <data name="App.Progress.Connect" xml:space="preserve"><value>连接 OPC 服务器</value></data>
+  <data name="App.Progress.Browse" xml:space="preserve"><value>浏览节点</value></data>
+  <data name="App.Progress.Prepare" xml:space="preserve"><value>核对配置和用户</value></data>
+  <data name="App.Progress.Apply" xml:space="preserve"><value>应用变更</value></data>
+  <data name="App.Progress.Verify" xml:space="preserve"><value>复查配置</value></data>
+  <data name="App.Progress.Done" xml:space="preserve"><value>已完成</value></data>
+  <data name="App.Progress.Waiting" xml:space="preserve"><value>待执行</value></data>
+  <data name="App.Progress.Running" xml:space="preserve"><value>进行中</value></data>
+  <data name="App.Progress.Skipped" xml:space="preserve"><value>未执行</value></data>
+  <data name="App.Progress.Timeout" xml:space="preserve"><value>操作超时</value></data>
+  <data name="App.Progress.ProbeTimeout" xml:space="preserve"><value>连接测试超时，已停止等待。最后阶段为“{0}”，未收到错误码。</value></data>
+  <data name="App.Progress.ApplyTimeout" xml:space="preserve"><value>“{0}”超时，已停止后续步骤。请重新诊断，核对已生效的变更。</value></data>
+  <data name="App.Progress.CancelTest" xml:space="preserve"><value>取消测试</value></data>
+  <data name="App.Progress.Cancelled" xml:space="preserve"><value>已取消</value></data>
+  <data name="App.Progress.TestCancelled" xml:space="preserve"><value>连接测试已取消。&#13;&#10;取消时的阶段：{0}&#13;&#10;耗时：{1} 秒</value></data>
+  <data name="App.Network.CancelCheck" xml:space="preserve"><value>取消检测</value></data>
+  <data name="App.Network.Cancelled" xml:space="preserve"><value>网络检测已取消。</value></data>
+  <data name="App.Progress.ApplyingButton" xml:space="preserve"><value>执行中…</value></data>
+  <data name="App.Progress.Seconds" xml:space="preserve"><value>{0} 秒</value></data>
+  <data name="App.Progress.Retest" xml:space="preserve"><value>在“网络检测”中填写目标主机，点“开始检测”。通信正常后再测试连接。</value></data>
+  <data name="App.Network.Unverified" xml:space="preserve"><value>未确认</value></data>
+  <data name="App.Network.OpcServer" xml:space="preserve"><value>OPC 服务器</value></data>
+  <data name="App.Network.ServerHint" xml:space="preserve"><value>填 ProgID 或 CLSID 检测 OPC</value></data>
+  <data name="App.Network.CheckOpc" xml:space="preserve"><value>正在验证 OPCEnum 和 OPC 服务器的动态端口…</value></data>
+  <data name="App.Network.PortsOK" xml:space="preserve"><value>OPCEnum 和 OPC 服务器通信正常</value></data>
+  <data name="App.Network.PortsFailed" xml:space="preserve"><value>{0}检测失败</value></data>
+  <data name="App.Network.PortsPartial" xml:space="preserve"><value>基础 RPC 正常，OPC 检测未完成</value></data>
+  <data name="App.Firewall.Local" xml:space="preserve"><value>本机 IP</value></data>
+  <data name="App.Firewall.Clients" xml:space="preserve"><value>OPC 客户端</value></data>
+  <data name="App.Firewall.Custom" xml:space="preserve"><value>自定义端口</value></data>
+  <data name="App.Firewall.Add" xml:space="preserve"><value>添加规则</value></data>
+  <data name="App.Firewall.Save" xml:space="preserve"><value>保存更改</value></data>
+  <data name="App.Firewall.Source" xml:space="preserve"><value>客户端 IP / IP 段</value></data>
+  <data name="App.Firewall.SourceHint" xml:space="preserve"><value>输入 IP 或 IP 段</value></data>
+  <data name="App.Firewall.PortHint" xml:space="preserve"><value>输入端口或端口段</value></data>
+  <data name="App.Firewall.Dynamic" xml:space="preserve"><value>135、RPC 动态端口</value></data>
+  <data name="App.Firewall.LocalPort" xml:space="preserve"><value>本机端口</value></data>
+  <data name="App.Firewall.Range" xml:space="preserve"><value>本机端口范围</value></data>
+  <data name="App.Firewall.State" xml:space="preserve"><value>规则状态</value></data>
+  <data name="App.Firewall.Adding" xml:space="preserve"><value>待添加</value></data>
+  <data name="App.Firewall.Removing" xml:space="preserve"><value>待移除</value></data>
+  <data name="App.Firewall.Saved" xml:space="preserve"><value>已保存</value></data>
+  <data name="App.Firewall.Remove" xml:space="preserve"><value>移除</value></data>
+  <data name="App.Firewall.CancelAdd" xml:space="preserve"><value>取消添加</value></data>
+  <data name="App.Firewall.CancelRemove" xml:space="preserve"><value>取消移除</value></data>
+  <data name="App.Firewall.OpcHint" xml:space="preserve"><value>允许以下客户端访问本机 OPC 服务，动态端口自动匹配。</value></data>
+  <data name="App.Firewall.CustomHint" xml:space="preserve"><value>允许以下客户端访问指定的本机端口。</value></data>
+  <data name="App.Firewall.Examples" xml:space="preserve"><value>填写示例</value></data>
+  <data name="App.Firewall.Sources" xml:space="preserve"><value>单个 IP　192.168.100.3&#10;起止 IP　192.168.100.10-192.168.100.20&#10;CIDR 网段　192.168.100.16/28</value></data>
+  <data name="App.Firewall.Ports" xml:space="preserve"><value>单个端口　4840&#10;端口段　5000-5010 或 5000/5010</value></data>
+  <data name="App.Firewall.Empty" xml:space="preserve"><value>暂无规则，点「添加规则」开始配置。</value></data>
+  <data name="App.Firewall.Count" xml:space="preserve"><value>已保存 {0} 条规则</value></data>
+  <data name="App.Firewall.After" xml:space="preserve"><value>保存后共 {0} 条规则</value></data>
+  <data name="App.Firewall.Changes" xml:space="preserve"><value>新增 {0}　移除 {1}</value></data>
+  <data name="App.Firewall.Legacy" xml:space="preserve"><value>旧版不限来源的规则仍在，需在 Windows 防火墙中核对。</value></data>
+  <data name="App.Firewall.Loading" xml:space="preserve"><value>正在读取本机防火墙规则…</value></data>
+  <data name="App.Firewall.NoAddress" xml:space="preserve"><value>未找到可用的本机 IPv4 地址。</value></data>
+  <data name="App.Firewall.Confirm" xml:space="preserve"><value>确认修改本机防火墙</value></data>
+  <data name="App.Firewall.Scope" xml:space="preserve"><value>本机 IP　{0}　当前网络配置文件</value></data>
+  <data name="App.Firewall.New" xml:space="preserve"><value>新增</value></data>
+  <data name="App.Firewall.Addresses" xml:space="preserve"><value>地址范围　{0} 至 {1}，共 {2} 个地址</value></data>
+  <data name="App.Firewall.PortCount" xml:space="preserve"><value>共 {0} 个端口</value></data>
+  <data name="App.Firewall.RpcScope" xml:space="preserve"><value>RPC 动态端口规则也可能允许这些客户端访问本机其他 RPC 服务。</value></data>
+  <data name="App.Firewall.Owned" xml:space="preserve"><value>仅修改本页由 DComEasy 管理的入站规则。保存后请在客户端重新检测。</value></data>
+  <data name="App.Firewall.SavedLog" xml:space="preserve"><value>已保存并核对 {0} 项本机防火墙变更。</value></data>
+</root>

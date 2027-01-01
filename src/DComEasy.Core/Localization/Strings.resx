@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="Navigation.Inspection" xml:space="preserve"><value>Diagnostics</value></data>
+  <data name="Common.ErrorDetail" xml:space="preserve"><value>Error {0}: {1}</value></data>
+  <data name="Language.Select" xml:space="preserve"><value>Language</value></data>
+  <data name="Language.SaveFailed" xml:space="preserve"><value>The language changed, but the preference could not be saved: {0}</value></data>
+  <data name="Common.Running" xml:space="preserve"><value>Running</value></data>
+  <data name="Common.StoppedMissing" xml:space="preserve"><value>Stopped / missing</value></data>
+  <data name="Common.Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="Common.No" xml:space="preserve"><value>No</value></data>
+  <data name="Common.LocalMachine" xml:space="preserve"><value>LOCAL MACHINE</value></data>
+</root>

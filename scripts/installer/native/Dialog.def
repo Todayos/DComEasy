@@ -1,0 +1,4 @@
+LIBRARY DComEasyDialogs
+EXPORTS
+    ShowDialogW=_ShowDialogW@16
+    AttachEditMenu=_AttachEditMenu@4

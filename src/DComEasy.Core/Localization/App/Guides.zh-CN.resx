@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <data name="App.Guide.View" xml:space="preserve"><value>查看步骤</value></data>
+  <data name="App.Guide.Click" xml:space="preserve"><value>点击查看步骤</value></data>
+  <data name="App.Guide.Shortcut" xml:space="preserve"><value>选中此单元格后按 Enter 查看步骤</value></data>
+  <data name="App.Guide.Problem" xml:space="preserve"><value>问题说明</value></data>
+  <data name="App.Guide.Steps" xml:space="preserve"><value>操作步骤</value></data>
+  <data name="App.Guide.Verify" xml:space="preserve"><value>验证方法</value></data>
+  <data name="App.Guide.Copy" xml:space="preserve"><value>复制命令</value></data>
+  <data name="App.Guide.Copied" xml:space="preserve"><value>已复制</value></data>
+  <data name="App.Guide.ManualCopy" xml:space="preserve"><value>请按 Ctrl+C</value></data>
+  <data name="App.Guide.Close" xml:space="preserve"><value>关闭</value></data>
+  <data name="App.Guide.Start" xml:space="preserve"><value>启动服务</value></data>
+  <data name="App.Guide.Disabled" xml:space="preserve"><value>检查启动类型</value></data>
+  <data name="App.Guide.Component" xml:space="preserve"><value>检查组件</value></data>
+  <data name="App.Guide.Ping" xml:space="preserve"><value>查看 RPC 检测结果</value></data>
+  <data name="App.Network.RpcSummary" xml:space="preserve"><value>{0}  ·  {1}</value></data>
+  <data name="App.Guide.Rpc.Title" xml:space="preserve"><value>排查 RPC 通信</value></data>
+  <data name="App.Guide.Rpc.Problem" xml:space="preserve"><value>基础 RPC 检测未通过。先看主机名解析和 TCP 135 的结果。此步骤不使用 OPC 账号。</value></data>
+  <data name="App.Guide.Rpc.Steps" xml:space="preserve"><value>在“目标主机”填对方电脑的 IP，点“开始检测”。localhost 只测本机。&#10;若仍失败，在对方电脑按 Win + R，粘贴下方命令并回车。&#10;在“服务”中查看 Remote Procedure Call (RPC) 和 RPC Endpoint Mapper 是否正在运行。&#10;若提示拒绝访问，请管理员核对目标机的 RPC 访问策略。若超时，请核对两机间的防火墙规则。</value></data>
+  <data name="App.Guide.Rpc.Verify" xml:space="preserve"><value>回到本机重新检测，确认“RPC 通信”通过。要验证 OPC 访问权限，请到“连接测试”点“测试连接”。</value></data>
+  <data name="App.Guide.Dns" xml:space="preserve"><value>核对目标 IP</value></data>
+  <data name="App.Guide.Tcp135" xml:space="preserve"><value>检查目标机的 TCP 135</value></data>
+  <data name="App.Guide.Port" xml:space="preserve"><value>核对端口和监听状态</value></data>
+  <data name="App.Guide.Firewall" xml:space="preserve"><value>检查本机规则</value></data>
+  <data name="App.Guide.CheckNetwork" xml:space="preserve"><value>在“网络检测”填写目标 IP 和端口，点“开始检测”。</value></data>
+  <data name="App.Guide.CheckUser" xml:space="preserve"><value>到“执行配置”核对 OPC 用户，在密码框按回车验证。</value></data>
+  <data name="App.Guide.SelectServer" xml:space="preserve"><value>核对目标主机，点 ProgID 旁的放大镜重新选择服务器。</value></data>
+  <data name="App.Guide.CheckComponents" xml:space="preserve"><value>到“配置诊断”点“开始诊断”，查看本机 OPC 组件。</value></data>
+  <data name="App.Guide.Service.Title" xml:space="preserve"><value>OPCEnum 服务启动指南</value></data>
+  <data name="App.Guide.Service.Problem" xml:space="preserve"><value>本机已安装 OPCEnum，但服务尚未启动。&#10;如果只连接其他电脑上的 OPC 服务器，可以跳过此项。</value></data>
+  <data name="App.Guide.Service.Steps" xml:space="preserve"><value>在“执行配置”验证 OPC 用户，在“环境修复”中勾选“服务器发现服务”。点“预览变更”，核对后点“执行配置”并确认。服务已启动即可跳到验证方法。&#10;如需手动启动，复制下方命令。&#10;按 [Win] + [R] 打开“运行”，按 [Ctrl] + [V] 粘贴，再按 [回车]。&#10;在“名称”列双击 OPCEnum，点“启动”。显示“正在运行”后点“确定”。</value></data>
+  <data name="App.Guide.Service.Verify" xml:space="preserve"><value>回到“配置诊断”，点右上角的“开始诊断”。&#10;在“基础配置概览”中确认“服务器发现服务”变为“正常”。</value></data>
+  <data name="App.Guide.Disabled.Title" xml:space="preserve"><value>检查 OPCEnum 启动类型</value></data>
+  <data name="App.Guide.Disabled.Problem" xml:space="preserve"><value>本机 OPCEnum 服务已禁用。需要在本机提供服务器列表时才需启用。</value></data>
+  <data name="App.Guide.Disabled.Steps" xml:space="preserve"><value>复制命令，按 Win + R，按 Ctrl + V 粘贴后按回车。&#10;双击 OPCEnum，查看“启动类型”。&#10;如需启用，请本机管理员按策略改为“手动”，点“应用”，再点“启动”。</value></data>
+  <data name="App.Guide.Disabled.Verify" xml:space="preserve"><value>回到“配置诊断”点“开始诊断”，确认 OPCEnum 服务已运行。</value></data>
+  <data name="App.Guide.Components.Title" xml:space="preserve"><value>检查本机 OPC 组件</value></data>
+  <data name="App.Guide.Components.Problem" xml:space="preserve"><value>本机 OPC 组件、服务或注册信息需要检查。</value></data>
+  <data name="App.Guide.Components.Steps" xml:space="preserve"><value>先确认安装包完整。内置文件无效或缺失时，请重新获取完整安装包。&#10;打开“执行配置”，填写 OPC 用户和密码，在密码框按回车验证。&#10;在“环境修复”中勾选要修复的项目，点“预览变更”。&#10;核对待修复的组件及其他变更，点“执行配置”并确认。</value></data>
+  <data name="App.Guide.Components.Verify" xml:space="preserve"><value>修复后回到“配置诊断”，点“开始诊断”，检查原异常行。</value></data>
+  <data name="App.Guide.Ping.Title" xml:space="preserve"><value>判断主机是否可达</value></data>
+  <data name="App.Guide.Ping.Problem" xml:space="preserve"><value>Ping 没有收到回复。目标机可能限制了 Ping，仍有可能正常连接。</value></data>
+  <data name="App.Guide.Ping.Steps" xml:space="preserve"><value>在“检测结果”找到“RPC 通信”一行。&#10;若通过，到“连接测试”填同一主机，点“测试连接”。&#10;若未通过，点 TCP 135 或 RPC 失败行“说明”列的蓝色链接。</value></data>
+  <data name="App.Guide.Ping.Verify" xml:space="preserve"><value>以 TCP 和实际连接结果为准。无需为了通过 Ping 而修改防火墙。</value></data>
+  <data name="App.Guide.Dns.Title" xml:space="preserve"><value>核对目标主机地址</value></data>
+  <data name="App.Guide.Dns.Problem" xml:space="preserve"><value>当前电脑无法把主机名解析成 IP 地址。</value></data>
+  <data name="App.Guide.Dns.Steps" xml:space="preserve"><value>已知目标 IP 时，直接填入“网络检测”的“目标主机”。&#10;若不知道地址，在目标机按 Win + R，输入 cmd 后回车，输入 ipconfig 再回车。找到与当前电脑互通的网卡的 IPv4 地址。&#10;在当前客户端填入该 IP，端口填 135，点“开始检测”。</value></data>
+  <data name="App.Guide.Dns.Verify" xml:space="preserve"><value>若 IP 能通过而主机名失败，请管理员核对该主机名的 DNS 记录。</value></data>
+  <data name="App.Guide.Tcp135.Title" xml:space="preserve"><value>排查 TCP 135 连接失败</value></data>
+  <data name="App.Guide.Tcp135.Problem" xml:space="preserve"><value>当前电脑连不上目标机的 RPC 端口，暂时无法确定是服务还是网络问题。&#10;“本机防火墙”只修改当前电脑的规则。</value></data>
+  <data name="App.Guide.Tcp135.Steps" xml:space="preserve"><value>在当前客户端打开“网络检测”，填目标机实际 IP 和 135，点“开始检测”。&#10;仍失败时，在目标机按 Win + R，输入下方命令，按回车。&#10;在“网络”页展开“侦听端口”，按端口排序，找 TCP 135。&#10;未找到时，按 Win + R，输入下方命令后回车。在“名称”列找到 RPC Endpoint Mapper，查看是否正在运行。&#10;若 TCP 135 已侦听，请目标机管理员核对入站规则和两机间的网络。</value></data>
+  <data name="App.Guide.Tcp135.Verify" xml:space="preserve"><value>在当前客户端重新检测，确认 TCP 135 和“RPC 通信”均通过，再到“连接测试”点“测试连接”。</value></data>
+  <data name="App.Guide.Port.Title" xml:space="preserve"><value>检查目标端口</value></data>
+  <data name="App.Guide.Port.Problem" xml:space="preserve"><value>目标端口未连通。端口号应与目标软件实际监听的 TCP 端口一致。</value></data>
+  <data name="App.Guide.Port.Steps" xml:space="preserve"><value>在“网络检测”核对目标 IP 和端口，点“开始检测”。&#10;仍失败时，在目标机按 Win + R，输入下方命令，按回车。&#10;在“网络 → 侦听端口”查找该 TCP 端口，核对进程名。&#10;若未侦听，请检查对应服务。已侦听时，请管理员核对入站规则。</value></data>
+  <data name="App.Guide.Port.Verify" xml:space="preserve"><value>在当前客户端用相同 IP 和端口重新检测，查看对应 TCP 行。</value></data>
+  <data name="App.Guide.Firewall.Title" xml:space="preserve"><value>核对本机防火墙规则</value></data>
+  <data name="App.Guide.Firewall.Problem" xml:space="preserve"><value>本机规则需要检查。放行端口不会启动监听服务。</value></data>
+  <data name="App.Guide.Firewall.Steps" xml:space="preserve"><value>在本机复制命令，按 Win + R，按 Ctrl + V 粘贴后回车。&#10;点“入站规则”，双击对应规则。查看“协议和端口”“作用域”和“高级”中的配置文件。&#10;若规则受组织策略管理，请把端口、协议和来源 IP 提供给管理员。</value></data>
+  <data name="App.Guide.Firewall.Verify" xml:space="preserve"><value>从发起连接的客户端打开“网络检测”，填入此机 IP 和实际 TCP 端口，点“开始检测”。</value></data>
+  <data name="App.Guide.Network.Title" xml:space="preserve"><value>检查网络检测参数</value></data>
+  <data name="App.Guide.Network.Problem" xml:space="preserve"><value>检测或本机端口操作没有完成。</value></data>
+  <data name="App.Guide.Network.Steps" xml:space="preserve"><value>检测远程端口时，在上方填目标机 IP，“检测端口”填 1–65535 的整数。&#10;点“开始检测”，查看对应的 TCP 行。默认 135 用于 RPC 端点映射。&#10;若是本机规则操作报错，请核对所选端口、协议和本机管理权限。</value></data>
+  <data name="App.Guide.Network.Verify" xml:space="preserve"><value>修正后重试原操作，查看下方“检测结果”。</value></data>
+  <data name="App.Guide.Diagnostic.Title" xml:space="preserve"><value>复查本机配置</value></data>
+  <data name="App.Guide.Diagnostic.Problem" xml:space="preserve"><value>本项未通过或未能读取。</value></data>
+  <data name="App.Guide.Diagnostic.Steps" xml:space="preserve"><value>打开“配置诊断”，在“基础配置概览”对照当前值和要求。&#10;读取失败时，记下项目名和错误，把它们交给本机管理员核对读取权限。&#10;涉及 DCOM 权限时，查看下方“DCOM 角色权限”表中对应的角色和权限。</value></data>
+  <data name="App.Guide.Diagnostic.Verify" xml:space="preserve"><value>处理后点“配置诊断 → 开始诊断”，复查原项目。</value></data>
+  <data name="App.Guide.Dcom.Title" xml:space="preserve"><value>核对本机 DCOM 设置</value></data>
+  <data name="App.Guide.Dcom.Problem" xml:space="preserve"><value>本机配置或角色权限需要检查。</value></data>
+  <data name="App.Guide.Dcom.Steps" xml:space="preserve"><value>在“配置诊断”对照当前值和要求，权限问题请查看下方“DCOM 角色权限”。&#10;点“执行配置”，验证 OPC 用户，按需要核对身份验证、默认协议和角色权限。&#10;点“预览变更”，在“本次变更”逐项核对。遇到拒绝项冲突，请先联系管理员。</value></data>
+  <data name="App.Guide.Dcom.Verify" xml:space="preserve"><value>处理后点“配置诊断 → 开始诊断”，复查原项目。</value></data>
+  <data name="App.Guide.WindowsService.Title" xml:space="preserve"><value>检查 Windows 服务</value></data>
+  <data name="App.Guide.WindowsService.Problem" xml:space="preserve"><value>本机服务状态需要检查。</value></data>
+  <data name="App.Guide.WindowsService.Steps" xml:space="preserve"><value>记下异常行的服务名。复制命令，按 Win + R，按 Ctrl + V 粘贴后回车。&#10;在“名称”列找到对应服务，双击查看“服务状态”和“启动类型”。&#10;若已禁用、找不到服务或启动报错，把服务名和错误交给本机管理员。</value></data>
+  <data name="App.Guide.WindowsService.Verify" xml:space="preserve"><value>处理后点“配置诊断 → 开始诊断”，复查原项目。</value></data>
+  <data name="App.Guide.Configuration.Title" xml:space="preserve"><value>核对本次配置</value></data>
+  <data name="App.Guide.Configuration.Problem" xml:space="preserve"><value>部分更改可能已生效，请先核对当前状态。</value></data>
+  <data name="App.Guide.Configuration.Steps" xml:space="preserve"><value>在“执行配置 → 本次变更”核对失败项，记录错误码和步骤。&#10;点“配置诊断 → 开始诊断”，核对实际值。若提示恢复失败，先保留日志并联系管理员。&#10;排除问题后回“执行配置”点“预览变更”，核对仍需修改的项目。</value></data>
+  <data name="App.Guide.Configuration.Verify" xml:space="preserve"><value>处理后点“配置诊断 → 开始诊断”，复查原项目。</value></data>
+  <data name="App.Guide.User.Title" xml:space="preserve"><value>验证 OPC 用户</value></data>
+  <data name="App.Guide.User.Problem" xml:space="preserve"><value>连接和配置需要通过本机 Windows 账户验证。</value></data>
+  <data name="App.Guide.User.Steps" xml:space="preserve"><value>点“执行配置”，在“OPC 用户凭据”核对本机用户名。&#10;重新输入当前密码，在密码框按回车。&#10;若验证失败，查看输入框下方的具体原因。</value></data>
+  <data name="App.Guide.User.Verify" xml:space="preserve"><value>在“执行配置”的密码框按回车，确认用户验证成功。</value></data>
+  <data name="App.Guide.MissingUser.Title" xml:space="preserve"><value>检查本机 OPC 用户</value></data>
+  <data name="App.Guide.MissingUser.Problem" xml:space="preserve"><value>本机未找到所填的 Windows 用户。</value></data>
+  <data name="App.Guide.MissingUser.Steps" xml:space="preserve"><value>在“执行配置”核对“OPC 用户”，确认没有拼写错误。&#10;若已有可用账户，填入该账户和密码。&#10;确需新建且有权限时，点“用户管理 → 创建用户”，核对用户名再确认。</value></data>
+  <data name="App.Guide.MissingUser.Verify" xml:space="preserve"><value>在“执行配置”的密码框按回车，确认用户验证成功。</value></data>
+  <data name="App.Guide.Account.Title" xml:space="preserve"><value>核对 Windows 账户状态</value></data>
+  <data name="App.Guide.Account.Problem" xml:space="preserve"><value>账户被锁定、禁用或已到期时，重复输入密码无法恢复使用。</value></data>
+  <data name="App.Guide.Account.Steps" xml:space="preserve"><value>先停止反复尝试，记下账户状态和本机用户名。&#10;请管理员在本机按 Win + R，输入下方命令并回车。&#10;打开“本地用户和组 → 用户”，双击账户核对状态。若无此页面或涉及到期日，请管理员按账户策略处理。</value></data>
+  <data name="App.Guide.Account.Verify" xml:space="preserve"><value>在“执行配置”的密码框按回车，确认用户验证成功。</value></data>
+  <data name="App.Guide.Password.Title" xml:space="preserve"><value>处理密码过期</value></data>
+  <data name="App.Guide.Password.Problem" xml:space="preserve"><value>本机 OPC 用户的密码已过期，或下次登录时必须修改。</value></data>
+  <data name="App.Guide.Password.Steps" xml:space="preserve"><value>请账户所有者登录对应的 Windows 账户，按提示设置新密码。&#10;若无法登录，请本机管理员处理。也可打开“配置诊断 → 快速帮助 → 常见问题与解决方法”查看密码处理说明。&#10;回到“执行配置”，填入更新后的密码。</value></data>
+  <data name="App.Guide.Password.Verify" xml:space="preserve"><value>在“执行配置”的密码框按回车，确认用户验证成功。</value></data>
+  <data name="App.Guide.Connection.Title" xml:space="preserve"><value>检查连接参数</value></data>
+  <data name="App.Guide.Connection.Problem" xml:space="preserve"><value>测试需要正确的目标主机和 OPC DA 服务器标识。</value></data>
+  <data name="App.Guide.Connection.Steps" xml:space="preserve"><value>打开“连接测试”，在“主机”填实际 IP，核对“检测端口”，默认 135。&#10;点 ProgID 右侧的放大镜，从列表选中服务器。&#10;若手动填写，核对 ProgID，清空不确定的 CLSID。已知准确的 CLSID 时可直接填写。</value></data>
+  <data name="App.Guide.Connection.Verify" xml:space="preserve"><value>回到“连接测试”，选中服务器后点“测试连接”，查看“本次连接结果”。</value></data>
+  <data name="App.Guide.Discovery.Title" xml:space="preserve"><value>检查服务器搜索</value></data>
+  <data name="App.Guide.Discovery.Problem" xml:space="preserve"><value>当前客户端未能列出目标机的 OPC DA 服务器。</value></data>
+  <data name="App.Guide.Discovery.Steps" xml:space="preserve"><value>先在“网络检测”填目标 IP 和 135，点“开始检测”。失败时点击该行“说明”列的蓝色链接。&#10;若通过，在“执行配置”验证 OPC 用户，回“连接测试”点 ProgID 右侧的放大镜。&#10;仍无结果时，请目标机管理员按 Win + R，输入 services.msc 后回车，核对 OPCEnum 状态。已知实际 CLSID 时可直接填写测试。</value></data>
+  <data name="App.Guide.Discovery.Verify" xml:space="preserve"><value>回到“连接测试”，选中服务器后点“测试连接”，查看“本次连接结果”。</value></data>
+  <data name="App.Guide.Access.Title" xml:space="preserve"><value>排查访问被拒绝</value></data>
+  <data name="App.Guide.Access.Problem" xml:space="preserve"><value>本次操作被拒绝。先核对实际使用的账户。</value></data>
+  <data name="App.Guide.Access.Steps" xml:space="preserve"><value>在“执行配置”核对 OPC 用户，输入当前密码并按回车验证。&#10;在“连接测试”核对目标 IP、服务器和本次测试用户。&#10;仍被拒绝时，将目标、账户名、失败时间和错误码交给目标机管理员核对 DCOM 启动、激活和访问权限。</value></data>
+  <data name="App.Guide.Access.Verify" xml:space="preserve"><value>回到“连接测试”，选中服务器后点“测试连接”，查看“本次连接结果”。</value></data>
+  <data name="App.Guide.Probe.Title" xml:space="preserve"><value>查看连接失败原因</value></data>
+  <data name="App.Guide.Probe.Problem" xml:space="preserve"><value>请结合本次连接的失败阶段和错误码排查。</value></data>
+  <data name="App.Guide.Probe.Steps" xml:space="preserve"><value>在“网络检测”填入本次测试的主机、OPC 服务器和端口，点“开始检测”。&#10;若检测失败，点“说明”列的蓝色链接查看处理步骤。&#10;若通信正常，请目标机管理员按失败时间和错误码核对 OPC 服务和事件日志。</value></data>
+  <data name="App.Guide.Probe.Verify" xml:space="preserve"><value>回到“连接测试”，选中服务器后点“测试连接”，查看“本次连接结果”。</value></data>
+  <data name="App.Guide.Template.Title" xml:space="preserve"><value>检查配置模板</value></data>
+  <data name="App.Guide.Template.Problem" xml:space="preserve"><value>配置模板未能正常导入或导出。</value></data>
+  <data name="App.Guide.Template.Steps" xml:space="preserve"><value>导入时，在“执行配置 → 配置模板”点“导入配置”，选择完整的 .dc 文件，大小不超过 1 MiB。&#10;若格式或版本不兼容，请在来源电脑用兼容版本重新导出。&#10;导出时点“导出配置”，选择有写入权限且仅授权人员可访问的目录。</value></data>
+  <data name="App.Guide.Template.Verify" xml:space="preserve"><value>导入后核对页面内容，再点“预览变更”。导出后确认生成了 .dc 文件。</value></data>
+  <data name="App.Guide.Read.Title" xml:space="preserve"><value>检查 OPC 点位</value></data>
+  <data name="App.Guide.Read.Problem" xml:space="preserve"><value>客户端未能浏览或读取所选点位。</value></data>
+  <data name="App.Guide.Read.Steps" xml:space="preserve"><value>在“连接测试”确认服务器连接成功。&#10;点“刷新节点”，再逐级展开节点，也可在搜索框输入完整 ItemID 后按回车。&#10;在“监控列表”右键点位，点“读取一次”。若仍失败，核对 ItemID 和读取权限。</value></data>
+  <data name="App.Guide.Read.Verify" xml:space="preserve"><value>检查该点的值、质量和错误信息。只写点位请改用可读点测试。</value></data>
+  <data name="App.Guide.Monitor.Title" xml:space="preserve"><value>检查监测任务</value></data>
+  <data name="App.Guide.Monitor.Problem" xml:space="preserve"><value>任务需要可用的服务器、凭据和可读点位。</value></data>
+  <data name="App.Guide.Monitor.Steps" xml:space="preserve"><value>在“连接测试”填入任务所用的服务器，点“测试连接”。&#10;回到“监测任务”，点任务行的齿轮核对点位。若缺少点位，点“添加点位”，勾选后点“添加”。&#10;核对采样间隔和报告输出目录，保存配置。运行中的任务请等任务停止后再修改。</value></data>
+  <data name="App.Guide.Monitor.Verify" xml:space="preserve"><value>启动任务，打开趋势窗口，查看最新采样时间和值。</value></data>
+  <data name="App.Guide.Trend.Title" xml:space="preserve"><value>检查趋势采样</value></data>
+  <data name="App.Guide.Trend.Problem" xml:space="preserve"><value>趋势采样出现异常。</value></data>
+  <data name="App.Guide.Trend.Steps" xml:space="preserve"><value>在“采样明细”清空搜索框，选中异常值，在下方查看质量码和错误详情。&#10;在“连接测试”核对同一服务器，用完整 ItemID 读取一次。&#10;若趋势窗口显示“重试实时采集”，点它重试。若显示“视图已暂停”，点“恢复视图”。</value></data>
+  <data name="App.Guide.Trend.Verify" xml:space="preserve"><value>在“采样明细”查看最新时间行，核对该点的值和质量码。</value></data>
+  <data name="App.Guide.Reports.Title" xml:space="preserve"><value>检查监测报告</value></data>
+  <data name="App.Guide.Reports.Problem" xml:space="preserve"><value>报告未生成或无法打开。</value></data>
+  <data name="App.Guide.Reports.Steps" xml:space="preserve"><value>在“监测任务”右键对应任务，点“查看错误详情”，记下失败原因。&#10;在任务配置中核对“报告输出目录”。按 Win + E 打开文件资源管理器，在地址栏粘贴该路径后回车，核对目录和写入权限。&#10;解决问题后，若右键菜单有“重试失败报告”，点它重试。</value></data>
+  <data name="App.Guide.Reports.Verify" xml:space="preserve"><value>点任务行的报告数，确认可打开已生成的报告。</value></data>
+  <data name="App.Guide.Export.Title" xml:space="preserve"><value>检查文件保存位置</value></data>
+  <data name="App.Guide.Export.Problem" xml:space="preserve"><value>文件未能保存。</value></data>
+  <data name="App.Guide.Export.Steps" xml:space="preserve"><value>按 Win + E 打开文件资源管理器，检查目标磁盘剩余空间。&#10;关闭正在占用同名文件的程序，或换一个文件名。&#10;重新导出，选择当前用户可以写入的文件夹。</value></data>
+  <data name="App.Guide.Export.Verify" xml:space="preserve"><value>在所选文件夹打开新文件，核对内容。</value></data>
+  <data name="App.Guide.TaskInput.Title" xml:space="preserve"><value>填写任务参数</value></data>
+  <data name="App.Guide.TaskInput.Problem" xml:space="preserve"><value>采样间隔、触发条件或任务信息有误。</value></data>
+  <data name="App.Guide.TaskInput.Steps" xml:space="preserve"><value>填写未使用的任务名称。采样间隔填 1–3600 的整数，单位为秒。&#10;触发前、后时长各填 0–60 秒。启用规则时，选中点位并点“设为触发点”，选择比较条件并填入数字阈值。&#10;在“报告输出目录”旁点“浏览目录…”，选一个可写入的文件夹。</value></data>
+  <data name="App.Guide.TaskInput.Verify" xml:space="preserve"><value>检查红色提示是否消失，再点“保存”。</value></data>
+  <data name="App.Guide.Clipboard.Title" xml:space="preserve"><value>复制内容</value></data>
+  <data name="App.Guide.Clipboard.Problem" xml:space="preserve"><value>剪贴板暂时无法写入。</value></data>
+  <data name="App.Guide.Clipboard.Steps" xml:space="preserve"><value>关闭可能占用剪贴板的弹窗，等待几秒。&#10;回到原窗口，重新选中文字或单元格，按 Ctrl + C。</value></data>
+  <data name="App.Guide.Clipboard.Verify" xml:space="preserve"><value>打开记事本，按 Ctrl + V 确认内容已复制。</value></data>
+  <data name="App.Guide.Timeout" xml:space="preserve"><value>连接超时</value></data>
+  <data name="App.Guide.Refused" xml:space="preserve"><value>连接被拒绝</value></data>
+  <data name="App.Guide.Preview.Title" xml:space="preserve"><value>重新预览配置</value></data>
+  <data name="App.Guide.Preview.Problem" xml:space="preserve"><value>当前配置缺少诊断结果，或之前的预览已过期。</value></data>
+  <data name="App.Guide.Preview.Steps" xml:space="preserve"><value>点“配置诊断 → 开始诊断”，等待检查完成。&#10;到“执行配置”核对 OPC 用户、身份验证和默认协议。需要更换协议时至少保留一项。&#10;点右上角“预览变更”，核对“本次变更”中的待执行项。</value></data>
+  <data name="App.Guide.Preview.Verify" xml:space="preserve"><value>确认预览与当前选择一致。再次修改选项后需要重新预览。</value></data>
+  <data name="App.Guide.AccountManagement.Title" xml:space="preserve"><value>检查本机账户操作</value></data>
+  <data name="App.Guide.AccountManagement.Problem" xml:space="preserve"><value>本机账户或凭据操作未完成。请先核对账户身份。</value></data>
+  <data name="App.Guide.AccountManagement.Steps" xml:space="preserve"><value>在“执行配置”核对 OPC 用户名，记下错误码。不要在错误报告中附带密码。&#10;若提示账户标识变化或账户不归本程序管理，请停止删除，请本机管理员核对账户和原有权限。&#10;若提示凭据无法读取或保存，按 Win + R，输入下方命令并回车，查看“Windows 凭据”中的本机记录。</value></data>
+  <data name="App.Guide.AccountManagement.Verify" xml:space="preserve"><value>回到“执行配置”，对要使用的账户重新输入当前密码，按回车验证。</value></data>
+  <data name="App.Network.CompletedWithInfo" xml:space="preserve"><value>共 {0} 项，{1} 项通过，{2} 项信息，{3} 项需关注。</value></data>
+  <data name="App.Guide.DiscoveryAccess.Title" xml:space="preserve"><value>排查 OPCEnum 拒绝访问</value></data>
+  <data name="App.Guide.DiscoveryAccess.Problem" xml:space="preserve"><value>目标服务器拒绝列出 OPC 服务。可以先在当前客户端核对账户和服务器。</value></data>
+  <data name="App.Guide.DiscoveryAccess.Steps" xml:space="preserve"><value>在“执行配置”核对 OPC 用户和密码，在密码框按回车验证。&#10;若已知实际 OPC 服务器的 CLSID，在“连接测试”填入它，点“测试连接”。请勿填写 OPCEnum 的 CLSID。&#10;若仍需搜索，请目标机管理员按 Win + R，输入 dcomcnfg 后回车。&#10;在“组件服务 → 计算机 → 我的电脑 → DCOM 配置”中右键 OPCEnum，打开“属性 → 安全”，核对此账户的远程启动、激活和访问权限。</value></data>
+  <data name="App.Guide.DiscoveryAccess.Verify" xml:space="preserve"><value>回到“连接测试”，点 ProgID 旁的放大镜，检查能否列出目标服务器。</value></data>
+  <data name="App.Guide.OpcPort.Title" xml:space="preserve"><value>检查 OPC 动态端口</value></data>
+  <data name="App.Guide.OpcPort.Problem" xml:space="preserve"><value>TCP 135 用于找到服务。OPCEnum 和 OPC 服务器使用的端口可能随服务重启而改变。</value></data>
+  <data name="App.Guide.OpcPort.Steps" xml:space="preserve"><value>在“执行配置”验证 OPC 用户。在“网络检测”输入目标主机和服务器的 ProgID 或 CLSID，点“开始检测”。&#10;若连接超时，在目标机按 Win + R，粘贴下方命令并回车。&#10;在“入站规则”核对未连通的程序。请管理员仅允许测试来源访问该程序的 TCP 动态 RPC 端口，保留防火墙。&#10;若提示拒绝连接，核对服务是否运行。若拒绝访问，核对 OPC 账号及该程序的 DCOM 权限。</value></data>
+  <data name="App.Guide.OpcPort.Verify" xml:space="preserve"><value>重新点击“开始检测”。确认两行都显示已连通，再到“连接测试”读点。</value></data>
+  <data name="App.Guide.Package" xml:space="preserve"><value>重新获取安装包</value></data>
+  <data name="App.Guide.Registration" xml:space="preserve"><value>预览注册修复</value></data>
+  <data name="App.Guide.Replacement" xml:space="preserve"><value>核对替换目标</value></data>
+  <data name="App.Guide.Install" xml:space="preserve"><value>预览安装</value></data>
+</root>
