@@ -1,1 +1,8 @@
 blank_issues_enabled: true
+contact_links:
+  - name: DComEasy user guide
+    url: https://github.com/Todayos/DComEasy/blob/main/docs/usage.en.md
+    about: Find setup instructions and examples for OPC DA connections, monitoring, and network checks.
+  - name: Report a security issue privately
+    url: https://github.com/Todayos/DComEasy/blob/main/SECURITY.md#report-a-security-issue-privately
+    about: Follow the security policy to report a suspected vulnerability by email.

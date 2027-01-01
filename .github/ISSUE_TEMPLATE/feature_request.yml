@@ -1,35 +1,54 @@
-name: 功能建议 / Feature request
-description: 提议新的功能或使用体验改进
+name: Feature request
+description: Suggest a new feature or an improvement to an existing workflow.
 title: "[Feature] "
 labels:
   - enhancement
 body:
   - type: markdown
     attributes:
-      value: 感谢你的建议。请描述实际使用场景和需要解决的问题。
+      value: |
+        Search existing requests first. If someone has suggested the same change, add your use case there.
+        Use fictional examples and keep credentials, network details, and production data private.
+  - type: dropdown
+    id: page
+    attributes:
+      label: Area to improve
+      description: Choose Other if the feature does not fit an existing area.
+      options:
+        - Diagnostics (DCOM checks and reports)
+        - Configuration (OPC accounts, permissions, repairs, and JSON templates)
+        - Connection (server discovery, connection tests, and tag browsing)
+        - Monitoring (tasks, trends, thresholds, and CSV export)
+        - Network (RPC ports and firewall rules)
+        - Installation, upgrade, or uninstall
+        - Startup, display, or language
+        - Other
   - type: textarea
     id: scenario
     attributes:
-      label: 使用场景
-      description: 在什么环境和工作流程中遇到了问题？
+      label: Use case
+      description: What are you trying to do in DComEasy?
+      placeholder: I compare trends from two monitoring tasks during the same time period.
     validations:
       required: true
   - type: textarea
     id: problem
     attributes:
-      label: 当前问题
-      description: 现有行为为什么无法满足需求？
+      label: Current limitation
+      description: What makes this difficult today, and how does it affect your work?
+      placeholder: I have to adjust the time range in each trend window separately.
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: 建议方案
-      description: 希望 DComEasy 提供怎样的行为或结果？
+      label: Proposed change
+      description: How should the feature work? Describe the result you would like to see.
+      placeholder: Let me link the time ranges of two open trend windows so they update together.
     validations:
       required: true
   - type: textarea
     id: alternatives
     attributes:
-      label: 目前的替代方法
-      description: 如果存在临时解决方式，请一并说明。
+      label: Alternatives or workarounds (optional)
+      description: What have you tried, and what is still missing?
