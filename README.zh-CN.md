@@ -97,19 +97,13 @@ dotnet test DComEasy.sln -c Release --no-build
 
 ## 文档
 
-[使用指南](docs/usage.md) · [双机配置](docs/client-server.md) · [常见问题](docs/faq.md) · [Windows 验证清单](docs/testing/windows-integration-checklist.md) · [多语言维护](docs/development/localization.md)
+[使用指南](docs/usage.md) · [双机配置](docs/client-server.md) · [常见问题](docs/faq.md) · [Windows 验证清单](docs/testing/windows-integration-checklist.md) · [多语言维护](docs/development/localization.md) · [历史版本归档](https://github.com/Todayos/DComEasy-Releases/releases)
 
 ## 参与贡献
 
 [搜索已有问题](https://github.com/Todayos/DComEasy/issues) · [报告问题](https://github.com/Todayos/DComEasy/issues/new?template=bug_report.yml) · [建议功能](https://github.com/Todayos/DComEasy/issues/new?template=feature_request.yml)
 
 欢迎提交代码、文档和翻译。提交 Pull Request 时请说明改动原因和验证步骤。报告问题时请附上 Windows 和 DComEasy 版本、复现步骤及脱敏后的错误信息。疑似漏洞请按[安全策略](SECURITY.md#简体中文)私下报告。
-
-## 历史版本
-
-旧版沿用发布时随附的许可条款。 DComEasy 3.0 使用 JSON 配置模板。旧版加密 `.dc` 文件无法直接导入，请重新设置并导出新模板。
-
-[历史发布仓库](https://github.com/Todayos/DComEasy-Releases/releases) · [v2.1.2 发布页](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.2) · [DComEasy-Setup-v2.1.2.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe) · [发布说明](docs/releases/RELEASE_NOTES-v2.1.2.en.md) · [全部历史说明](docs/releases/)
 
 ## 许可与第三方组件
 

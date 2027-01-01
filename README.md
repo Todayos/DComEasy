@@ -95,19 +95,13 @@ Find the app in `src/DComEasy.App/bin/Release/net10.0-windows/win-x86/DComEasy.e
 
 ## Documentation
 
-[User guide](docs/usage.en.md) · [Client and server setup](docs/client-server.en.md) · [FAQ](docs/faq.en.md) · [Windows checklist (Chinese)](docs/testing/windows-integration-checklist.md) · [Localization (Chinese)](docs/development/localization.md)
+[User guide](docs/usage.en.md) · [Client and server setup](docs/client-server.en.md) · [FAQ](docs/faq.en.md) · [Windows checklist (Chinese)](docs/testing/windows-integration-checklist.md) · [Localization (Chinese)](docs/development/localization.md) · [Release archive](https://github.com/Todayos/DComEasy-Releases/releases)
 
 ## Contributing
 
 [Search issues](https://github.com/Todayos/DComEasy/issues) · [Report a bug](https://github.com/Todayos/DComEasy/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/Todayos/DComEasy/issues/new?template=feature_request.yml)
 
 Code, documentation and translations are welcome. Explain the change and how you tested it in your pull request. For bugs, include Windows and DComEasy versions, steps to reproduce and redacted errors. [Report suspected vulnerabilities privately](SECURITY.md#english).
-
-## Earlier releases
-
-Earlier versions retain the terms shipped with them. DComEasy 3.0 uses JSON templates. To migrate an encrypted `.dc` file, recreate the settings and export a new template.
-
-[Release archive](https://github.com/Todayos/DComEasy-Releases/releases) · [v2.1.2 release](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.2) · [DComEasy-Setup-v2.1.2.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe) · [Release notes](docs/releases/RELEASE_NOTES-v2.1.2.en.md) · [All past notes](docs/releases/)
 
 ## License and third-party components
 

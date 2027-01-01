@@ -95,19 +95,13 @@ dotnet test DComEasy.sln -c Release --no-build
 
 ## ドキュメント（英語・中国語）
 
-[操作ガイド](docs/usage.en.md) · [クライアントとサーバーの設定](docs/client-server.en.md) · [よくある質問](docs/faq.en.md) · [Windows 検証項目（中国語）](docs/testing/windows-integration-checklist.md) · [翻訳の追加（中国語）](docs/development/localization.md)
+[操作ガイド](docs/usage.en.md) · [クライアントとサーバーの設定](docs/client-server.en.md) · [よくある質問](docs/faq.en.md) · [Windows 検証項目（中国語）](docs/testing/windows-integration-checklist.md) · [翻訳の追加（中国語）](docs/development/localization.md) · [旧リリース一覧](https://github.com/Todayos/DComEasy-Releases/releases)
 
 ## 開発への参加
 
 [既存の Issue を検索](https://github.com/Todayos/DComEasy/issues) · [不具合を報告](https://github.com/Todayos/DComEasy/issues/new?template=bug_report.yml) · [機能を提案](https://github.com/Todayos/DComEasy/issues/new?template=feature_request.yml)
 
 コード、ドキュメント、翻訳の改善を歓迎します。Pull Request には変更理由と確認手順を記載してください。不具合報告には Windows と DComEasy のバージョン、再現手順、機密情報を除いたエラー内容を添えてください。脆弱性の疑いは[セキュリティポリシー](SECURITY.md#日本語)に従い非公開でご報告ください。
-
-## 旧バージョン
-
-旧版には各リリースに同梱された利用条件が適用されます。 DComEasy 3.0 では JSON 形式の設定テンプレートを使用します。旧版の暗号化された `.dc` ファイルは読み込めないため、設定を再作成してエクスポートしてください。
-
-[旧リリース一覧](https://github.com/Todayos/DComEasy-Releases/releases) · [v2.1.2 リリース](https://github.com/Todayos/DComEasy-Releases/releases/tag/v2.1.2) · [DComEasy-Setup-v2.1.2.exe](https://github.com/Todayos/DComEasy-Releases/releases/download/v2.1.2/DComEasy-Setup-v2.1.2.exe) · [リリースノート（英語）](docs/releases/RELEASE_NOTES-v2.1.2.en.md) · [変更履歴](docs/releases/)
 
 ## ライセンスと第三者コンポーネント
 
