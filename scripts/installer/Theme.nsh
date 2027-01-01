@@ -12,15 +12,19 @@
 ; NSIS dialog resources use integral point sizes. 9 pt is the closest native
 ; dialog size to the application's 9.25 pt body font; retain DPI-scaled units.
 SetFont "DComEasy Report Sans" 9
-!define DCOMEASY_FONT_ASSETS "${__FILEDIR__}/../../src/DComEasy.App/Assets/Reports"
+!ifdef NSIS_WIN32_MAKENSIS
+  !define DCOMEASY_FONT_ASSETS "${__FILEDIR__}\..\..\src\DComEasy.App\Assets\Reports\"
+!else
+  !define DCOMEASY_FONT_ASSETS "${__FILEDIR__}/../../src/DComEasy.App/Assets/Reports/"
+!endif
 
 ; Load before NSIS creates either wizard. FR_PRIVATE confines the fonts to
 ; this process; Windows unloads them on exit. No system font installation.
 !macro DCOMEASY_LOAD_FONTS
   Push $0
   InitPluginsDir
-  File /oname=$PLUGINSDIR\DComEasy-Regular.ttf "${DCOMEASY_FONT_ASSETS}/ReportSans.ttf"
-  File /oname=$PLUGINSDIR\DComEasy-Bold.ttf "${DCOMEASY_FONT_ASSETS}/ReportSans-Bold.ttf"
+  File /oname=$PLUGINSDIR\DComEasy-Regular.ttf "${DCOMEASY_FONT_ASSETS}ReportSans.ttf"
+  File /oname=$PLUGINSDIR\DComEasy-Bold.ttf "${DCOMEASY_FONT_ASSETS}ReportSans-Bold.ttf"
   System::Call 'gdi32::AddFontResourceExW(w "$PLUGINSDIR\DComEasy-Regular.ttf", i 16, p 0) i .r0'
   ${If} $0 == 0
     SetErrorLevel 2

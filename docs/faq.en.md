@@ -1,6 +1,6 @@
 # DComEasy FAQ
 
-[Home](../README.en.md) · [Client and server setup](client-server.en.md) · [User guide](usage.en.md) · [简体中文](faq.md)
+[Home](../README.md) · [Client and server setup](client-server.en.md) · [User guide](usage.en.md) · [简体中文](faq.md)
 
 **Client A** requests data. **Server B** runs the OPC DA server. Find the symptom below and check which PC needs attention before changing settings.
 

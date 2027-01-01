@@ -22,7 +22,7 @@ function New-RoundedPath([single]$X, [single]$Y, [single]$Width, [single]$Height
 function New-IconBitmap([int]$Size) {
     $canvas = [System.Drawing.Bitmap]::new(1024, 1024)
     $graphics = [System.Drawing.Graphics]::FromImage($canvas)
-    $background = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(22, 119, 255))
+    $background = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::FromArgb(12, 102, 245))
     $white = [System.Drawing.SolidBrush]::new([System.Drawing.Color]::White)
     $tile = New-RoundedPath 8 8 240 240 48
     $monogramFont = [System.Drawing.Font]::new('Segoe UI', 126, [System.Drawing.FontStyle]::Bold, [System.Drawing.GraphicsUnit]::Pixel)

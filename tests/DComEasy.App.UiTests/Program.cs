@@ -38,6 +38,33 @@ internal static partial class Program
         return result;
     }
 
+    private static void CheckDefaultLanguage()
+    {
+        var original = CultureInfo.CurrentUICulture;
+        var language = UiText.Culture.Name;
+        var path = Path.Combine(Path.GetTempPath(), $"DComEasy-language-{Guid.NewGuid():N}.txt");
+        try
+        {
+            CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("zh-CN");
+            using var first = new MainForm(new NeverWrite(), new NeverProbe(), new Inspector(),
+                languagePreferencePath: path);
+            Check(UiText.Culture.Name == "en-US" && Field<Button>(first, "CheckButton").Text == "Start diagnosis",
+                "a clean profile must start in English even on a Chinese Windows desktop");
+            File.WriteAllText(path, "zh-CN");
+            CultureInfo.CurrentUICulture = CultureInfo.GetCultureInfo("en-US");
+            using var next = new MainForm(new NeverWrite(), new NeverProbe(), new Inspector(),
+                languagePreferencePath: path);
+            Check(UiText.Culture.Name == "zh-CN" && Field<Button>(next, "CheckButton").Text == "开始诊断",
+                "a saved language must override the default");
+        }
+        finally
+        {
+            CultureInfo.CurrentUICulture = original;
+            UiText.Select(language);
+            File.Delete(path);
+        }
+    }
+
     private static int RunTests(string[] args)
     {
         if (args.Contains("--progress-only"))
@@ -317,6 +344,7 @@ internal static partial class Program
         }
         if (!args.Contains("--icon-only"))
         {
+            CheckDefaultLanguage();
             CheckLightTheme();
             CheckAdministratorStartup();
             CheckBackgroundInspection();
@@ -821,7 +849,7 @@ internal static partial class Program
                 Equals(row.Cells["ProtocolDescription"].Value, UiText.Get("App.Protocol.CommunicationDescription"))),
             "protocol descriptions must switch language with the rest of the configuration table");
         var stepBadges = Descendants(tabs.TabPages[1]).Where(control => control.GetType().Name == "StepBadge").ToArray();
-        Check(stepBadges.Length == 4 && stepBadges.All(badge => badge.Parent!.Controls.OfType<Label>()
+        Check(stepBadges.Length == 5 && stepBadges.All(badge => badge.Parent!.Controls.OfType<Label>()
                 .Where(label => label.Font.Bold).Any(title => title.Left > badge.Right)),
             "localized step titles must remain aligned to the right of their numbered badges");
         Check(Field<bool>(form, "_hasConfigurationDraft") == draftBeforeSwitch, "language switch must not change dirty-state tracking");
@@ -1086,6 +1114,13 @@ internal static partial class Program
 
     private static void ClickControl(Control control)
     {
+        if (IsIsolatedDesktop())
+        {
+            // The interactive desktop owns the mouse. Dispatch to this control only.
+            typeof(Control).GetMethod("OnClick", PrivateInstance)!.Invoke(control, [EventArgs.Empty]);
+            Application.DoEvents();
+            return;
+        }
         var point = control.PointToScreen(new Point(control.Width / 2, control.Height / 2));
         SetCursorPos(point.X, point.Y);
         MouseEvent(0x0002, 0, 0, 0, UIntPtr.Zero);

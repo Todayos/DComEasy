@@ -1,6 +1,6 @@
 # 构建与测试
 
-[项目首页](../../README.md) · 简体中文 | [English](building.en.md) · [License](../../LICENSE)
+[项目首页](../../README.zh-CN.md) · 简体中文 | [English](building.en.md) · [License](../../LICENSE)
 
 本页介绍如何从源码构建和测试 DComEasy。最终使用者只需运行离线安装包，不需要安装 SDK。
 
@@ -55,13 +55,13 @@ powershell -ExecutionPolicy Bypass -File scripts\publish-win-x86.ps1
 
 ## 制作离线安装 EXE
 
-以下 Bash 脚本会先运行解决方案测试，再调用 NSIS。部分测试依赖 Windows 系统接口，在 WSL 下可能失败。请在原生 Windows 上验证应用。
+在 Windows 上安装 Git for Windows 和 NSIS 3。将 `makensis.exe` 加入 PATH，或将 `DCOMEASY_MAKENSIS` 设为相对于仓库根目录的编译器路径，例如 `.\tools\nsis\makensis.exe`。从仓库根目录运行以下命令。
 
-```bash
-./scripts/build-installer.sh
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-installer.ps1
 ```
 
-脚本复用 `publish-win-x86.sh` 的还原、测试与发布检查，再用 NSIS 将完整目录压成 `artifacts/DComEasy-Setup-v3.0.0.exe`。脚本在 `$TMPDIR`（默认 `/tmp`）下创建独立临时目录，退出时清理。开发机首次还原未缓存依赖可能需要联网，**客户电脑安装及运行不需要联网**。安装器只部署 DComEasy，OPC Core Components 仍由软件按需安装或修复。
+脚本调用 `publish-win-x86.ps1` 还原依赖、运行测试并发布。生成安装清单时会检查必需文件，拒绝调试符号、私钥、环境文件和日志。NSIS 编译完成后输出 `artifacts/DComEasy-Setup-v3.0.0.exe` 及同名的 `.exe.sha256` 校验文件。版本取自应用程序。首次构建可能需要联网下载依赖，目标机可离线安装。OPC Core Components 由客户端按需安装或修复。
 
 首次安装默认使用安装包所在目录下的 `DComEasy` 目录，也允许选择其他空目录；应选择所有相关账号都能读取和执行的本机目录。安装器创建所有用户可见的桌面和开始菜单快捷方式与卸载入口；若同名快捷方式已被其他文件占用，安装器会使用带编号的名称。软件仍需管理员身份启动。再次运行新版安装器时，若登记目录及卸载器完整，安装器仍显示目录页并默认填入已登记目录；保留原目录会覆盖升级，选择其他空目录则在新目录安装最新版、更新安装登记及安装器管理的快捷方式，旧目录中的已登记卸载器改名为 `Uninstall.exe.disabled`，其余文件保留。升级前必须关闭程序。卸载时默认勾选“保留用户数据”，保留日志、备份和连接历史。单独安装的 OPC 组件不会被卸载。不要从旧的 Downloads 解压副本继续运行软件。
 

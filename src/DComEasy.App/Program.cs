@@ -20,8 +20,7 @@ static class Program
             return ProbeChildRunner.Run(childOptions!);
         }
 
-        UiText.Select(LanguageCatalog.Resolve(new LanguagePreference().Read(),
-            System.Globalization.CultureInfo.CurrentUICulture));
+        UiText.Select(LanguageCatalog.Resolve(new LanguagePreference().Read()));
 
         Application.SetColorMode(SystemColorMode.Classic);
         Application.SetDefaultFont(UiTheme.BodyFont());

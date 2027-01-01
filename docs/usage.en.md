@@ -1,6 +1,6 @@
 # User guide
 
-[Project home](../README.en.md) · [简体中文](usage.md) | English · [License](licensing/LICENSE.en.txt)
+[Project home](../README.md) · [简体中文](usage.md) | English · [License](licensing/LICENSE.en.txt)
 
 ## Startup and language
 
@@ -10,7 +10,7 @@ If the installation registration remains but its directory or `Uninstall.exe` is
 
 The Desktop shortcut is created on the all-users Desktop. Uninstall removes it only if it still matches the shortcut created by setup; a shortcut replaced or modified later is retained.
 
-The interface supports Simplified Chinese and English. The initial selection follows the Windows interface language. You can change it in the sidebar, and the application remembers your choice. Switching languages does not clear inputs or unapplied changes, or repeat diagnosis or connection testing.
+The interface supports Simplified Chinese and English. The first launch defaults to English, regardless of the Windows display language. You can change it in the sidebar, and the application remembers your choice. Switching languages does not clear inputs or unapplied changes, or repeat diagnosis or connection testing.
 
 Drag the title or blank area at the top of the window to move it. The top-right controls minimize, maximize/restore, or close the window. Inputs, buttons, and tables are not drag regions and retain their editing, clicking, and text-selection behavior.
 

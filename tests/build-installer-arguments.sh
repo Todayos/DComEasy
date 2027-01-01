@@ -2,7 +2,8 @@
 set -euo pipefail
 
 repo_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)
-temp_root="${TMPDIR:-/tmp}"
+temp_root="$repo_root/artifacts"
+mkdir -p -- "$temp_root"
 test_root=$(mktemp -d "$temp_root/DComEasy.InstallerArgumentsTests.XXXXXXXX")
 cleanup() {
     rm -r -- "$test_root"

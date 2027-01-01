@@ -18,7 +18,7 @@ internal static partial class Program
             {
                 ("CloseChoiceDialog", [false, false]), ("CloseChoiceDialog", [true, false]),
                 ("CloseChoiceDialog", [false, true]), ("StartupSplash", []),
-                ("Reports.ReportExportDialog", [false]), ("Reports.ReportExportDialog", [true]),
+                ("Reports.ReportExportDialog", []),
                 ("OpcRefreshIntervalDialog", [5]),
                 ("SelectableMessageDialog", ["操作成功 / Completed 32", "提示 / Information", MessageBoxButtons.OK,
                     MessageBoxIcon.Information, MessageBoxDefaultButton.Button1, false, null, 204]),

@@ -133,7 +133,7 @@ public sealed class WorkflowConsistencyTests
         var coordinator = new Coordinator();
         var presenter = new MainFormPresenter(view, coordinator, new Probe(), new Inspector());
         await presenter.ConfigureAsync(default);
-        Assert.Equal(["确认配置计划"], view.Confirmations);
+        Assert.Equal(["Confirm Changes"], view.Confirmations);
         Assert.Equal(0, coordinator.Executions);
         Assert.False(coordinator.Created);
     }
@@ -160,7 +160,7 @@ public sealed class WorkflowConsistencyTests
             .PreviewConfigurationAsync(default);
 
         Assert.True(coordinator.Created);
-        Assert.Equal(["创建导入配置用户"], view.Confirmations);
+        Assert.Equal(["Create imported configuration user"], view.Confirmations);
         Assert.Equal(1, coordinator.Plans);
     }
 

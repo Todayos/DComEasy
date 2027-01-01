@@ -1,7 +1,11 @@
 !ifndef DCOMEASY_DIALOGS_INCLUDED
 !define DCOMEASY_DIALOGS_INCLUDED
 !include "LogicLib.nsh"
-!define DCOMEASY_DIALOG_DLL "${__FILEDIR__}/native/DComEasyDialogs.dll"
+!ifdef NSIS_WIN32_MAKENSIS
+  !define DCOMEASY_DIALOG_DLL "${__FILEDIR__}\native\DComEasyDialogs.dll"
+!else
+  !define DCOMEASY_DIALOG_DLL "${__FILEDIR__}/native/DComEasyDialogs.dll"
+!endif
 ; NSIS recognizes IDOK/IDYES/IDNO only in the MessageBox instruction.
 !define DCOMEASY_IDOK 1
 !define DCOMEASY_IDYES 6

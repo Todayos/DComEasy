@@ -1,6 +1,6 @@
 # DComEasy 常见问题（FAQ）
 
-[项目首页](../README.md) · [双机指南](client-server.md) · [使用指南](usage.md) · [English](faq.en.md)
+[项目首页](../README.zh-CN.md) · [双机指南](client-server.md) · [使用指南](usage.md) · [English](faq.en.md)
 
 以下用 **客户端 A** 表示发起读取的电脑，用 **服务端 B** 表示运行 OPC DA 服务的电脑。按遇到的现象查找问题，操作前先确认在哪台电脑上处理。
 

@@ -467,6 +467,7 @@ internal static partial class Program
         public int CancelledRequests;
         public bool FailActivation { get; set; }
         public bool FailRead { get; set; }
+        public int ReadQuality { get; init; } = 0x40;
         public bool Wait { get; set; }
         public bool FailConnection { get; set; }
         public bool TransportFailure { get; set; }
@@ -495,10 +496,10 @@ internal static partial class Program
                 OpcNodeOperation.Read when r.ItemIds.Count > 0 => new OpcNodeResult([])
                 {
                     ReadResults = r.ItemIds.Select(id => FailRead ? new OpcItemReadResult(id, null, LocalizedText.Raw("read denied"))
-                        : new OpcItemReadResult(id, new(id, "23.5", 0x40, DateTimeOffset.UtcNow))).ToArray()
+                        : new OpcItemReadResult(id, new(id, "23.5", ReadQuality, DateTimeOffset.UtcNow))).ToArray()
                 },
                 OpcNodeOperation.Read => FailRead ? new OpcNodeResult([], Error: LocalizedText.Raw("read denied"))
-                    : new OpcNodeResult([], new(r.ItemId!, "23.5", 0x40, DateTimeOffset.UtcNow)),
+                    : new OpcNodeResult([], new(r.ItemId!, "23.5", ReadQuality, DateTimeOffset.UtcNow)),
                 _ => null
             };
             return OperationResult<ConnectionProbeResult>.Success(ProbeErrorClassifier.Succeeded(TimeSpan.Zero) with { NodeResult = result, ExecutionContext = Context });

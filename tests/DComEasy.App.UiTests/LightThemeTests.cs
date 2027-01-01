@@ -167,8 +167,7 @@ internal static partial class Program
                 Application.DoEvents();
                 foreach (var name in new[] { "DComEasy.App.Reports.ReportExportDialog", "DComEasy.App.StartupSplash", "DComEasy.App.CloseChoiceDialog", "DComEasy.App.SelectableMessageDialog", "DComEasy.App.OpcRefreshIntervalDialog" })
                 {
-                    var args = name.EndsWith("ReportExportDialog") ? new object[] { false }
-                        : name.EndsWith("CloseChoiceDialog") ? new object[] { false, true }
+                    var args = name.EndsWith("CloseChoiceDialog") ? new object[] { false, true }
                         : name.EndsWith("SelectableMessageDialog") ? new object?[] { "请确认配置 / Confirm configuration", "操作确认 / Confirmation", MessageBoxButtons.YesNo, MessageBoxIcon.Information, MessageBoxDefaultButton.Button1, true, null, 204 }
                         : name.EndsWith("OpcRefreshIntervalDialog") ? new object[] { 5 }
                         : Array.Empty<object>();

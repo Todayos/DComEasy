@@ -188,11 +188,19 @@ internal static partial class Program
             Thread.Sleep(250);
             Application.DoEvents();
             var bitmap = new Bitmap(grid.Width, grid.Height);
-            using var graphics = Graphics.FromImage(bitmap);
-            graphics.CopyFromScreen(grid.PointToScreen(Point.Empty), Point.Empty, grid.Size);
+            if (IsIsolatedDesktop())
+                grid.DrawToBitmap(bitmap, new Rectangle(Point.Empty, grid.Size));
+            else
+            {
+                using var graphics = Graphics.FromImage(bitmap);
+                graphics.CopyFromScreen(grid.PointToScreen(Point.Empty), Point.Empty, grid.Size);
+            }
             return bitmap;
         }
     }
+
+    [System.Runtime.InteropServices.DllImport("user32.dll", EntryPoint = "SendMessageW")]
+    private static extern IntPtr SendDragMessage(IntPtr handle, uint message, IntPtr buttons, IntPtr location);
 
     private static void CheckMouseTextSelection(MainForm form, DataGridView grid, string? screenshotDirectory)
     {
@@ -241,6 +249,7 @@ internal static partial class Program
             "the right-click menu must retain the selected text");
         grid.ContextMenuStrip.Close();
 
+        var isolated = IsIsolatedDesktop();
         var oldCursor = Cursor.Position;
         try
         {
@@ -254,22 +263,37 @@ internal static partial class Program
             // double-click window and wait for foreground activation to settle.
             Thread.Sleep(SystemInformation.DoubleClickTime + 50);
             Application.DoEvents();
-            var screenStart = grid.PointToScreen(start);
-            SetCursorPos(screenStart.X, screenStart.Y);
-            MouseEvent(0x0002, 0, 0, 0, UIntPtr.Zero);
+            if (isolated) SendGridMouse(0x0201, start); // WM_LBUTTONDOWN
+            else
+            {
+                var screenStart = grid.PointToScreen(start);
+                SetCursorPos(screenStart.X, screenStart.Y);
+                MouseEvent(0x0002, 0, 0, 0, UIntPtr.Zero);
+            }
             PumpUntil(() => grid.Capture, "native mouse down must begin selection on the grid itself");
-            var target = grid.PointToScreen(end);
-            SetCursorPos(target.X, target.Y);
+            // WinForms reads the physical button state for WM_MOUSEMOVE.
+            if (isolated)
+                typeof(Control).GetMethod("OnMouseMove", PrivateInstance)!.Invoke(grid,
+                    [new MouseEventArgs(MouseButtons.Left, 0, end.X, end.Y, 0)]);
+            else
+            {
+                var target = grid.PointToScreen(end);
+                SetCursorPos(target.X, target.Y);
+            }
             PumpUntil(() => grid.GetClipboardContent()?.GetText(TextDataFormat.UnicodeText) == "alpha",
                 "native mouse dragging must select original text without an input box");
         }
         finally
         {
-            MouseEvent(0x0004, 0, 0, 0, UIntPtr.Zero);
+            if (isolated) SendGridMouse(0x0202, end); // WM_LBUTTONUP
+            else MouseEvent(0x0004, 0, 0, 0, UIntPtr.Zero);
             PumpUntil(() => !grid.Capture, "releasing the mouse must finish selection");
             form.TopMost = false;
-            SetCursorPos(oldCursor.X, oldCursor.Y);
+            if (!isolated) SetCursorPos(oldCursor.X, oldCursor.Y);
         }
+
+        void SendGridMouse(uint message, Point point) =>
+            SendDragMessage(grid.Handle, message, message == 0x0202 ? 0 : 1, point.X | (point.Y << 16));
         if (screenshotDirectory is not null)
         {
             Directory.CreateDirectory(screenshotDirectory);

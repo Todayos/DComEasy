@@ -1,8 +1,12 @@
 # README 视觉资源
 
-这些 SVG 和 GIF 仅用于仓库中英文产品首页，不参与应用打包，不修改软件界面。
+中英文 GIF 由 Windows 客户端的真实界面和模拟 OPC DA 数据生成。每份 23 秒，共 29 帧，分辨率为 1080 × 654。演示依次展示诊断、配置、模板、连接、读取、监测、趋势和采样明细。录制在独立桌面进行，不使用现场账号或服务器。
 
-- `quick-start-zh-CN.gif` 与 `quick-start-en-US.gif` 是旧版 2.1.2 的中英文项目演示，在隔离桌面捕获界面后合成。当前源码已移除离线授权页面。每个旧版演示 27 秒，依次展示配置诊断、离线授权、执行配置、网络检测、连接测试、监测任务、实时趋势和采样明细。账号、授权、服务器、防火墙规则和点位读数均为示例数据。演示隐藏产品发布版本号，保留进程位数与 OPC 组件版本。
+在已安装 .NET 10 SDK 和 FFmpeg 的 Windows 环境中，从仓库根目录运行以下命令即可重新生成 `quick-start-en-US.gif` 和 `quick-start-zh-CN.gif`。
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-readme-gifs.ps1
+```
 
 - 配色与应用的浅灰蓝主题一致：横幅底色 `#f3f5f7`，主色 `#2563eb`，正文 `#202b3b`，辅助文字 `#526173`，边框 `#ccd4de`。
 - 横幅中的 DE 连接标识沿用 [应用图标生成脚本](../../../scripts/new-app-icon.ps1) 的几何图形；中英文版本使用相同的路径和比例。

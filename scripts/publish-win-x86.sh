@@ -43,6 +43,7 @@ dotnet publish "$app_project" \
     --no-restore \
     --nologo \
     -m:1 \
+    -p:DebugType=None -p:DebugSymbols=false -p:CopyOutputSymbolsToPublishDirectory=false \
     -p:PublishSingleFile=false \
     -p:PublishTrimmed=false \
     -p:PublishReadyToRun=false \
@@ -77,9 +78,12 @@ test -s "$output/zh-CN/DComEasy.Core.resources.dll"
 if compgen -G "$output/*.msm" >/dev/null \
     || compgen -G "$output/*Cleanup*" >/dev/null \
     || compgen -G "$output/*sdk*" >/dev/null \
-    || find "$output" -type f \( -name 'issue-license.py' -o -name '*issuer-ledger*' \) -print -quit | grep -q .; then
-    echo "发布目录包含不应分发的 MSM、SDK、清理脚本或激活码签发文件。" >&2
+    || find "$output" -type f \( -iname 'issue-license*' -o -iname '*issuer-ledger*' -o -iname 'issuer-key*' \
+        -o -iname 'LicenseMaker*' -o -iname '.env*' -o -iname '*.b64' -o -iname '*.pfx' -o -iname '*.p12' \
+        -o -iname '*.key' -o -iname '*.pem' -o -iname '*.dc' -o -iname '*.pdb' -o -iname '*.log' \
+        -o -iname '*.dmp' \) -print -quit | grep -q .; then
+    echo "发布目录包含开发文件、私密文件或调试信息。" >&2
     exit 1
 fi
 
-echo "打包完成：$output"
+echo "打包完成：artifacts/DComEasy-win-x86"

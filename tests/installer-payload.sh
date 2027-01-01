@@ -2,7 +2,8 @@
 set -euo pipefail
 
 repo_root=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd -P)
-temp_root="${TMPDIR:-/tmp}"
+temp_root="$repo_root/artifacts"
+mkdir -p -- "$temp_root"
 test_root=$(mktemp -d "$temp_root/DComEasy.InstallerPayloadTests.XXXXXXXX")
 cleanup() {
     rm -r -- "$test_root"
@@ -48,14 +49,16 @@ for required in DComEasy.dll coreclr.dll System.Windows.Forms.dll \
     mv -- "$test_root/withheld" "$publish/$required"
 done
 
-touch -- "$publish/issuer-key.b64"
-if "$repo_root/scripts/installer/generate-payload.sh" "$publish" "$include" 2>"$test_root/error.txt"; then
-    printf 'Issuer key was accepted as an installer payload\n' >&2
-    exit 1
-fi
-[[ $(<"$test_root/error.txt") == *'Forbidden installer payload: issuer-key.b64'* ]]
-[[ $(<"$include") == "$generated" ]]
-rm -- "$publish/issuer-key.b64"
+for forbidden in issuer-key.b64 .env .env.local sample.dc DComEasy.pdb test.pfx user.log; do
+    touch -- "$publish/$forbidden"
+    if "$repo_root/scripts/installer/generate-payload.sh" "$publish" "$include" 2>"$test_root/error.txt"; then
+        printf 'Private file accepted as an installer payload: %s\n' "$forbidden" >&2
+        exit 1
+    fi
+    [[ $(<"$test_root/error.txt") == *"Forbidden installer payload: $forbidden"* ]]
+    [[ $(<"$include") == "$generated" ]]
+    rm -- "$publish/$forbidden"
+done
 
 mkdir -- "$publish/empty\$injected"
 if "$repo_root/scripts/installer/generate-payload.sh" "$publish" "$include" 2>"$test_root/error.txt"; then
@@ -67,7 +70,17 @@ fi
 rmdir -- "$publish/empty\$injected"
 
 setup="$test_root/DComEasy-Setup-test.exe"
-makensis -V2 "-DPAYLOAD_INCLUDE=$include" "-DOUTPUT_FILE=$setup" \
+relative="../../artifacts/${test_root##*/}"
+[[ "$generated" != *"$repo_root"* ]]
+nsis_include="$relative/payload.nsh"
+nsis_output="$relative/DComEasy-Setup-test.exe"
+if [[ "$OSTYPE" == msys* ]]; then
+    nsis_include=${nsis_include//\//\\}
+    nsis_output=${nsis_output//\//\\}
+fi
+makensis -V2 -INPUTCHARSET UTF8 \
+    "-DPAYLOAD_INCLUDE=$nsis_include" \
+    "-DOUTPUT_FILE=$nsis_output" \
     "$repo_root/scripts/installer/DComEasy.nsi"
 [[ -s "$setup" ]]
 printf 'Installer payload tests passed\n'

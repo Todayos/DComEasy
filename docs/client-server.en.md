@@ -1,6 +1,6 @@
 # OPC DA on two PCs — client and server setup
 
-[Home](../README.en.md) · [User guide](usage.en.md) · [FAQ](faq.en.md) · [简体中文](client-server.md)
+[Home](../README.md) · [User guide](usage.en.md) · [FAQ](faq.en.md) · [简体中文](client-server.md)
 
 **Client A initiates the connection. Server B supplies the tags.** If an OPC DA server is already available, start by installing DComEasy on A. B can receive the checks without a second copy of DComEasy.
 

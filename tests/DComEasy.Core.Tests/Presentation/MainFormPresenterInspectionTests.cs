@@ -66,7 +66,7 @@ public sealed class MainFormPresenterInspectionTests
 
         await presenter.ConfigureAsync(default);
 
-        Assert.Equal(["确认配置计划"], view.ConfirmationTitles);
+        Assert.Equal(["Confirm Changes"], view.ConfirmationTitles);
         Assert.Equal(1, coordinator.EnsureUserCalls);
         Assert.NotNull(coordinator.LastRequest);
         Assert.Equal(0, coordinator.ExecuteCalls);
@@ -205,7 +205,7 @@ public sealed class MainFormPresenterInspectionTests
         await presenter.ConfigureAsync(default);
 
         Assert.DoesNotContain("高风险权限确认", view.ConfirmationTitles);
-        Assert.Equal(["确认配置计划"], view.ConfirmationTitles);
+        Assert.Equal(["Confirm Changes"], view.ConfirmationTitles);
     }
 
     [Fact]

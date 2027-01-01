@@ -471,7 +471,7 @@ internal static partial class Program
         Verify(main, Create("SelectableMessageDialog", "Test", "Test", MessageBoxButtons.YesNo,
             MessageBoxIcon.Question, MessageBoxDefaultButton.Button2, true, null, 204));
         Verify(main, Create("CloseChoiceDialog", false, true));
-        Verify(main, Create("Reports.ReportExportDialog", true), accept: true);
+        Verify(main, Create("Reports.ReportExportDialog"), accept: true);
         Verify(main, Create("OpcRefreshIntervalDialog", 5));
         var server = new MonitoringServer("test-host", 135, "Test.Opc", null);
         Verify(main, Create("Monitoring.AddToMonitoringTaskDialog", server, Array.Empty<MonitoringTaskDraft>()));

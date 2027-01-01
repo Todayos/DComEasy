@@ -7,11 +7,19 @@ namespace DComEasy.Core.Tests.Localization;
 public sealed class LocalizationTests
 {
     [Theory]
+    [InlineData(null, "en-US")]
+    [InlineData("invalid", "en-US")]
+    [InlineData("zh-CN", "zh-CN")]
+    [InlineData("EN-us", "en-US")]
+    public void Startup_defaults_to_English_unless_a_valid_preference_exists(string? saved, string expected) =>
+        Assert.Equal(expected, LanguageCatalog.Resolve(saved));
+
+    [Theory]
     [InlineData(null, "zh-TW", "zh-CN")]
     [InlineData(null, "de-DE", "en-US")]
     [InlineData("en-US", "zh-CN", "en-US")]
     [InlineData("invalid", "zh-CN", "zh-CN")]
-    public void Saved_language_overrides_system_with_safe_fallback(string? saved, string system, string expected) =>
+    public void Saved_language_overrides_explicit_fallback(string? saved, string system, string expected) =>
         Assert.Equal(expected, LanguageCatalog.Resolve(saved, CultureInfo.GetCultureInfo(system)));
 
     [Theory]

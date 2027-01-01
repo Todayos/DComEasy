@@ -12,11 +12,16 @@ internal static partial class Program
     private static extern bool GetUserObjectInformationW(IntPtr handle, int index,
         System.Text.StringBuilder text, uint length, out uint needed);
 
-    private static bool UseIsolatedSidebarDesktop()
+    private static bool IsIsolatedDesktop()
     {
         var name = new System.Text.StringBuilder(256);
-        if (GetUserObjectInformationW(GetThreadDesktop(GetCurrentThreadId()), 2, name, 512, out _)
-            && name.ToString() == "DComEasy.SidebarValidation") return true;
+        return GetUserObjectInformationW(GetThreadDesktop(GetCurrentThreadId()), 2, name, 512, out _)
+            && name.ToString() == "DComEasy.SidebarValidation";
+    }
+
+    private static bool UseIsolatedSidebarDesktop()
+    {
+        if (IsIsolatedDesktop()) return true;
         Console.Error.WriteLine("Sidebar validation requires the isolated DComEasy.SidebarValidation desktop; refusing to show windows on the user desktop.");
         return false;
     }

@@ -16,7 +16,10 @@ public partial class MainForm
         IReadOnlyList<IReadOnlyDictionary<string, bool>> Permissions,
         EnvironmentRepair Repairs,
         bool ImportedTemplateActive,
-        bool HasDraft);
+        bool HasDraft)
+    {
+        public override string ToString() => nameof(ConfigurationTemplateUiSnapshot);
+    }
 
     public bool ImportedConfigurationTemplateActive { get; private set; }
 

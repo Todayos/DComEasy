@@ -6,7 +6,7 @@ namespace DComEasy.Core.Localization;
 public static class UiText
 {
     private static readonly TextLocalizer Localizer = new();
-    private static CultureInfo _culture = CultureInfo.GetCultureInfo("zh-CN");
+    private static CultureInfo _culture = CultureInfo.GetCultureInfo(LanguageCatalog.DefaultLanguage);
     public static CultureInfo Culture => _culture;
     public static event Action? Changed;
 

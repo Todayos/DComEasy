@@ -21,3 +21,11 @@ issuer-key*.b64
 *.pem
 *.key
 *.dc
+.env
+.env.*
+!.env.example
+*.p12
+*.dmp
+*.pdb
+*.log
+/monitoring-validation/

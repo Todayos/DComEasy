@@ -27,7 +27,7 @@ if [[ "$compile_output" != *'FLOW_TEST_MODE_READY'* ]]; then
     exit 1
 fi
 
-/mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe \
+powershell.exe \
     -NoProfile -NonInteractive -ExecutionPolicy Bypass \
     -File "$(wslpath -w "$repo_root/tests/installer-flow.ps1")" \
     -Setup "$(wslpath -w "$setup")"

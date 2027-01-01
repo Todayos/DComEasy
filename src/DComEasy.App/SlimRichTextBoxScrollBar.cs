@@ -7,6 +7,8 @@ internal sealed class SlimRichTextBoxScrollBar : Control
     private const int EmGetLineCount = 0x00BA;
     private const int EmGetFirstVisibleLine = 0x00CE;
     private const int EmLineScroll = 0x00B6;
+    private const int WmVScroll = 0x0115;
+    private const int SbBottom = 7;
 
     private readonly RichTextBox _textBox;
     private bool _dragging;
@@ -197,10 +199,13 @@ internal sealed class SlimRichTextBoxScrollBar : Control
 
     private void SetFirstVisibleLine(int requested)
     {
-        var line = Math.Clamp(requested, 0, Math.Max(0, TotalLines - VisibleLines));
-        var delta = line - FirstVisibleLine;
+        var delta = Math.Max(0, requested) - FirstVisibleLine;
         if (delta == 0) return;
-        SendMessage(_textBox.Handle, EmLineScroll, IntPtr.Zero, new IntPtr(delta));
+        // Mixed font sizes make the last page taller than the estimated line count.
+        if (delta > 0 && requested >= TotalLines - VisibleLines)
+            SendMessage(_textBox.Handle, WmVScroll, new IntPtr(SbBottom), IntPtr.Zero);
+        else
+            SendMessage(_textBox.Handle, EmLineScroll, IntPtr.Zero, new IntPtr(delta));
         Invalidate();
     }
 

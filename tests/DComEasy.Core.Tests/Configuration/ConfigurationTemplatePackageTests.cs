@@ -42,6 +42,15 @@ public sealed class ConfigurationTemplatePackageTests
     }
 
     [Fact]
+    public void Formatting_a_template_does_not_disclose_the_password()
+    {
+        const string password = "example-not-for-logs";
+        var template = ConfigurationTemplateTestData.Valid(password: password);
+        Assert.DoesNotContain(password, template.Credential.ToString());
+        Assert.DoesNotContain(password, template.ToString());
+    }
+
+    [Fact]
     public void Missing_password_round_trips_without_a_placeholder()
     {
         var sut = new ConfigurationTemplatePackageService();

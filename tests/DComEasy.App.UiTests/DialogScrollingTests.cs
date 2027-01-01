@@ -15,7 +15,9 @@ internal static partial class Program
             {
                 UiText.Select(language);
                 CheckDialogLayout(language, screenshots);
-                var text = string.Join("\n", Enumerable.Repeat(UiText.Get("App.Inspection.Help.Topic1.Steps"), 8)).Replace("\n", Environment.NewLine, StringComparison.Ordinal);
+                var heading = UiText.Get("App.Inspection.Help.Topic1");
+                var section = heading + "\n" + UiText.Get("App.Inspection.Help.Topic1.Steps");
+                var text = string.Join("\n", Enumerable.Repeat(section, 8)).ReplaceLineEndings("\r\n");
                 var type = typeof(MainForm).Assembly.GetType("DComEasy.App.SelectableMessageDialog")!;
                 using var dialog = (Form)Activator.CreateInstance(type, PrivateInstance, null,
                     [text, UiText.Get("App.Inspection.Help.Title"), MessageBoxButtons.OK, MessageBoxIcon.Information,
@@ -43,7 +45,9 @@ internal static partial class Program
                 message.Select(message.Text.IndexOf("1. ", StringComparison.Ordinal) + 3, 1);
                 Check(headingSize > message.SelectionFont?.SizeInPoints && message.SelectionHangingIndent > 0,
                     $"{language}: help headings must stand out and wrapped steps must align with their text");
-                message.Select(message.Text.LastIndexOf("\n1. ", StringComparison.Ordinal) - 1, 1);
+                var lastHeading = message.Text.LastIndexOf(heading, StringComparison.Ordinal);
+                Check(lastHeading > 0, $"{language}: the final help heading must be present");
+                message.Select(lastHeading, heading.Length);
                 Check(message.SelectionFont?.SizeInPoints == headingSize, $"{language}: section styling must survive CRLF line breaks");
                 message.Select(0, 0);
                 Save("top");
@@ -105,10 +109,10 @@ internal static partial class Program
     private static void CheckDialogLayout(string language, string? screenshots)
     {
         var zh = language == "zh-CN";
-        foreach (var (name, option) in new (string, object)[] { ("Reports.ReportExportDialog", false), ("OpcRefreshIntervalDialog", 5) })
+        foreach (var (name, arguments) in new (string, object[])[] { ("Reports.ReportExportDialog", []), ("OpcRefreshIntervalDialog", [5]) })
         {
             var formType = typeof(MainForm).Assembly.GetType("DComEasy.App." + name)!;
-            using var form = (Form)Activator.CreateInstance(formType, PrivateInstance, null, [option], null)!;
+            using var form = (Form)Activator.CreateInstance(formType, PrivateInstance, null, arguments, null)!;
             form.StartPosition = FormStartPosition.Manual;
             form.Location = new Point(-32000, -32000);
             form.Show();

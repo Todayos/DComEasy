@@ -56,7 +56,7 @@ for source in "${files[@]}"; do
     filename=${relative##*/}
     validate_relative_path "$relative"
     case "$filename" in
-        issuer-key*|LicenseMaker*|issue-license*|*issuer-ledger*|*.b64|*.pfx|*.pem|*.key)
+        issuer-key*|LicenseMaker*|issue-license*|*issuer-ledger*|*.b64|*.pfx|*.pem|*.key|*.p12|*.dc|.env*|*.pdb|*.dmp|*.log)
             printf 'Forbidden installer payload: %s\n' "$relative" >&2
             exit 1
             ;;
@@ -73,6 +73,10 @@ if [[ "$publish_dir" == *'$'* || "$publish_dir" == *'"'* ||
     exit 1
 fi
 
+# NSIS resolves File directives from the directory containing DComEasy.nsi.
+installer_dir=$(dirname -- "${BASH_SOURCE[0]}")
+source_root=$(realpath --relative-to="$installer_dir" -- "$publish_dir")
+
 include_temp="$output_include.tmp.$$"
 cleanup() { [[ ! -e "$include_temp" ]] || rm -- "$include_temp"; }
 trap cleanup EXIT
@@ -88,7 +92,9 @@ trap cleanup EXIT
             destination='$INSTDIR\'"${folder//\//\\}"
         fi
         printf '  ClearErrors\n  SetOutPath "%s"\n  IfErrors install_failed\n' "$destination"
-        printf '  ClearErrors\n  File "%s"\n  IfErrors install_failed\n' "$source"
+        input="$source_root/$relative"
+        if [[ "$OSTYPE" == msys* ]]; then input=${input//\//\\}; fi
+        printf '  ClearErrors\n  File "%s"\n  IfErrors install_failed\n' "$input"
     done
     printf '!macroend\n!macro UninstallPayload\n'
     file_index=0

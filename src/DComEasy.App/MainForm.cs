@@ -46,8 +46,7 @@ public partial class MainForm : Form, IMainView
         _networkTools = networkTools;
         _connectionHistoryStore = new ConnectionHistoryStore(connectionHistoryDirectory);
         _languagePreference = new LanguagePreference(languagePreferencePath);
-        UiText.Select(LanguageCatalog.Resolve(_languagePreference.Read(),
-            initialUiCulture ?? System.Globalization.CultureInfo.CurrentUICulture));
+        UiText.Select(LanguageCatalog.Resolve(_languagePreference.Read(), initialUiCulture));
         _connectionLogPreference = new ConnectionLogPreference(connectionLogPreferencePath);
         _connectionLogHeight = _connectionLogPreference.Read();
         _configurationTemplateWorkflow = new ConfigurationTemplateWorkflow(

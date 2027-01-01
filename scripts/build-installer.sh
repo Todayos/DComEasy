@@ -10,7 +10,8 @@ if [[ ! "$product_version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
     exit 1
 fi
 output="$repo_root/artifacts/DComEasy-Setup-v$product_version.exe"
-build_temp=$(mktemp -d "${TMPDIR:-/tmp}/DComEasy.InstallerBuild.XXXXXXXX")
+mkdir -p -- "$repo_root/artifacts"
+build_temp=$(mktemp -d "$repo_root/artifacts/installer-XXXXXXXX")
 cleanup() {
     local result=$?
     rm -r -- "$build_temp"
@@ -25,22 +26,29 @@ if ! command -v -- "$compiler" >/dev/null 2>&1; then
     exit 1
 fi
 
-export TMPDIR="$build_temp"
-
 "$repo_root/scripts/publish-win-x86.sh"
 
 publish_dir="$repo_root/artifacts/DComEasy-win-x86"
 include="$build_temp/payload.nsh"
 output_temp="$build_temp/DComEasy-Setup-v$product_version.exe"
 "$repo_root/scripts/installer/generate-payload.sh" "$publish_dir" "$include"
-"$compiler" -V2 \
-    "-DPAYLOAD_INCLUDE=$include" \
-    "-DOUTPUT_FILE=$output_temp" \
+relative="../../artifacts/${build_temp##*/}"
+nsis_include="$relative/payload.nsh"
+nsis_output="$relative/${output_temp##*/}"
+if [[ "$OSTYPE" == msys* ]]; then
+    nsis_include=${nsis_include//\//\\}
+    nsis_output=${nsis_output//\//\\}
+fi
+"$compiler" -V2 -INPUTCHARSET UTF8 \
+    "-DPAYLOAD_INCLUDE=$nsis_include" \
+    "-DOUTPUT_FILE=$nsis_output" \
     "-DPRODUCT_VERSION=$product_version" \
     "$repo_root/scripts/installer/DComEasy.nsi"
 if [[ ! -s "$output_temp" ]]; then
     printf 'NSIS 未生成有效安装包：%s\n' "$output_temp" >&2
     exit 1
 fi
+(cd "$build_temp" && sha256sum "${output_temp##*/}" > checksum)
 mv -- "$output_temp" "$output"
-printf '离线安装包已生成：%s\n' "$output"
+mv -- "$build_temp/checksum" "$output.sha256"
+printf '离线安装包已生成：artifacts/%s\n' "${output##*/}"

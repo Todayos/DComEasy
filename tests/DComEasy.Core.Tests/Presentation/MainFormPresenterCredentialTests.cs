@@ -233,7 +233,7 @@ public sealed class MainFormPresenterCredentialTests
         Assert.Null(store.SavedCredential);
         Assert.Equal(string.Empty, view.UserName);
         Assert.Equal(string.Empty, view.Password);
-        Assert.Contains("确认清除用户信息", view.ConfirmationTitles);
+        Assert.Contains("Clear User Details", view.ConfirmationTitles);
     }
 
     [Fact]
@@ -253,7 +253,7 @@ public sealed class MainFormPresenterCredentialTests
 
         Assert.Equal("opcuser", store.SavedCredential?.UserName);
         Assert.Equal("secret", view.Password);
-        Assert.Equal(["确认清除用户信息"], view.ConfirmationTitles);
+        Assert.Equal(["Clear User Details"], view.ConfirmationTitles);
     }
 
     [Fact]
@@ -270,7 +270,7 @@ public sealed class MainFormPresenterCredentialTests
         Assert.Null(store.SavedCredential);
         Assert.Equal("opcuser", view.UserName);
         Assert.True(view.UserCreationAvailable);
-        Assert.Contains("确认删除本地账户", view.ConfirmationTitles);
+        Assert.Contains("Confirm local account deletion", view.ConfirmationTitles);
         Assert.True(view.LastConfirmationHighRisk);
     }
 

@@ -30,7 +30,7 @@ DComEasy 面向 Windows OPC DA / DCOM 的现场部署、调试与维护，以集
 
 人工 DCOM 配置涉及分别设置默认身份验证、访问权限和启动权限，依据微软的[系统级 DCOM 安全配置说明](https://learn.microsoft.com/en-us/windows/win32/com/setting-machine-wide-security-using-dcomcnfg)；限制权限的独立编辑入口可参见[远程连接的 DCOM 权限设置步骤](https://learn.microsoft.com/en-us/windows/win32/wmisdk/securing-a-remote-wmi-connection)。后者以 WMI 为场景，此处仅用于说明 Windows 的操作入口，不将其具体授权对象或权限建议当作 OPC 配置方案。
 
-软件能力依据本仓库[项目说明](../README.md)和[使用指南](usage.md)。表中的“减少往返”“便于验证”等属于基于操作方式的价值判断，未测量节约时间、错误率或熟练度门槛。
+软件能力依据本仓库[项目说明](../README.zh-CN.md)和[使用指南](usage.md)。表中的“减少往返”“便于验证”等属于基于操作方式的价值判断，未测量节约时间、错误率或熟练度门槛。
 
 ## 推荐展示方式
 

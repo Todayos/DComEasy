@@ -1,6 +1,6 @@
 # 双机调试 OPC DA，客户端和服务端分别怎么用
 
-[项目首页](../README.md) · [使用指南](usage.md) · [常见问题](faq.md) · [English](client-server.en.md)
+[项目首页](../README.zh-CN.md) · [使用指南](usage.md) · [常见问题](faq.md) · [English](client-server.en.md)
 
 **客户端 A 发起连接，服务端 B 提供点位。** 如果已有正常运行的 OPC DA 服务，先在 A 上安装 DComEasy 测试。B 上无需为了接受检测再装一份 DComEasy。
 

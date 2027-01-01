@@ -33,7 +33,7 @@ The cleanup script remediates both, on demand.
    The 32-bit proxy/stub DLLs install into the system folder. When they are
    delivered by the combined 64-bit MSI, Windows Installer's WIN64DUALFOLDERS
    behavior resolves those 32-bit system-folder components to "no action" on
-   uninstall, so the DLL *files* are left in `C:\Windows\SysWOW64` even though
+   uninstall, so the DLL *files* are left in `%SystemRoot%\SysWOW64` even though
    their COM registration is correctly removed. This is a cosmetic file leftover,
    not a functional problem. (It cannot be fixed reliably inside the MSI without
    risking clean installs — so it is handled here instead.)

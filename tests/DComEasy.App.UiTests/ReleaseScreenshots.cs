@@ -16,7 +16,7 @@ internal static partial class Program
         var stateDirectory = Path.Combine(Path.GetTempPath(), "DComEasy.ReleaseScreenshots", language);
         Directory.CreateDirectory(stateDirectory);
         var monitoringOnly = Environment.GetEnvironmentVariable("DCOMEASY_CAPTURE_MONITORING_ONLY") == "1";
-        using var form = new MainForm(new NodeCoordinator(), new NodeProbe(), new Inspector(), new NodeCredentialStore(),
+        using var form = new MainForm(new NodeCoordinator(), new NodeProbe { ReadQuality = 0xC0 }, new Inspector(), new NodeCredentialStore(),
             languagePreferencePath: Path.Combine(stateDirectory, "language.json"),
             connectionHistoryDirectory: Path.Combine(stateDirectory, "history"),
             initialUiCulture: CultureInfo.GetCultureInfo(language));
@@ -27,7 +27,7 @@ internal static partial class Program
         {
             new("OPCEnum", BackendText.B("Opc.Version"), "3.1.4.132", InspectionStatus.Passed, BackendText.B("Opc.VersionReady"))
                 { RequiredValueText = BackendText.B("Opc.VersionRequirement") },
-            new("OPCEnum", BackendText.B("Opc.Registration"), @"C:\Windows\SysWOW64\OpcEnum.exe", InspectionStatus.Passed, BackendText.B("Opc.RegistrationReady"))
+            new("OPCEnum", BackendText.B("Opc.Registration"), @"SysWOW64\OpcEnum.exe", InspectionStatus.Passed, BackendText.B("Opc.RegistrationReady"))
                 { RequiredValueText = BackendText.B("Opc.RegistrationRequirement") },
             new("OPCEnum", BackendText.B("Opc.Service"), BackendText.B("State.InstalledStopped"), InspectionStatus.Warning, BackendText.B("Opc.StartRecommended"))
                 { RequiredValueText = BackendText.B("Opc.ServiceRequirement") }
@@ -67,6 +67,8 @@ internal static partial class Program
         Field<Button>(form, "ConfigurationNavigationButton").PerformClick();
         Wait();
         Capture("configuration");
+        Field<Button>(form, "ConfigurationTemplateButton").PerformClick();
+        Capture("templates");
         Field<Button>(form, "ConnectionNavigationButton").PerformClick();
         Field<TextBox>(form, "HostTextBox").Text = "demo-server";
         Field<Control>(form, "ProgIdTextBox").Text = "Demo.OPCServer";
@@ -99,7 +101,7 @@ internal static partial class Program
         }
         var taskId = Guid.NewGuid();
         var runId = Guid.NewGuid();
-        var startedAt = new DateTimeOffset(2026, 10, 13, 2, 9, 46, TimeSpan.Zero);
+        var startedAt = new DateTimeOffset(captureStartedUtc);
         var points = new[]
         {
             new MonitoringPoint("Temperature", "Demo.Channel1.Temperature"),
@@ -110,7 +112,7 @@ internal static partial class Program
         var task = new MonitoringTaskDraft(taskId,
             language == "zh-CN" ? "多点趋势监测" : "Multi-point Monitoring", points, 1,
             new MonitoringTriggerDraft(true, points[0].ItemId, NumericComparison.LessThan, 23.7),
-            30, 30, "D:\\DemoReports", startedAt.AddMinutes(-3), server);
+            30, 30, "DemoReports", startedAt.AddMinutes(-3), server);
         var batches = Enumerable.Range(0, 40).Select(round =>
         {
             var at = startedAt.AddSeconds(round);
@@ -142,13 +144,24 @@ internal static partial class Program
         using (var trend = (Form)Activator.CreateInstance(trendType, PrivateInstance, null,
             [task, readTrend, batches, null], null)!)
         {
-            trend.Size = new Size(1600, 900);
+            trend.Size = form.Size;
             trend.Show(form);
             Application.DoEvents();
             Field<System.Windows.Forms.Timer>(trend, "_timer").Stop();
             Check(Field<MonitoringTrendControl>(trend, "_chart").Series.Count == 3,
                 "release trend screenshot must draw all three demo series");
             CaptureControl(trend, monitoringOnly ? "demo-monitoring-trend" : "monitoring-trend");
+            if (!monitoringOnly)
+            {
+                var setData = trendType.GetMethod("SetData", PrivateInstance)!;
+                for (var count = 20; count <= batches.Length; count++)
+                {
+                    setData.Invoke(trend, [task, batches[..count]]);
+                    CaptureControl(trend, $"trend-{count}");
+                }
+                Descendants(trend).OfType<TabControl>().Single().SelectedIndex = 1;
+                CaptureControl(trend, "samples");
+            }
             trend.Close();
         }
         var triggerBatch = batches[20];

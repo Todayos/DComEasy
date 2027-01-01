@@ -1,6 +1,6 @@
 # Building and testing
 
-[Project home](../../README.en.md) · [简体中文](building.md) | English · [License](../../LICENSE)
+[Project home](../../README.md) · [简体中文](building.md) | English · [License](../../LICENSE)
 
 This guide covers building and testing DComEasy from source. End users run the offline installer and do not need an SDK.
 
@@ -39,13 +39,13 @@ Publishing again deletes and recreates that output directory. Do not store manua
 
 ## Build the offline setup EXE
 
-The Bash packaging script runs the full test suite before invoking NSIS. Some tests call Windows APIs and can fail under WSL even if the Windows build passes.
+Install Git for Windows and NSIS 3 on Windows. Add `makensis.exe` to PATH or set `DCOMEASY_MAKENSIS` to a relative path such as `.\tools\nsis\makensis.exe`. Run this command from the repository root.
 
-```bash
-./scripts/build-installer.sh
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-installer.ps1
 ```
 
-The script reuses `publish-win-x86.sh` to restore, test, publish, and verify the payload, then uses NSIS to produce `artifacts/DComEasy-Setup-v3.0.0.exe`. The script creates a unique directory under `$TMPDIR` (default `/tmp`) and removes it on exit. Restoring uncached dependencies on the build machine may require network access. The target PC needs no network access to install or run the self-contained application. The installer does not install OPC Core Components; the application continues to install or repair them on demand.
+The script calls `publish-win-x86.ps1` to restore, test and publish the app. It checks required files and rejects debug symbols, private keys, environment files and logs before compiling the installer. The app version determines the output names, `artifacts/DComEasy-Setup-v3.0.0.exe` and its `.exe.sha256` checksum file. The first build may download dependencies. Installation works offline. The app can install or repair OPC Core Components on demand.
 
 On first installation, setup defaults to a `DComEasy` subfolder next to the installer but lets the administrator choose another empty local directory. Choose a location readable and executable by every relevant Windows account. It creates all-users Desktop and Start menu shortcuts plus an uninstall entry. If another file already occupies a shortcut name, setup chooses a numbered name. The application still must be launched as administrator. Running a newer setup over a complete registered installation still shows the directory page after DComEasy is closed. It defaults to the registered directory for an in-place upgrade; selecting another empty directory installs the new version there and updates registration and installer-managed shortcuts. Setup renames the old registered uninstaller to `Uninstall.exe.disabled` and leaves the other files in place. By default, the uninstaller keeps logs, backups and connection history. Separately installed OPC components remain installed. Do not keep launching an old copy extracted under Downloads.
 

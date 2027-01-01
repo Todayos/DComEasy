@@ -31,6 +31,7 @@ dotnet publish $appProject `
     --self-contained true `
     --no-restore `
     -p:PublishSingleFile=false `
+    -p:DebugType=None -p:DebugSymbols=false -p:CopyOutputSymbolsToPublishDirectory=false `
     -o $output
 if ($LASTEXITCODE -ne 0) { throw 'Publish failed' }
 Write-Host '[4/4] Verify payloads'
@@ -63,11 +64,12 @@ foreach ($required in @('notices\OPCDAAuto.NOTICE.txt', 'PdfSharp.dll', 'notices
         throw "Publish dependency is missing: $required"
     }
 }
-if (Get-ChildItem -LiteralPath $output -File -Recurse | Where-Object {
-        $_.Extension -eq '.msm' -or $_.Name -like '*Cleanup*' -or $_.Name -like '*sdk*' -or
+if (Get-ChildItem -LiteralPath $output -File -Force -Recurse | Where-Object {
+        $_.Extension -in '.msm','.pdb','.dc','.pfx','.pem','.key','.b64','.p12','.log','.dmp' -or
+        $_.Name -like '.env*' -or $_.Name -like 'issuer-key*' -or $_.Name -like 'LicenseMaker*' -or $_.Name -like '*Cleanup*' -or $_.Name -like '*sdk*' -or
         $_.Name -eq 'issue-license.py' -or $_.Name -like '*issuer-ledger*'
     }) {
-    throw 'Unexpected MSM, SDK, cleanup, or license issuer payload was published'
+    throw 'Unexpected development or private file in the publish directory'
 }
 
-Write-Host "Published: $output"
+Write-Host "Published: artifacts\DComEasy-win-x86"

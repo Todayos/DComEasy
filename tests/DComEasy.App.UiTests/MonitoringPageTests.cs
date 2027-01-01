@@ -20,6 +20,7 @@ internal static partial class Program
             }
         }
         CheckMonitoringPointSelection();
+        DComEasy.Core.Localization.UiText.Select("zh-CN");
         CheckMonitoringTrendPresentation();
         CheckMonitoringTrendPreviewUi();
         CheckMonitoringMultiTaskAdd();
@@ -624,7 +625,7 @@ internal static partial class Program
             && matrix.Rows[69].Cells.Cast<DataGridViewCell>().All(cell => cell.Selected),
             $"the pinned round must select the time and three values in row 69 (tab={tabs.SelectedIndex}, row={matrix.CurrentCell?.RowIndex})");
         update.Invoke(window, [many, rounds]);
-        Check(matrix.RowCount == 84 && matrix.ColumnCount == 13 && matrix[12, 0].ToolTipText.Contains("超出显示范围"),
+        Check(matrix.RowCount == 84 && matrix.ColumnCount == 13 && matrix[12, 0].ToolTipText.Contains("Outside sample limit"),
             "the 1,000-sample limit must mark a partial first round separately from a read fault");
         var badRow = 69 - 6;
         matrix.FirstDisplayedScrollingRowIndex = badRow - 3;
@@ -797,7 +798,7 @@ internal static partial class Program
         var hoverTargets = (Rectangle[])typeof(MonitoringPage).GetMethod("ActionBounds", PrivateInstance)!.Invoke(page, [actionsCell])!;
         var stopIcon = hoverTargets[3];
         SendMonitoringMouse(0x0200, IntPtr.Zero, new Point(stopIcon.Left + stopIcon.Width / 2, stopIcon.Top + stopIcon.Height / 2));
-        Check(page.TaskGrid.Rows[1].Cells["Actions"].ToolTipText == "停止",
+        Check(page.TaskGrid.Rows[1].Cells["Actions"].ToolTipText == "Stop",
             "hovering the Stop icon must provide its action name even without a text button");
         var folders = new List<string>();
         var folderRequest = typeof(MonitoringPage).GetEvent("OpenReportFolderRequested", PrivateInstance);
@@ -869,12 +870,12 @@ internal static partial class Program
             typeof(MonitoringPage).GetProperty("RetryRequested", PrivateInstance)!.SetValue(page,
                 new Func<Guid, bool>(_ => false));
             retry.PerformClick();
-            Check(Error(second.TaskId).Contains("正在处理或队列已满"),
+            Check(Error(second.TaskId).Contains("Already processing or the queue is full"),
                 "a rejected report retry must provide copyable feedback rather than silently doing nothing");
             typeof(MonitoringPage).GetProperty("RetryRequested", PrivateInstance)!.SetValue(page,
                 new Func<Guid, bool>(_ => true));
             retry.PerformClick();
-            Check(!Error(second.TaskId).Contains("正在处理或队列已满"),
+            Check(!Error(second.TaskId).Contains("Already processing or the queue is full"),
                 "an accepted retry must clear previous rejection feedback without hiding the retained report failure");
             page.TaskGrid.FirstDisplayedScrollingColumnIndex = 0;
         }

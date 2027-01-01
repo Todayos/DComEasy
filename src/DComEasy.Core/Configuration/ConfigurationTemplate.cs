@@ -23,7 +23,10 @@ public enum ConfigurationProtocolMode
 public sealed record ConfigurationTemplateCredential(
     string UserName,
     [property: System.Text.Json.Serialization.JsonIgnore(Condition = System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull)]
-    string? Password = null);
+    string? Password = null)
+{
+    public override string ToString() => nameof(ConfigurationTemplateCredential);
+}
 
 public sealed record ConfigurationTemplateBasic(
     DcomAuthenticationLevelChoice AuthenticationLevel,

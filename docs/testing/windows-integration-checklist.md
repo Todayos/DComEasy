@@ -11,7 +11,7 @@
 5. 在“已安装的应用”中记录 OPC Core Components 的版本，并记录 OPCEnum 服务、32 位 COM 注册和代理存根状态。
 6. 记录系统目录中 `gbda_aut.dll`、`OPCDAAuto.dll` 的存在状态、哈希和 32 位 COM 注册。
 7. 准备一个真实可用的远程 OPC DA Server 测试节点。
-8. 确认测试机 D 盘及 `D:\codex-tmp` 可用；Windows 验证进程及子进程的 `TEMP`、`TMP` 均设置为 `D:\codex-tmp`，D 盘不可用时停止，不回退 C 盘。
+8. 从仓库根目录运行命令，确认当前用户的临时目录和 `artifacts` 目录可写。
 
 ## 非破坏性验证
 
@@ -22,16 +22,16 @@ dotnet test DComEasy.sln -c Release --no-build
 powershell -ExecutionPolicy Bypass -File scripts\publish-win-x86.ps1
 ```
 
-确认发布根目录包含 `DComEasy.exe`、运行时依赖、`gbda_aut.dll`、`OPCDAAuto.dll`、`DComEasy.OpcRuntime.x64.msi`、`DComEasy.OpcRuntime.x86.msi`、`LICENSE.txt` 和 `LICENSE.en.txt`；第三方许可位于 `notices`，包含 `graybox-readme.txt`、`element-plus-icons.txt` 和 `opc-core-components.md`。不得包含旧的 `licenses`、`payload` 目录、MSM、SDK 或 Cleanup 安装包。未安装 .NET Runtime 的干净虚拟机能够直接启动。
+确认发布根目录包含 `DComEasy.exe`、运行时依赖、`gbda_aut.dll`、`OPCDAAuto.dll`、`DComEasy.OpcRuntime.x64.msi`、`DComEasy.OpcRuntime.x86.msi`、`LICENSE.txt` 和 `LICENSE.en.txt`；第三方许可位于 `notices`，包含 `graybox-readme.txt`、`OPCDAAuto.NOTICE.txt`、`element-plus-icons.txt` 和 `opc-core-components.md`。不得包含旧的 `licenses`、`payload` 目录、MSM、SDK 或 Cleanup 安装包。未安装 .NET Runtime 的干净虚拟机能够直接启动。
 
-WSL 构建机额外运行 `./scripts/build-installer.sh`，确认生成 `artifacts/DComEasy-Setup-v2.1.2.exe`，安装包为 x86 PE/NSIS 文件，发布目录与安装清单都不包含 `.b64` 密钥文件、LicenseMaker 或签发账本。客户机离线安装，不应下载 .NET 或 OPC 组件。客户安装版必须在可还原快照的测试虚拟机中验证，不在开发主机直接执行。
+安装 Git for Windows 和 NSIS 3 后运行 `powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\build-installer.ps1`，核对 `artifacts/DComEasy-Setup-v3.0.0.exe` 与 `.exe.sha256` 中的 SHA-256 值。检查发布目录和安装清单中没有密钥、日志、环境文件、调试符号或用户配置。仅在可还原快照的测试虚拟机中运行安装包，确认安装时无需联网。
 
 ### 离线安装版（在快照虚拟机中验证）
 
-1. 断开虚拟机网络，以管理员身份运行 `DComEasy-Setup-v2.1.2.exe`；确认出现目录选择页，默认是 32 位 Program Files 下的 `DComEasy`，可选择另一个本机空目录，非空目录会被拒绝；同名桌面/开始菜单快捷方式已存在时不能覆盖。确认所有用户桌面和开始菜单出现入口、已安装应用出现卸载入口，安装过程不执行随包 OPC Core Components MSI。
+1. 断开虚拟机网络，以管理员身份运行 `DComEasy-Setup-v3.0.0.exe`；确认出现目录选择页，默认是 安装包所在目录下的 `DComEasy`，可选择另一个本机空目录，非空目录会被拒绝；同名桌面/开始菜单快捷方式已存在时不能覆盖。确认所有用户桌面和开始菜单出现入口、已安装应用出现卸载入口，安装过程不执行随包 OPC Core Components MSI。
 2. 用普通本地账号核对安装目录及 `DComEasy.exe` 的读取/执行权限；再用管理员身份启动已安装版本，使用另一真实 OPC 用户执行连接探测，确认 `CreateProcessWithLogonW` 不再因工作目录权限报 `probe.transport` / 267。仅构建成功或同账号运行成功不能代替这一项。
-3. 记录 `%ProgramData%\DComEasy\Logs`、`Backups` 和用户连接历史；再次运行安装器，确认提示“已安装”。选“否”后程序文件未被覆盖；选“是”后应出现卸载确认、可见进度/明细和卸载完成提示，只执行卸载并退出，不自动重装。取消卸载时应提示未完成，原有安装登记应保留。程序运行时选择卸载应中止并显示可复制提示。
-4. 确认仅程序文件、安装器创建且未被改动的桌面入口、开始菜单入口和卸载登记被删除；安装后替换的同名桌面快捷方式必须保留。日志、备份、连接历史及独立安装的 OPC Core Components 均保留。检查安装目录中人为新增的文件未被删除。再次运行安装器，选择另一个空目录并完成安装，确认原授权和数据仍可读取。
+3. 记录日志、备份和连接历史。关闭应用，运行新版安装包，确认默认选择已登记的目录。保留原目录验证覆盖升级，再选其他空目录验证新目录安装，检查快捷方式和卸载登记已更新、旧目录用户文件保留。通过“已安装的应用”卸载，验证取消卸载时登记仍在。
+4. 确认仅程序文件、安装器创建且未被改动的桌面入口、开始菜单入口和卸载登记被删除；安装后替换的同名桌面快捷方式必须保留。日志、备份、连接历史及独立安装的 OPC Core Components 均保留。检查安装目录中人为新增的文件未被删除。再次运行安装器，选择另一个空目录并完成安装，确认原数据仍可读取。
 5. 在可恢复快照中分别模拟“只丢失 `Uninstall.exe`”和“安装目录被手工移走但卸载登记仍在”；再次运行安装器应提示此前路径并显示目录选择页。选择原目录应就地补齐安装，选择新的空目录应在新目录安装并更新登记与安装器创建的快捷方式；旧目录有用户文件时仍允许改选，且旧文件不被删除或搬迁。随后正常卸载应删除安装登记。核对目录页“所需空间”接近发布文件解压后总量，不能只显示安装包压缩后的大小。
 
 ### 启动与后台检查
@@ -59,7 +59,7 @@ WSL 构建机额外运行 `./scripts/build-installer.sh`，确认生成 `artifac
 
 ## 监测任务（非破坏性）
 
-代理验证使用固定 `E:\codex-tmp\DComEasy-validation` 副本；后台构建后运行 `scripts\test-monitoring-isolated.ps1`。该脚本创建独立 Windows 桌面、设置子进程 TEMP/TMP，并用 Job Object 管理整个验证进程树。六组专项检查覆盖配置、存储、报告、队列容量、生命周期和实际窗口刷新，日志/控件绘制截图保存在副本的 `monitoring-validation` 中。`-FullSuite` 仍可能因已有 `Graphics.CopyFromScreen` 测试不支持非活动桌面而失败；不能因此转为前台执行或标记完整 UI 套件通过。
+构建 Debug 版 UI 测试后运行 `scripts\test-monitoring-isolated.ps1`。脚本在独立 Windows 桌面运行六组检查，覆盖存储、报告、报告队列、监测界面、生命周期和视觉回归，结果保存在 `monitoring-validation` 目录。使用 `-FullSuite` 运行完整 UI 回归。独立桌面通过离屏绘制和控件消息检查表格操作，实际鼠标交互仍需在交互桌面验证。
 
 准备一个可控 OPC DA 测试服务器以及至少 A、B、C 三个点。确认 `DComEasy.App.UiTests.exe --monitoring-ui-only`、`--monitoring-report-only`、`--monitoring-report-queue-only` 和 `--monitoring-lifecycle-only` 均不显示顶层窗口且返回 0。
 
